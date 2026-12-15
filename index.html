@@ -42,11 +42,14 @@ nav.solid{background:var(--ground);color:var(--ink);border-color:var(--line)}
 nav .sym-dark{display:none} nav.solid .sym-dark{display:block} nav.solid .sym-light{display:none}
 
 /* hero */
-.hero{background:var(--navy);color:#fff;padding:128px 0 0;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:96px;align-items:end}
+.hero{background:var(--navy);color:#fff;padding:148px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:end}
 .hero .lockup{height:52px;margin-bottom:44px}
 .hero h1{font-size:clamp(56px,8.4vw,116px);line-height:.92;font-weight:700;letter-spacing:-.025em;margin:0 0 28px}
-.hero h1 span{display:block;color:var(--yellow)}
+.hero h1{display:flex;align-items:flex-start;gap:.22em}
+.hero h1 .n{display:block}
+.hero h1 .n span{display:block;color:var(--yellow)}
+.hero .face{flex:none;height:1.84em;width:1.47em;object-fit:cover;object-position:50% 22%;margin-top:.04em}
 .hero .lead{font-size:clamp(20px,1.8vw,24px);line-height:1.4;color:var(--onnavy);max-width:560px;margin:0 0 40px}
 .cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:72px}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;font-weight:700;font-size:16px;text-decoration:none;
@@ -58,10 +61,7 @@ border:2px solid var(--yellow);transition:transform .25s var(--ease),background 
 .stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0 56px;border-top:1px solid var(--navyline);padding:28px 0 56px}
 .stats b{display:block;font-size:clamp(34px,3.4vw,48px);line-height:1;font-weight:700;letter-spacing:-.02em}
 .stats span{display:block;margin-top:8px;color:var(--slate);font-size:15px;max-width:190px;line-height:1.35}
-.visual{position:relative;align-self:end;margin-right:24px}
-.visual .big{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
-.visual::after{content:"";position:absolute;right:-24px;top:56px;bottom:0;width:8px;background:var(--yellow)}
-.visual .phone{position:absolute;left:-72px;bottom:56px;width:36%;border:5px solid var(--navy)}
+.reel{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:end;padding-bottom:72px}
 .phone{position:relative;aspect-ratio:9/16;background:#061430;border:1px solid var(--navyline);overflow:hidden;
 }
 .phone video{width:100%;height:100%;object-fit:cover}
@@ -134,7 +134,7 @@ align-items:center;justify-content:center;padding:40px}
 
 @media (max-width:1000px){
  .hero .wrap,.about .wrap{grid-template-columns:1fr;gap:48px}
- .visual{max-width:520px;margin:0 24px 0 72px}
+ .reel{max-width:560px}
  .hero{padding-top:120px}
  .lb .box{grid-template-columns:1fr;gap:24px;overflow:auto;max-height:100%}
  .lb .stage img,.lb .stage video{max-width:100%;max-height:60vh}
@@ -143,9 +143,9 @@ align-items:center;justify-content:center;padding:40px}
  .wrap{padding:0 20px} nav ul{gap:18px} nav ul li.hide-s{display:none}
  .grid{columns:2 150px;column-gap:16px} .card h3{font-size:16px} .card{margin-bottom:28px}
  .lb{padding:16px} .lb .nav{display:none}
- .hero .lockup{height:42px} .visual{margin:0 18px 0 44px} .visual .phone{left:-44px;width:38%;border-width:4px} .visual::after{right:-18px;width:6px}
+ .hero .lockup{height:42px}
  .filters{flex-wrap:nowrap;overflow-x:auto;gap:22px;scrollbar-width:none} .filters button{white-space:nowrap}
- .hero .wrap{gap:0} .cta{margin-bottom:56px}
+ .hero .wrap{gap:0} .cta{margin-bottom:48px} .reel{padding-bottom:48px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
@@ -158,14 +158,14 @@ align-items:center;justify-content:center;padding:40px}
 <header class="hero grain" id="top"><div class="wrap">
  <div>
   <img class="lockup" src="brand/lockup_transparent_for-dark-backgrounds.png" alt="EU Meets Data">
-  <h1>Vitomir<span>Salamon</span></h1>
+  <h1><img class="face" src="portrait.jpg" width="480" height="600" alt="Vitomir Salamon"><span class="n">Vitomir<span>Salamon</span></span></h1>
   <p class="lead">Maps, charts and short videos about Europe, built from official data. My most-read post on EU Meets Data reached 960,000 accounts on Instagram.</p>
   <div class="cta">
    <a class="btn solid" href="#work">See the work <svg viewBox="0 0 16 16"><path d="M8 2v11M3 8l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
    <a class="btn ghost" href="https://www.linkedin.com/in/vitomir-salamon/" target="_blank" rel="noopener">LinkedIn</a>
   </div>
  </div>
- <div class="visual"><img class="big" src="portrait.jpg" width="896" height="1120" alt="Vitomir Salamon" fetchpriority="high"><figure class="phone" style="margin:0"><video src="videos/spain-exit-poll.mp4" poster="gallery/spain-exit-poll-poster.jpg" muted loop playsinline preload="metadata"></video><figcaption>Most-read post</figcaption></figure></div>
+ <div class="reel" aria-hidden="true"><figure class="phone" style="margin:0"><video src="videos/spain-exit-poll.mp4" poster="gallery/spain-exit-poll-poster.jpg" muted loop playsinline preload="metadata"></video><figcaption>Spain, election night</figcaption></figure><figure class="phone" style="margin:0"><video src="videos/germany-bundestag-projection.mp4" poster="gallery/germany-bundestag-projection.jpg" muted loop playsinline preload="metadata"></video><figcaption>Germany, district projection</figcaption></figure><figure class="phone" style="margin:0"><video src="videos/spain-results-map.mp4" poster="gallery/spain-results-map-poster.jpg" muted loop playsinline preload="metadata"></video><figcaption>Spain, results map</figcaption></figure></div>
 </div></header>
 
 <main class="work" id="work"><div class="wrap">
