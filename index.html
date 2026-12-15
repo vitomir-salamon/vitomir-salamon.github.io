@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#0A1F44">
 <link rel="icon" href="brand/symbol_navy.png">
 <link rel="preload" href="brand/fonts/TitilliumWeb-Bold.ttf" as="font" type="font/ttf" crossorigin>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Vitomir Salamon", "url": "https://vitomir-salamon.github.io/", "jobTitle": "Data visualisation designer", "sameAs": ["https://www.linkedin.com/in/vitomir-salamon/", "https://www.instagram.com/eu_meets_data/", "https://x.com/eu_meets_data"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Vitomir Salamon", "url": "https://vitomir-salamon.github.io/", "jobTitle": "Data visualisation designer", "image": "https://vitomir-salamon.github.io/portrait.jpg", "sameAs": ["https://www.linkedin.com/in/vitomir-salamon/", "https://www.instagram.com/eu_meets_data/", "https://x.com/eu_meets_data"]}</script>
 <style>
 @font-face{font-family:"Titillium Web";src:url(brand/fonts/TitilliumWeb-Regular.ttf);font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Titillium Web";src:url(brand/fonts/TitilliumWeb-SemiBold.ttf);font-weight:600;font-style:normal;font-display:swap}
@@ -44,7 +44,9 @@ nav .sym-dark{display:none} nav.solid .sym-dark{display:block} nav.solid .sym-li
 /* hero */
 .hero{background:var(--navy);color:#fff;padding:148px 0 0;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:end}
-.hero .lockup{height:52px;margin-bottom:48px}
+.hero .me{display:flex;align-items:center;gap:28px;margin-bottom:40px}
+.hero .face{width:112px;height:112px;border-radius:50%;object-fit:cover;border:2px solid var(--navyline)}
+.hero .lockup{height:48px;padding-left:28px;border-left:1px solid var(--navyline)}
 .hero h1{font-size:clamp(56px,8.4vw,116px);line-height:.92;font-weight:700;letter-spacing:-.025em;margin:0 0 28px}
 .hero h1 span{display:block;color:var(--yellow)}
 .hero .lead{font-size:clamp(20px,1.8vw,24px);line-height:1.4;color:var(--onnavy);max-width:560px;margin:0 0 40px}
@@ -140,6 +142,7 @@ align-items:center;justify-content:center;padding:40px}
  .wrap{padding:0 20px} nav ul{gap:18px} nav ul li.hide-s{display:none}
  .grid{columns:2 150px;column-gap:16px} .card h3{font-size:16px} .card{margin-bottom:28px}
  .lb{padding:16px} .lb .nav{display:none}
+ .hero .face{width:84px;height:84px} .hero .me{gap:20px} .hero .lockup{height:38px;padding-left:20px}
  .filters{flex-wrap:nowrap;overflow-x:auto;gap:22px;scrollbar-width:none} .filters button{white-space:nowrap}
  .hero .wrap{gap:0} .cta{margin-bottom:48px} .reel{padding-bottom:48px}
 }
@@ -153,7 +156,7 @@ align-items:center;justify-content:center;padding:40px}
 
 <header class="hero grain" id="top"><div class="wrap">
  <div>
-  <img class="lockup" src="brand/lockup_transparent_for-dark-backgrounds.png" alt="EU Meets Data">
+  <div class="me"><img class="face" src="portrait.jpg" width="112" height="112" alt="Vitomir Salamon"><img class="lockup" src="brand/lockup_transparent_for-dark-backgrounds.png" alt="EU Meets Data"></div>
   <h1>Vitomir<span>Salamon</span></h1>
   <p class="lead">Maps, charts and short videos about Europe, built from official data. My most-read post on EU Meets Data reached 960,000 accounts on Instagram.</p>
   <div class="cta">
