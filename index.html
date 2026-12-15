@@ -30,7 +30,7 @@ img,video{display:block;max-width:100%}
 background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
 /* nav */
-nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .35s var(--ease),border-color .35s,color .35s;
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);transition:background .35s var(--ease),border-color .35s,color .35s;
 color:#fff;border-bottom:1px solid transparent}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 nav .who{font-weight:700;font-size:18px;text-decoration:none;letter-spacing:.01em;display:flex;align-items:center;gap:12px}
@@ -42,11 +42,9 @@ nav.solid{background:var(--ground);color:var(--ink);border-color:var(--line)}
 nav .sym-dark{display:none} nav.solid .sym-dark{display:block} nav.solid .sym-light{display:none}
 
 /* hero */
-.hero{background:var(--navy);color:#fff;padding:148px 0 0;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:end}
-.hero .me{display:flex;align-items:center;gap:28px;margin-bottom:40px}
-.hero .face{width:112px;height:112px;border-radius:50%;object-fit:cover;border:2px solid var(--navyline)}
-.hero .lockup{height:48px;padding-left:28px;border-left:1px solid var(--navyline)}
+.hero{background:var(--navy);color:#fff;padding:128px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:96px;align-items:end}
+.hero .lockup{height:52px;margin-bottom:44px}
 .hero h1{font-size:clamp(56px,8.4vw,116px);line-height:.92;font-weight:700;letter-spacing:-.025em;margin:0 0 28px}
 .hero h1 span{display:block;color:var(--yellow)}
 .hero .lead{font-size:clamp(20px,1.8vw,24px);line-height:1.4;color:var(--onnavy);max-width:560px;margin:0 0 40px}
@@ -60,7 +58,10 @@ border:2px solid var(--yellow);transition:transform .25s var(--ease),background 
 .stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0 56px;border-top:1px solid var(--navyline);padding:28px 0 56px}
 .stats b{display:block;font-size:clamp(34px,3.4vw,48px);line-height:1;font-weight:700;letter-spacing:-.02em}
 .stats span{display:block;margin-top:8px;color:var(--slate);font-size:15px;max-width:190px;line-height:1.35}
-.reel{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:end;padding-bottom:72px}
+.visual{position:relative;align-self:end;margin-right:24px}
+.visual .big{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.visual::after{content:"";position:absolute;right:-24px;top:56px;bottom:0;width:8px;background:var(--yellow)}
+.visual .phone{position:absolute;left:-72px;bottom:56px;width:36%;border:5px solid var(--navy)}
 .phone{position:relative;aspect-ratio:9/16;background:#061430;border:1px solid var(--navyline);overflow:hidden;
 }
 .phone video{width:100%;height:100%;object-fit:cover}
@@ -133,7 +134,7 @@ align-items:center;justify-content:center;padding:40px}
 
 @media (max-width:1000px){
  .hero .wrap,.about .wrap{grid-template-columns:1fr;gap:48px}
- .reel{max-width:560px}
+ .visual{max-width:520px;margin:0 24px 0 72px}
  .hero{padding-top:120px}
  .lb .box{grid-template-columns:1fr;gap:24px;overflow:auto;max-height:100%}
  .lb .stage img,.lb .stage video{max-width:100%;max-height:60vh}
@@ -142,9 +143,9 @@ align-items:center;justify-content:center;padding:40px}
  .wrap{padding:0 20px} nav ul{gap:18px} nav ul li.hide-s{display:none}
  .grid{columns:2 150px;column-gap:16px} .card h3{font-size:16px} .card{margin-bottom:28px}
  .lb{padding:16px} .lb .nav{display:none}
- .hero .face{width:84px;height:84px} .hero .me{gap:20px} .hero .lockup{height:38px;padding-left:20px}
+ .hero .lockup{height:42px} .visual{margin:0 18px 0 44px} .visual .phone{left:-44px;width:38%;border-width:4px} .visual::after{right:-18px;width:6px}
  .filters{flex-wrap:nowrap;overflow-x:auto;gap:22px;scrollbar-width:none} .filters button{white-space:nowrap}
- .hero .wrap{gap:0} .cta{margin-bottom:48px} .reel{padding-bottom:48px}
+ .hero .wrap{gap:0} .cta{margin-bottom:56px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
@@ -156,7 +157,7 @@ align-items:center;justify-content:center;padding:40px}
 
 <header class="hero grain" id="top"><div class="wrap">
  <div>
-  <div class="me"><img class="face" src="portrait.jpg" width="112" height="112" alt="Vitomir Salamon"><img class="lockup" src="brand/lockup_transparent_for-dark-backgrounds.png" alt="EU Meets Data"></div>
+  <img class="lockup" src="brand/lockup_transparent_for-dark-backgrounds.png" alt="EU Meets Data">
   <h1>Vitomir<span>Salamon</span></h1>
   <p class="lead">Maps, charts and short videos about Europe, built from official data. My most-read post on EU Meets Data reached 960,000 accounts on Instagram.</p>
   <div class="cta">
@@ -164,7 +165,7 @@ align-items:center;justify-content:center;padding:40px}
    <a class="btn ghost" href="https://www.linkedin.com/in/vitomir-salamon/" target="_blank" rel="noopener">LinkedIn</a>
   </div>
  </div>
- <div class="reel" aria-hidden="true"><figure class="phone" style="margin:0"><video src="videos/spain-exit-poll.mp4" poster="gallery/spain-exit-poll-poster.jpg" muted loop playsinline preload="metadata"></video><figcaption>Spain, election night</figcaption></figure><figure class="phone" style="margin:0"><video src="videos/germany-bundestag-projection.mp4" poster="gallery/germany-bundestag-projection.jpg" muted loop playsinline preload="metadata"></video><figcaption>Germany, district projection</figcaption></figure><figure class="phone" style="margin:0"><video src="videos/spain-results-map.mp4" poster="gallery/spain-results-map-poster.jpg" muted loop playsinline preload="metadata"></video><figcaption>Spain, results map</figcaption></figure></div>
+ <div class="visual"><img class="big" src="portrait.jpg" width="896" height="1120" alt="Vitomir Salamon" fetchpriority="high"><figure class="phone" style="margin:0"><video src="videos/spain-exit-poll.mp4" poster="gallery/spain-exit-poll-poster.jpg" muted loop playsinline preload="metadata"></video><figcaption>Most-read post</figcaption></figure></div>
 </div></header>
 
 <main class="work" id="work"><div class="wrap">
