@@ -1,0 +1,21 @@
+{
+  "name": "bundestag-projection",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render BundestagProjection out/bundestag_projection_story.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --muted",
+    "still": "remotion still BundestagProjection out/bundestag_projection_last.png --frame=449"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/fonts": "4.0.550",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}
