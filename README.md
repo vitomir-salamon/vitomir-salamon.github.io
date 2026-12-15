@@ -2,7 +2,7 @@
 
 Data visualisation portfolio of **Vitomir Salamon**, creator of EU Meets Data. Maps, charts and short videos about the EU, Europe and the world: elections, defence, the economy and everyday life, built from official open data.
 
-[LinkedIn](https://www.linkedin.com/in/vitomir-salamon/) · [Instagram](https://www.instagram.com/eu_meets_data/) · [X](https://x.com/eu_meets_data) · [Gallery](https://eu-meets-data.github.io/)
+[LinkedIn](https://www.linkedin.com/in/vitomir-salamon/) · [Instagram](https://www.instagram.com/eu_meets_data/) · [X](https://x.com/eu_meets_data) · [Gallery](https://vitomir-salamon.github.io/)
 
 Most-read post so far: **960,000+ accounts reached** on Instagram (Spain's 2026 election, November 2026).
 
