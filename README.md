@@ -2,7 +2,7 @@
 
 Data visualisation by **Vitomir Salamon**. Maps, charts and short videos about the EU, Europe and the world: elections, defence, the economy and everyday life, built from official open data.
 
-[Instagram](https://www.instagram.com/eu_meets_data/) · [X](https://x.com/eu_meets_data) · [Gallery](https://vitomirsalamon11.github.io/eu-meets-data/)
+[Instagram](https://www.instagram.com/eu_meets_data/) · [X](https://x.com/eu_meets_data) · [Gallery](https://eu-meets-data.github.io/)
 
 Most-read post so far: **960,000+ accounts reached** on Instagram (Spain's 2026 election, November 2026).
 
