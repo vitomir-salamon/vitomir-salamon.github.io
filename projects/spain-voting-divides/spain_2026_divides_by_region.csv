@@ -1,0 +1,267 @@
+step,side,region,n,small,lead,lead_pct
+religion,A,Asturias,138,0,PP,55.9
+religion,A,Balearic Islands,112,0,PP,53.6
+religion,A,Valencia,507,0,PP,56.1
+religion,A,Madrid,737,0,PP,64.3
+religion,A,Murcia,225,0,PP,57.5
+religion,A,Navarre,113,0,UPN-PP,55.5
+religion,A,Ceuta,18,1,,
+religion,A,Melilla,17,1,,
+religion,A,Catalonia,429,0,PSOE,35.2
+religion,A,Andalusia,1509,0,PP,53.9
+religion,A,Aragon,294,0,PP,57.8
+religion,A,Canary Islands,272,0,PP,48.0
+religion,A,Castile-La Mancha,652,0,PP,56.1
+religion,A,Castile and León,899,0,PP,61.9
+religion,A,Galicia,463,0,PP,70.1
+religion,A,Extremadura,253,0,PP,58.7
+religion,A,Basque Country,200,0,PSOE,37.3
+religion,A,La Rioja,84,0,PP,71.8
+religion,A,Cantabria,105,0,PP,59.1
+religion,B,Asturias,187,0,PSOE,47.4
+religion,B,Balearic Islands,152,0,PSOE,34.4
+religion,B,Valencia,696,0,PSOE,37.1
+religion,B,Madrid,840,0,Frente Amplio,35.6
+religion,B,Murcia,156,0,PSOE,56.2
+religion,B,Navarre,124,0,EH Bildu,54.4
+religion,B,Ceuta,13,1,,
+religion,B,Melilla,4,1,,
+religion,B,Catalonia,1172,0,ERC,31.6
+religion,B,Andalusia,1032,0,PSOE,34.9
+religion,B,Aragon,318,0,PSOE,44.2
+religion,B,Canary Islands,290,0,PSOE,42.9
+religion,B,Castile-La Mancha,353,0,PSOE,55.0
+religion,B,Castile and León,608,0,PSOE,57.6
+religion,B,Galicia,630,0,BNG,40.3
+religion,B,Extremadura,152,0,PSOE,71.1
+religion,B,Basque Country,518,0,EH Bildu,63.7
+religion,B,La Rioja,72,0,PSOE,48.9
+religion,B,Cantabria,111,0,PSOE,63.5
+class,A,Asturias,32,1,,
+class,A,Balearic Islands,40,0,PP,58.6
+class,A,Valencia,168,0,Vox,32.3
+class,A,Madrid,332,0,PP,56.2
+class,A,Murcia,37,1,,
+class,A,Navarre,35,1,,
+class,A,Ceuta,0,1,,
+class,A,Melilla,5,1,,
+class,A,Catalonia,281,0,Junts,23.0
+class,A,Andalusia,236,0,PP,53.4
+class,A,Aragon,63,0,PP,42.0
+class,A,Canary Islands,76,0,PP,47.6
+class,A,Castile-La Mancha,72,0,PP,51.4
+class,A,Castile and León,138,0,PP,47.7
+class,A,Galicia,106,0,PP,47.3
+class,A,Extremadura,26,1,,
+class,A,Basque Country,125,0,PP,40.4
+class,A,La Rioja,15,1,,
+class,A,Cantabria,26,1,,
+class,B,Asturias,201,0,PSOE,50.5
+class,B,Balearic Islands,136,0,Frente Amplio,34.0
+class,B,Valencia,679,0,PSOE,35.8
+class,B,Madrid,743,0,PSOE,36.1
+class,B,Murcia,151,0,PSOE,43.7
+class,B,Navarre,128,0,EH Bildu,37.0
+class,B,Ceuta,9,1,,
+class,B,Melilla,13,1,,
+class,B,Catalonia,1128,0,ERC,28.7
+class,B,Andalusia,1337,0,PSOE,37.7
+class,B,Aragon,315,0,PSOE,35.0
+class,B,Canary Islands,312,0,PSOE,43.7
+class,B,Castile-La Mancha,381,0,PSOE,53.9
+class,B,Castile and León,632,0,PSOE,57.3
+class,B,Galicia,528,0,PSOE,38.1
+class,B,Extremadura,176,0,PSOE,55.5
+class,B,Basque Country,484,0,EH Bildu,48.7
+class,B,La Rioja,60,0,PSOE,57.2
+class,B,Cantabria,103,0,PSOE,54.9
+age,A,Asturias,79,0,PP,29.0
+age,A,Balearic Islands,106,0,Vox,36.5
+age,A,Valencia,446,0,Vox,28.0
+age,A,Madrid,552,0,PP,28.6
+age,A,Murcia,149,0,Vox,35.5
+age,A,Navarre,76,0,EH Bildu,35.8
+age,A,Ceuta,13,1,,
+age,A,Melilla,15,1,,
+age,A,Catalonia,571,0,ERC,28.2
+age,A,Andalusia,816,0,Vox,28.9
+age,A,Aragon,184,0,Vox,37.7
+age,A,Canary Islands,257,0,Vox,29.1
+age,A,Castile-La Mancha,295,0,PP,34.3
+age,A,Castile and León,426,0,PSOE,31.7
+age,A,Galicia,330,0,BNG,35.8
+age,A,Extremadura,118,0,PSOE,39.9
+age,A,Basque Country,217,0,EH Bildu,48.3
+age,A,La Rioja,46,0,Vox,35.1
+age,A,Cantabria,61,0,PP,39.1
+age,B,Asturias,238,0,PSOE,40.6
+age,B,Balearic Islands,184,0,PP,48.1
+age,B,Valencia,783,0,PSOE,39.8
+age,B,Madrid,974,0,PP,49.9
+age,B,Murcia,206,0,PP,46.7
+age,B,Navarre,144,0,PSOE,42.6
+age,B,Ceuta,14,1,,
+age,B,Melilla,10,1,,
+age,B,Catalonia,1261,0,PSOE,43.3
+age,B,Andalusia,1358,0,PSOE,41.5
+age,B,Aragon,417,0,PP,46.2
+age,B,Canary Islands,338,0,PP,40.9
+age,B,Castile-La Mancha,490,0,PSOE,47.6
+age,B,Castile and León,1018,0,PP,52.0
+age,B,Galicia,684,0,PP,56.1
+age,B,Extremadura,226,0,PP,46.9
+age,B,Basque Country,540,0,PSOE,39.4
+age,B,La Rioja,115,0,PSOE,45.9
+age,B,Cantabria,160,0,PP,44.3
+news,A,Asturias,134,0,Vox,28.6
+news,A,Balearic Islands,192,0,Vox,41.1
+news,A,Valencia,786,0,Vox,33.1
+news,A,Madrid,788,0,Vox,25.6
+news,A,Murcia,242,0,Vox,39.9
+news,A,Navarre,103,0,EH Bildu,31.0
+news,A,Ceuta,20,1,,
+news,A,Melilla,21,1,,
+news,A,Catalonia,1017,0,Vox,20.2
+news,A,Andalusia,1450,0,Vox,33.0
+news,A,Aragon,325,0,Vox,31.5
+news,A,Canary Islands,421,0,Vox,30.9
+news,A,Castile-La Mancha,492,0,Vox,40.7
+news,A,Castile and León,711,0,Vox,32.7
+news,A,Galicia,515,0,PP,28.3
+news,A,Extremadura,230,0,PSOE,41.6
+news,A,Basque Country,347,0,EH Bildu,43.5
+news,A,La Rioja,67,0,PSOE,34.9
+news,A,Cantabria,111,0,PP,36.6
+news,B,Asturias,317,0,PSOE,39.3
+news,B,Balearic Islands,317,0,PP,40.1
+news,B,Valencia,1483,0,PP,39.1
+news,B,Madrid,1498,0,PP,44.9
+news,B,Murcia,421,0,PP,44.5
+news,B,Navarre,186,0,PSOE,38.2
+news,B,Ceuta,35,1,,
+news,B,Melilla,43,0,PSOE,54.6
+news,B,Catalonia,1982,0,PSOE,38.3
+news,B,Andalusia,2908,0,PP,37.5
+news,B,Aragon,672,0,PP,41.3
+news,B,Canary Islands,716,0,PP,36.0
+news,B,Castile-La Mancha,1148,0,PP,42.7
+news,B,Castile and León,1658,0,PP,45.9
+news,B,Galicia,1066,0,PP,48.8
+news,B,Extremadura,472,0,PSOE,40.8
+news,B,Basque Country,753,0,PSOE,37.0
+news,B,La Rioja,151,0,PP,44.4
+news,B,Cantabria,232,0,PP,48.0
+education,A,Asturias,403,0,PP,43.3
+education,A,Balearic Islands,402,0,PP,34.2
+education,A,Valencia,1653,0,PP,37.5
+education,A,Madrid,2540,0,PP,43.9
+education,A,Murcia,497,0,PP,47.8
+education,A,Navarre,298,0,UPN-PP,36.0
+education,A,Ceuta,35,1,,
+education,A,Melilla,29,1,,
+education,A,Catalonia,2333,0,ERC,22.5
+education,A,Andalusia,3222,0,PP,43.0
+education,A,Aragon,790,0,PP,39.1
+education,A,Canary Islands,839,0,PP,30.0
+education,A,Castile-La Mancha,1030,0,PP,45.9
+education,A,Castile and León,1879,0,PP,49.3
+education,A,Galicia,1383,0,PP,35.9
+education,A,Extremadura,526,0,PP,48.4
+education,A,Basque Country,1001,0,EH Bildu,32.8
+education,A,La Rioja,171,0,PSOE,40.1
+education,A,Cantabria,301,0,PP,48.7
+education,B,Asturias,120,0,PSOE,38.4
+education,B,Balearic Islands,157,0,PP,38.6
+education,B,Valencia,604,0,PSOE,33.2
+education,B,Madrid,467,0,PP,36.2
+education,B,Murcia,178,0,PP,39.7
+education,B,Navarre,80,0,PSOE,42.2
+education,B,Ceuta,8,1,,
+education,B,Melilla,15,1,,
+education,B,Catalonia,766,0,PSOE,39.0
+education,B,Andalusia,1193,0,PSOE,37.6
+education,B,Aragon,244,0,PSOE,38.0
+education,B,Canary Islands,203,0,PP,32.2
+education,B,Castile-La Mancha,555,0,PP,37.6
+education,B,Castile and León,659,0,PP,41.8
+education,B,Galicia,377,0,PP,51.7
+education,B,Extremadura,221,0,PSOE,41.6
+education,B,Basque Country,226,0,PSOE,40.2
+education,B,La Rioja,68,0,PP,41.6
+education,B,Cantabria,76,0,PP,43.1
+income,A,Asturias,245,0,PP,44.0
+income,A,Balearic Islands,325,0,PP,32.0
+income,A,Valencia,967,0,PP,39.5
+income,A,Madrid,1640,0,PP,46.1
+income,A,Murcia,289,0,PP,47.7
+income,A,Navarre,195,0,UPN-PP,38.7
+income,A,Ceuta,41,0,PP,49.8
+income,A,Melilla,30,1,,
+income,A,Catalonia,1686,0,ERC,21.0
+income,A,Andalusia,1716,0,PP,42.1
+income,A,Aragon,547,0,PP,38.2
+income,A,Canary Islands,455,0,PP,33.5
+income,A,Castile-La Mancha,605,0,PP,41.8
+income,A,Castile and León,953,0,PP,46.2
+income,A,Galicia,807,0,PP,42.3
+income,A,Extremadura,240,0,PP,42.1
+income,A,Basque Country,777,0,EH Bildu,34.5
+income,A,La Rioja,110,0,PP,39.8
+income,A,Cantabria,188,0,PP,48.4
+income,B,Asturias,196,0,PSOE,36.6
+income,B,Balearic Islands,152,0,PP,41.8
+income,B,Valencia,937,0,PSOE,34.7
+income,B,Madrid,759,0,PP,38.0
+income,B,Murcia,294,0,PP,37.4
+income,B,Navarre,110,0,PSOE,37.8
+income,B,Ceuta,16,1,,
+income,B,Melilla,17,1,,
+income,B,Catalonia,961,0,PSOE,40.4
+income,B,Andalusia,1955,0,PSOE,35.1
+income,B,Aragon,320,0,PP,33.5
+income,B,Canary Islands,515,0,PSOE,31.3
+income,B,Castile-La Mancha,726,0,PP,40.6
+income,B,Castile and León,1118,0,PP,40.5
+income,B,Galicia,656,0,PP,48.9
+income,B,Extremadura,347,0,PSOE,43.3
+income,B,Basque Country,331,0,PSOE,41.0
+income,B,La Rioja,104,0,PSOE,44.8
+income,B,Cantabria,120,0,PSOE,41.9
+young_sex,A,Asturias,33,1,,
+young_sex,A,Balearic Islands,48,0,PSOE,33.1
+young_sex,A,Valencia,183,0,PP,29.8
+young_sex,A,Madrid,258,0,PP,27.9
+young_sex,A,Murcia,68,0,PP,42.1
+young_sex,A,Navarre,30,1,,
+young_sex,A,Ceuta,6,1,,
+young_sex,A,Melilla,8,1,,
+young_sex,A,Catalonia,238,0,ERC,31.3
+young_sex,A,Andalusia,373,0,PP,24.9
+young_sex,A,Aragon,64,0,PSOE,31.9
+young_sex,A,Canary Islands,118,0,PSOE,39.5
+young_sex,A,Castile-La Mancha,140,0,PSOE,38.8
+young_sex,A,Castile and León,175,0,PSOE,42.8
+young_sex,A,Galicia,151,0,BNG,38.5
+young_sex,A,Extremadura,53,0,PSOE,51.9
+young_sex,A,Basque Country,93,0,EH Bildu,54.0
+young_sex,A,La Rioja,17,1,,
+young_sex,A,Cantabria,31,1,,
+young_sex,B,Asturias,46,0,Vox,40.5
+young_sex,B,Balearic Islands,58,0,Vox,46.7
+young_sex,B,Valencia,263,0,Vox,37.5
+young_sex,B,Madrid,294,0,Vox,31.3
+young_sex,B,Murcia,81,0,Vox,52.9
+young_sex,B,Navarre,46,0,EH Bildu,39.7
+young_sex,B,Ceuta,7,1,,
+young_sex,B,Melilla,7,1,,
+young_sex,B,Catalonia,333,0,ERC,25.7
+young_sex,B,Andalusia,443,0,Vox,34.8
+young_sex,B,Aragon,120,0,Vox,51.3
+young_sex,B,Canary Islands,139,0,Vox,32.4
+young_sex,B,Castile-La Mancha,155,0,PP,38.2
+young_sex,B,Castile and León,251,0,Vox,40.8
+young_sex,B,Galicia,179,0,BNG,33.0
+young_sex,B,Extremadura,65,0,PP,30.7
+young_sex,B,Basque Country,124,0,EH Bildu,42.4
+young_sex,B,La Rioja,29,1,,
+young_sex,B,Cantabria,30,1,,

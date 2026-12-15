@@ -1,0 +1,53 @@
+province,geo_name,community,seats,valid_votes,counted_pct,winner,winner_list,winner_pct,PP,PSOE,VOX,FA,OTHER,last_seat,closest,votes_short
+A Coruña,A Coruña,Galicia,8,733009,100.0,PP,PP,41.58,4,2,0,0,2,B.N.G.,PSdeG-PSOE,1619
+Alacant/Alicante,Alicante,Comunitat Valenciana,12,1025774,100.0,PP,PP,36.33,5,3,3,0,1,VOX,PSOE,3759
+Albacete,Albacete,Castilla-La Mancha,4,242635,100.0,PP,PP,40.7,2,1,1,0,0,PP,PSOE,21319
+Almería,Almería,Andalucía,6,376992,100.0,PP,PP,38.99,2,2,2,0,0,VOX,PP,493
+Araba/Álava,Álava,País Vasco,4,203852,100.0,PSOE,PSE-EE (PSOE),29.41,1,2,0,0,1,PSE-EE (PSOE),EAJ-PNV,3260
+Asturias,Asturias,Principado de Asturias,7,652181,100.0,PP,PP,33.86,3,3,1,0,0,PSOE,FA,122
+Ávila,Ávila,Castilla y León,3,102388,100.0,PP,PP,45.01,2,1,0,0,0,PP,VOX,2484
+Badajoz,Badajoz,Extremadura,5,421943,100.0,PP,PP,39.04,2,2,1,0,0,VOX,PP,47861
+Barcelona,Barcelona,Catalunya,32,3207147,100.0,PSOE,PSC,29.67,6,10,3,3,10,ERC,PSC,24120
+Bizkaia,Biscay,País Vasco,8,722818,100.0,PSOE,PSE-EE (PSOE),28.49,1,3,0,0,4,PSE-EE (PSOE),EH Bildu,1979
+Burgos,Burgos,Castilla y León,4,220961,100.0,PP,PP,40.2,2,2,0,0,0,PSOE,VOX,873
+Cáceres,Cáceres,Extremadura,4,251261,100.0,PSOE,PSOE,38.22,2,2,0,0,0,PP,VOX,4140
+Cádiz,Cádiz,Andalucía,8,756604,100.0,PP,PP,31.97,3,2,2,0,1,VOX,PSOE,29467
+Cantabria,Cantabria,Cantabria,5,378554,100.0,PP,PP,43.37,2,2,1,0,0,VOX,PP,24170
+Castelló/Castellón,Castellón,Comunitat Valenciana,5,348174,100.0,PP,PP,33.74,2,2,1,0,0,PSOE,COMPROMIS-EUPV-PODEM-ERPV,11258
+Ceuta,Ceuta,Ciudad Autónoma de Ceuta,1,45701,100.0,PP,PP,44.65,1,0,0,0,0,PP,PSOE,3187
+Ciudad Real,Ciudad Real,Castilla-La Mancha,5,306955,100.0,PP,PP,42.62,2,2,1,0,0,PSOE,PP,20482
+Córdoba,Córdoba,Andalucía,6,499549,100.0,PP,PP,36.78,3,2,1,0,0,PP,ADELANTE ANDALUCÍA,12544
+Cuenca,Cuenca,Castilla-La Mancha,3,119685,100.0,PP,PP,39.41,1,1,1,0,0,VOX,PP,661
+Gipuzkoa,Gipuzkoa,País Vasco,6,442035,100.0,EH BILDU,EH BILDU,38.57,0,2,0,0,4,PSE-EE (PSOE),PP,7160
+Girona,Girona,Catalunya,6,398261,100.0,PSOE,PSC,28.4,1,2,1,0,2,VOX,ERC,16901
+Granada,Granada,Andalucía,7,578347,100.0,PP,PP,34.87,3,2,2,0,0,VOX,PSOE,9134
+Guadalajara,Guadalajara,Castilla-La Mancha,3,164375,100.0,PP,PP,36.07,1,1,1,0,0,VOX,PP,15520
+Huelva,Huelva,Andalucía,5,303873,100.0,PP,PP,33.99,2,2,1,0,0,PSOE,ADELANTE ANDALUCÍA,26791
+Huesca,Huesca,Aragón,3,129270,100.0,PP,PP,37.95,2,1,0,0,0,PP,VOX,2600
+Illes Balears,Balearic Islands,Illes Balears,8,595456,100.0,PP,PP,34.54,3,2,2,1,0,VOX,PSIB-PSOE,17571
+Jaén,Jaén,Andalucía,5,400275,100.0,PP,PP,36.38,2,2,1,0,0,PSOE,ADELANTE ANDALUCÍA,53657
+La Rioja,La Rioja,La Rioja,4,193011,100.0,PP,PP,39.19,2,2,0,0,0,PSOE,VOX,1464
+Las Palmas,Las Palmas,Canarias,8,634288,100.0,PSOE,PSOE,28.88,2,3,2,0,1,VOX,PP,3442
+León,León,Castilla y León,4,290425,100.0,PP,PP,39.65,2,2,0,0,0,PSOE,VOX,3810
+Lleida,Lleida,Catalunya,4,219963,99.95,PSOE,PSC,27.38,1,1,0,0,2,JxCat,PSC,9403
+Lugo,Lugo,Galicia,4,205879,100.0,PP,PP,49.93,3,1,0,0,0,PP,PSdeG-PSOE,7271
+Madrid,Madrid,Comunidad de Madrid,38,4146288,100.0,PP,PP,40.04,17,10,6,5,0,PP,VOX,14236
+Málaga,Málaga,Andalucía,11,934443,100.0,PP,PP,35.6,4,3,3,0,1,VOX,PP,8630
+Melilla,Melilla,Ciudad Autónoma de Melilla,1,39972,100.0,PSOE,PSOE,50.01,0,1,0,0,0,PSOE,PP,4683
+Murcia,Murcia,Región de Murcia,10,872788,100.0,PP,PP,40.39,4,3,3,0,0,VOX,PP,10043
+Navarra,Navarre,Comunidad Foral de Navarra,5,396061,100.0,PSOE,PSN-PSOE,31.69,0,2,0,0,3,UPN-PP,VOX,27249
+Ourense,Ourense,Galicia,4,192385,100.0,PP,PP,50.3,3,1,0,0,0,PP,PSdeG-PSOE,8010
+Palencia,Palencia,Castilla y León,3,103062,100.0,PP,PP,42.45,2,1,0,0,0,PP,VOX,4451
+Pontevedra,Pontevedra,Galicia,7,615373,100.0,PP,PP,39.09,3,3,0,0,1,PSdeG-PSOE,PP,20548
+Salamanca,Salamanca,Castilla y León,4,214495,100.0,PP,PP,47.21,2,1,1,0,0,VOX,PSOE,10572
+Santa Cruz de Tenerife,Santa Cruz de Tenerife,Canarias,7,588253,100.0,PSOE,PSOE,30.03,2,3,1,0,1,PSOE,PP,1689
+Segovia,Segovia,Castilla y León,3,95291,100.0,PP,PP,43.59,2,1,0,0,0,PP,VOX,3904
+Sevilla,Seville,Andalucía,12,1248144,99.93,PP,PP,31.91,4,4,2,0,2,PSOE,PP,50941
+Soria,Soria,Castilla y León,2,53569,100.0,PP,PP,44.41,1,1,0,0,0,PSOE,PP,10589
+Tarragona,Tarragona,Catalunya,6,446589,100.0,PSOE,PSC,29.47,1,2,1,0,2,ERC,JxCat,6993
+Teruel,Teruel,Aragón,3,80190,100.0,PP,PP,36.14,1,1,1,0,0,VOX,PP,1410
+Toledo,Toledo,Castilla-La Mancha,6,442221,100.0,PP,PP,37.62,3,2,1,0,0,PP,VOX,6307
+València/Valencia,Valencia,Comunitat Valenciana,16,1611059,100.0,PP,PP,32.99,6,5,3,0,2,PSOE,COMPROMIS-EUPV-PODEM-ERPV,1558
+Valladolid,Valladolid,Castilla y León,5,347263,100.0,PP,PP,43.63,2,2,1,0,0,VOX,PP,16231
+Zamora,Zamora,Castilla y León,3,107311,100.0,PP,PP,44.47,2,1,0,0,0,PP,VOX,5262
+Zaragoza,Zaragoza,Aragón,7,584141,100.0,PP,PP,36.38,3,2,1,1,0,PP,VOX,30960

@@ -1,0 +1,4520 @@
+[
+ {
+  "community": "Galicia",
+  "province": "A Coruña",
+  "counted": 100.0,
+  "seats": 8,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 4,
+    "votes": 304829,
+    "pct": 41.58,
+    "group": "PP"
+   },
+   {
+    "party": "PSdeG-PSOE",
+    "seats": 2,
+    "votes": 201429,
+    "pct": 27.47,
+    "group": "PSOE"
+   },
+   {
+    "party": "B.N.G.",
+    "seats": 2,
+    "votes": 135365,
+    "pct": 18.46,
+    "group": "BNG"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 59774,
+    "pct": 8.15,
+    "group": "VOX"
+   },
+   {
+    "party": "FRENTE AMPLIO-FRONTE AMPLA",
+    "seats": 0,
+    "votes": 12507,
+    "pct": 1.7,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 5735,
+    "pct": 0.78,
+    "group": "SALF"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 1651,
+    "pct": 0.22,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1451,
+    "pct": 0.19,
+    "group": "FO"
+   },
+   {
+    "party": "PCTG",
+    "seats": 0,
+    "votes": 510,
+    "pct": 0.06,
+    "group": "PCTG"
+   }
+  ],
+  "last": "B.N.G.",
+  "closest": "PSdeG-PSOE",
+  "remaining": 1619,
+  "valid": 733009,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 41.58
+ },
+ {
+  "community": "Comunitat Valenciana",
+  "province": "Alacant/Alicante",
+  "counted": 100.0,
+  "seats": 12,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 5,
+    "votes": 372744,
+    "pct": 36.33,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 3,
+    "votes": 283722,
+    "pct": 27.65,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 3,
+    "votes": 215610,
+    "pct": 21.01,
+    "group": "VOX"
+   },
+   {
+    "party": "COMPROMIS-EUPV-PODEM-ERPV",
+    "seats": 1,
+    "votes": 101615,
+    "pct": 9.9,
+    "group": "COMPROMIS-EUPV-PODEM-ERPV"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 23405,
+    "pct": 2.28,
+    "group": "SALF"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 6782,
+    "pct": 0.66,
+    "group": "PACMA"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 6133,
+    "pct": 0.59,
+    "group": "FO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 1726,
+    "pct": 0.16,
+    "group": "PCTE"
+   },
+   {
+    "party": "PARTIDO AUTÓNOMOS",
+    "seats": 0,
+    "votes": 1536,
+    "pct": 0.14,
+    "group": "PARTIDO AUTÓNOMOS"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PSOE",
+  "remaining": 3759,
+  "valid": 1025774,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 36.33
+ },
+ {
+  "community": "Castilla-La Mancha",
+  "province": "Albacete",
+  "counted": 100.0,
+  "seats": 4,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 98758,
+    "pct": 40.7,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 1,
+    "votes": 77440,
+    "pct": 31.91,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 50556,
+    "pct": 20.83,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 5808,
+    "pct": 2.39,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 3318,
+    "pct": 1.36,
+    "group": "SALF"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 1027,
+    "pct": 0.42,
+    "group": "PACMA"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 705,
+    "pct": 0.29,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 637,
+    "pct": 0.26,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 451,
+    "pct": 0.18,
+    "group": "MUNDO+JUSTO"
+   }
+  ],
+  "last": "PP",
+  "closest": "PSOE",
+  "remaining": 21319,
+  "valid": 242635,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 40.7
+ },
+ {
+  "community": "Andalucía",
+  "province": "Almería",
+  "counted": 100.0,
+  "seats": 6,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 146997,
+    "pct": 38.99,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 103836,
+    "pct": 27.54,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 2,
+    "votes": 98326,
+    "pct": 26.08,
+    "group": "VOX"
+   },
+   {
+    "party": "ADELANTE ANDALUCÍA",
+    "seats": 0,
+    "votes": 8007,
+    "pct": 2.12,
+    "group": "ADELANTE ANDALUCÍA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 7914,
+    "pct": 2.09,
+    "group": "SALF"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 5128,
+    "pct": 1.36,
+    "group": "FA"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 1111,
+    "pct": 0.29,
+    "group": "PACMA"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 747,
+    "pct": 0.19,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "ESCAÑOS EN BLANCO",
+    "seats": 0,
+    "votes": 744,
+    "pct": 0.19,
+    "group": "ESCAÑOS EN BLANCO"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 529,
+    "pct": 0.14,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 262,
+    "pct": 0.06,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 233,
+    "pct": 0.06,
+    "group": "PCTE"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PP",
+  "remaining": 493,
+  "valid": 376992,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 38.99
+ },
+ {
+  "community": "País Vasco",
+  "province": "Araba/Álava",
+  "counted": 100.0,
+  "seats": 4,
+  "rows": [
+   {
+    "party": "PSE-EE (PSOE)",
+    "seats": 2,
+    "votes": 59970,
+    "pct": 29.41,
+    "group": "PSOE"
+   },
+   {
+    "party": "EH BILDU",
+    "seats": 1,
+    "votes": 54179,
+    "pct": 26.57,
+    "group": "EH BILDU"
+   },
+   {
+    "party": "PP",
+    "seats": 1,
+    "votes": 40739,
+    "pct": 19.98,
+    "group": "PP"
+   },
+   {
+    "party": "EAJ-PNV",
+    "seats": 0,
+    "votes": 26726,
+    "pct": 13.11,
+    "group": "EAJ-PNV"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 10632,
+    "pct": 5.21,
+    "group": "VOX"
+   },
+   {
+    "party": "FRENTE AMPLIO-FRONTE ZABALA",
+    "seats": 0,
+    "votes": 5062,
+    "pct": 2.48,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 1484,
+    "pct": 0.72,
+    "group": "SALF"
+   },
+   {
+    "party": "ESCAÑOS EN BLANCO",
+    "seats": 0,
+    "votes": 810,
+    "pct": 0.39,
+    "group": "ESCAÑOS EN BLANCO"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 676,
+    "pct": 0.33,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 658,
+    "pct": 0.32,
+    "group": "PACMA"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 524,
+    "pct": 0.25,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 309,
+    "pct": 0.15,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PCTE/ELAK",
+    "seats": 0,
+    "votes": 156,
+    "pct": 0.07,
+    "group": "PCTE/ELAK"
+   },
+   {
+    "party": "PFAC",
+    "seats": 0,
+    "votes": 150,
+    "pct": 0.07,
+    "group": "PFAC"
+   }
+  ],
+  "last": "PSE-EE (PSOE)",
+  "closest": "EAJ-PNV",
+  "remaining": 3260,
+  "valid": 203852,
+  "winner": "PSOE",
+  "winner_label": "PSE-EE (PSOE)",
+  "winner_pct": 29.41
+ },
+ {
+  "community": "Principado de Asturias",
+  "province": "Asturias",
+  "counted": 100.0,
+  "seats": 7,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 3,
+    "votes": 220870,
+    "pct": 33.86,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 3,
+    "votes": 214851,
+    "pct": 32.94,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 115804,
+    "pct": 17.75,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 71496,
+    "pct": 10.96,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 6208,
+    "pct": 0.95,
+    "group": "SALF"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 3931,
+    "pct": 0.6,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 2647,
+    "pct": 0.4,
+    "group": "FO"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 2630,
+    "pct": 0.4,
+    "group": "PACMA"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 1417,
+    "pct": 0.21,
+    "group": "PCTE"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 1145,
+    "pct": 0.17,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PUEDE",
+    "seats": 0,
+    "votes": 338,
+    "pct": 0.05,
+    "group": "PUEDE"
+   }
+  ],
+  "last": "PSOE",
+  "closest": "FA",
+  "remaining": 122,
+  "valid": 652181,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 33.86
+ },
+ {
+  "community": "Castilla y León",
+  "province": "Ávila",
+  "counted": 100.0,
+  "seats": 3,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 46088,
+    "pct": 45.01,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 1,
+    "votes": 29989,
+    "pct": 29.28,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 20561,
+    "pct": 20.08,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 1892,
+    "pct": 1.84,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 1213,
+    "pct": 1.18,
+    "group": "SALF"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 408,
+    "pct": 0.39,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 264,
+    "pct": 0.25,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 196,
+    "pct": 0.19,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "P.D.S.J.E.",
+    "seats": 0,
+    "votes": 141,
+    "pct": 0.13,
+    "group": "P.D.S.J.E."
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 105,
+    "pct": 0.1,
+    "group": "PCTE"
+   }
+  ],
+  "last": "PP",
+  "closest": "VOX",
+  "remaining": 2484,
+  "valid": 102388,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 45.01
+ },
+ {
+  "community": "Extremadura",
+  "province": "Badajoz",
+  "counted": 100.0,
+  "seats": 5,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 164729,
+    "pct": 39.04,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 158903,
+    "pct": 37.65,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 70863,
+    "pct": 16.79,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 9473,
+    "pct": 2.24,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 6159,
+    "pct": 1.45,
+    "group": "SALF"
+   },
+   {
+    "party": "NEX",
+    "seats": 0,
+    "votes": 2636,
+    "pct": 0.62,
+    "group": "NEX"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 1671,
+    "pct": 0.39,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 872,
+    "pct": 0.2,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 743,
+    "pct": 0.17,
+    "group": "MUNDO+JUSTO"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PP",
+  "remaining": 47861,
+  "valid": 421943,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 39.04
+ },
+ {
+  "community": "Catalunya",
+  "province": "Barcelona",
+  "counted": 100.0,
+  "seats": 32,
+  "rows": [
+   {
+    "party": "PSC",
+    "seats": 10,
+    "votes": 951757,
+    "pct": 29.67,
+    "group": "PSOE"
+   },
+   {
+    "party": "ERC",
+    "seats": 7,
+    "votes": 621012,
+    "pct": 19.36,
+    "group": "ERC"
+   },
+   {
+    "party": "PP",
+    "seats": 6,
+    "votes": 550894,
+    "pct": 17.17,
+    "group": "PP"
+   },
+   {
+    "party": "VOX",
+    "seats": 3,
+    "votes": 328180,
+    "pct": 10.23,
+    "group": "VOX"
+   },
+   {
+    "party": "COMUNS-FRONT AMPLI",
+    "seats": 3,
+    "votes": 312642,
+    "pct": 9.74,
+    "group": "FA"
+   },
+   {
+    "party": "JxCat",
+    "seats": 3,
+    "votes": 282308,
+    "pct": 8.8,
+    "group": "JxCat"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 53423,
+    "pct": 1.66,
+    "group": "SALF"
+   },
+   {
+    "party": "ALHORA",
+    "seats": 0,
+    "votes": 40980,
+    "pct": 1.27,
+    "group": "ALHORA"
+   },
+   {
+    "party": "D21",
+    "seats": 0,
+    "votes": 11384,
+    "pct": 0.35,
+    "group": "D21"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 10839,
+    "pct": 0.33,
+    "group": "FO"
+   },
+   {
+    "party": "PCTC",
+    "seats": 0,
+    "votes": 4643,
+    "pct": 0.14,
+    "group": "PCTC"
+   }
+  ],
+  "last": "ERC",
+  "closest": "PSC",
+  "remaining": 24120,
+  "valid": 3207147,
+  "winner": "PSOE",
+  "winner_label": "PSC",
+  "winner_pct": 29.67
+ },
+ {
+  "community": "País Vasco",
+  "province": "Bizkaia",
+  "counted": 100.0,
+  "seats": 8,
+  "rows": [
+   {
+    "party": "PSE-EE (PSOE)",
+    "seats": 3,
+    "votes": 205995,
+    "pct": 28.49,
+    "group": "PSOE"
+   },
+   {
+    "party": "EH Bildu",
+    "seats": 2,
+    "votes": 204017,
+    "pct": 28.22,
+    "group": "EH BILDU"
+   },
+   {
+    "party": "EAJ-PNV",
+    "seats": 2,
+    "votes": 149914,
+    "pct": 20.74,
+    "group": "EAJ-PNV"
+   },
+   {
+    "party": "PP",
+    "seats": 1,
+    "votes": 103256,
+    "pct": 14.28,
+    "group": "PP"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 25208,
+    "pct": 3.48,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 19310,
+    "pct": 2.67,
+    "group": "FA"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 2725,
+    "pct": 0.37,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 2386,
+    "pct": 0.33,
+    "group": "PACMA"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1856,
+    "pct": 0.25,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 1137,
+    "pct": 0.15,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PCTE/ELAK",
+    "seats": 0,
+    "votes": 676,
+    "pct": 0.09,
+    "group": "PCTE/ELAK"
+   }
+  ],
+  "last": "PSE-EE (PSOE)",
+  "closest": "EH Bildu",
+  "remaining": 1979,
+  "valid": 722818,
+  "winner": "PSOE",
+  "winner_label": "PSE-EE (PSOE)",
+  "winner_pct": 28.49
+ },
+ {
+  "community": "Castilla y León",
+  "province": "Burgos",
+  "counted": 100.0,
+  "seats": 4,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 88831,
+    "pct": 40.2,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 77382,
+    "pct": 35.02,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 37819,
+    "pct": 17.11,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 6593,
+    "pct": 2.98,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 2781,
+    "pct": 1.25,
+    "group": "SALF"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 992,
+    "pct": 0.44,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 965,
+    "pct": 0.43,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 945,
+    "pct": 0.42,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 498,
+    "pct": 0.22,
+    "group": "PCTE"
+   }
+  ],
+  "last": "PSOE",
+  "closest": "VOX",
+  "remaining": 873,
+  "valid": 220961,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 40.2
+ },
+ {
+  "community": "Extremadura",
+  "province": "Cáceres",
+  "counted": 100.0,
+  "seats": 4,
+  "rows": [
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 96047,
+    "pct": 38.22,
+    "group": "PSOE"
+   },
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 95708,
+    "pct": 38.09,
+    "group": "PP"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 43715,
+    "pct": 17.39,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 5268,
+    "pct": 2.09,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 3176,
+    "pct": 1.26,
+    "group": "SALF"
+   },
+   {
+    "party": "NEX",
+    "seats": 0,
+    "votes": 2010,
+    "pct": 0.79,
+    "group": "NEX"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 1171,
+    "pct": 0.46,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 606,
+    "pct": 0.24,
+    "group": "FO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 240,
+    "pct": 0.09,
+    "group": "PCTE"
+   }
+  ],
+  "last": "PP",
+  "closest": "VOX",
+  "remaining": 4140,
+  "valid": 251261,
+  "winner": "PSOE",
+  "winner_label": "PSOE",
+  "winner_pct": 38.22
+ },
+ {
+  "community": "Andalucía",
+  "province": "Cádiz",
+  "counted": 100.0,
+  "seats": 8,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 3,
+    "votes": 241889,
+    "pct": 31.97,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 195205,
+    "pct": 25.8,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 2,
+    "votes": 149781,
+    "pct": 19.79,
+    "group": "VOX"
+   },
+   {
+    "party": "ADELANTE ANDALUCÍA",
+    "seats": 1,
+    "votes": 117288,
+    "pct": 15.5,
+    "group": "ADELANTE ANDALUCÍA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 21244,
+    "pct": 2.8,
+    "group": "SALF"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 14768,
+    "pct": 1.95,
+    "group": "FA"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 3218,
+    "pct": 0.42,
+    "group": "PACMA"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 1594,
+    "pct": 0.21,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1337,
+    "pct": 0.17,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 799,
+    "pct": 0.1,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 579,
+    "pct": 0.07,
+    "group": "PCTE"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PSOE",
+  "remaining": 29467,
+  "valid": 756604,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 31.97
+ },
+ {
+  "community": "Cantabria",
+  "province": "Cantabria",
+  "counted": 100.0,
+  "seats": 5,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 164195,
+    "pct": 43.37,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 131289,
+    "pct": 34.68,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 62788,
+    "pct": 16.58,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 9612,
+    "pct": 2.53,
+    "group": "FA"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 1754,
+    "pct": 0.46,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1738,
+    "pct": 0.45,
+    "group": "FO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 883,
+    "pct": 0.23,
+    "group": "PCTE"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PP",
+  "remaining": 24170,
+  "valid": 378554,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 43.37
+ },
+ {
+  "community": "Comunitat Valenciana",
+  "province": "Castelló/Castellón",
+  "counted": 100.0,
+  "seats": 5,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 117506,
+    "pct": 33.74,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 103030,
+    "pct": 29.59,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 70908,
+    "pct": 20.36,
+    "group": "VOX"
+   },
+   {
+    "party": "COMPROMIS-EUPV-PODEM-ERPV",
+    "seats": 0,
+    "votes": 40258,
+    "pct": 11.56,
+    "group": "COMPROMIS-EUPV-PODEM-ERPV"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 7287,
+    "pct": 2.09,
+    "group": "SALF"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 1756,
+    "pct": 0.5,
+    "group": "PACMA"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1456,
+    "pct": 0.41,
+    "group": "FO"
+   },
+   {
+    "party": "PARTIDO AUTÓNOMOS",
+    "seats": 0,
+    "votes": 636,
+    "pct": 0.18,
+    "group": "PARTIDO AUTÓNOMOS"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 425,
+    "pct": 0.12,
+    "group": "PCTE"
+   },
+   {
+    "party": "FE de las JONS",
+    "seats": 0,
+    "votes": 328,
+    "pct": 0.09,
+    "group": "FE de las JONS"
+   }
+  ],
+  "last": "PSOE",
+  "closest": "COMPROMIS-EUPV-PODEM-ERPV",
+  "remaining": 11258,
+  "valid": 348174,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 33.74
+ },
+ {
+  "community": "Ciudad Autónoma de Ceuta",
+  "province": "Ceuta",
+  "counted": 100.0,
+  "seats": 1,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 1,
+    "votes": 20407,
+    "pct": 44.65,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 0,
+    "votes": 17221,
+    "pct": 37.68,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 6921,
+    "pct": 15.14,
+    "group": "VOX"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 301,
+    "pct": 0.65,
+    "group": "SALF"
+   },
+   {
+    "party": "PAZ,CASA Y TRABAJO",
+    "seats": 0,
+    "votes": 220,
+    "pct": 0.48,
+    "group": "PAZ,CASA Y TRABAJO"
+   },
+   {
+    "party": "FRENTE OBRERO",
+    "seats": 0,
+    "votes": 164,
+    "pct": 0.35,
+    "group": "FRENTE OBRERO"
+   }
+  ],
+  "last": "PP",
+  "closest": "PSOE",
+  "remaining": 3187,
+  "valid": 45701,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 44.65
+ },
+ {
+  "community": "Castilla-La Mancha",
+  "province": "Ciudad Real",
+  "counted": 100.0,
+  "seats": 5,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 130827,
+    "pct": 42.62,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 100872,
+    "pct": 32.86,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 60371,
+    "pct": 19.66,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 7259,
+    "pct": 2.36,
+    "group": "FA"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1342,
+    "pct": 0.43,
+    "group": "FO"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 975,
+    "pct": 0.31,
+    "group": "PODEMOS"
+   }
+  ],
+  "last": "PSOE",
+  "closest": "PP",
+  "remaining": 20482,
+  "valid": 306955,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 42.62
+ },
+ {
+  "community": "Andalucía",
+  "province": "Córdoba",
+  "counted": 100.0,
+  "seats": 6,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 3,
+    "votes": 183775,
+    "pct": 36.78,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 138949,
+    "pct": 27.81,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 89237,
+    "pct": 17.86,
+    "group": "VOX"
+   },
+   {
+    "party": "ADELANTE ANDALUCÍA",
+    "seats": 0,
+    "votes": 48715,
+    "pct": 9.75,
+    "group": "ADELANTE ANDALUCÍA"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 17172,
+    "pct": 3.43,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 10362,
+    "pct": 2.07,
+    "group": "SALF"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 1467,
+    "pct": 0.29,
+    "group": "PACMA"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 1179,
+    "pct": 0.23,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "ESCAÑOS EN BLANCO",
+    "seats": 0,
+    "votes": 986,
+    "pct": 0.19,
+    "group": "ESCAÑOS EN BLANCO"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 937,
+    "pct": 0.18,
+    "group": "FO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 678,
+    "pct": 0.13,
+    "group": "PCTE"
+   },
+   {
+    "party": "FE de las JONS",
+    "seats": 0,
+    "votes": 354,
+    "pct": 0.07,
+    "group": "FE de las JONS"
+   }
+  ],
+  "last": "PP",
+  "closest": "ADELANTE ANDALUCÍA",
+  "remaining": 12544,
+  "valid": 499549,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 36.78
+ },
+ {
+  "community": "Castilla-La Mancha",
+  "province": "Cuenca",
+  "counted": 100.0,
+  "seats": 3,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 1,
+    "votes": 47174,
+    "pct": 39.41,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 1,
+    "votes": 41932,
+    "pct": 35.03,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 23917,
+    "pct": 19.98,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 2187,
+    "pct": 1.82,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 1333,
+    "pct": 1.11,
+    "group": "SALF"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 408,
+    "pct": 0.34,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 364,
+    "pct": 0.3,
+    "group": "PACMA"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 244,
+    "pct": 0.2,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 163,
+    "pct": 0.13,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 94,
+    "pct": 0.07,
+    "group": "PCTE"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PP",
+  "remaining": 661,
+  "valid": 119685,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 39.41
+ },
+ {
+  "community": "País Vasco",
+  "province": "Gipuzkoa",
+  "counted": 100.0,
+  "seats": 6,
+  "rows": [
+   {
+    "party": "EH BILDU",
+    "seats": 3,
+    "votes": 170527,
+    "pct": 38.57,
+    "group": "EH BILDU"
+   },
+   {
+    "party": "PSE-EE (PSOE)",
+    "seats": 2,
+    "votes": 111646,
+    "pct": 25.25,
+    "group": "PSOE"
+   },
+   {
+    "party": "EAJ-PNV",
+    "seats": 1,
+    "votes": 80427,
+    "pct": 18.19,
+    "group": "EAJ-PNV"
+   },
+   {
+    "party": "PP",
+    "seats": 0,
+    "votes": 48664,
+    "pct": 11.0,
+    "group": "PP"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 11602,
+    "pct": 2.62,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 9497,
+    "pct": 2.14,
+    "group": "FA"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 1668,
+    "pct": 0.37,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "ESCAÑOS EN BLANCO",
+    "seats": 0,
+    "votes": 1600,
+    "pct": 0.36,
+    "group": "ESCAÑOS EN BLANCO"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 1460,
+    "pct": 0.33,
+    "group": "PACMA"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1153,
+    "pct": 0.26,
+    "group": "FO"
+   },
+   {
+    "party": "ELAK/PCTE",
+    "seats": 0,
+    "votes": 362,
+    "pct": 0.08,
+    "group": "ELAK/PCTE"
+   }
+  ],
+  "last": "PSE-EE (PSOE)",
+  "closest": "PP",
+  "remaining": 7160,
+  "valid": 442035,
+  "winner": "EH BILDU",
+  "winner_label": "EH BILDU",
+  "winner_pct": 38.57
+ },
+ {
+  "community": "Catalunya",
+  "province": "Girona",
+  "counted": 100.0,
+  "seats": 6,
+  "rows": [
+   {
+    "party": "PSC",
+    "seats": 2,
+    "votes": 113122,
+    "pct": 28.4,
+    "group": "PSOE"
+   },
+   {
+    "party": "ERC",
+    "seats": 1,
+    "votes": 81338,
+    "pct": 20.42,
+    "group": "ERC"
+   },
+   {
+    "party": "JxCat",
+    "seats": 1,
+    "votes": 70905,
+    "pct": 17.8,
+    "group": "JxCat"
+   },
+   {
+    "party": "PP",
+    "seats": 1,
+    "votes": 49878,
+    "pct": 12.52,
+    "group": "PP"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 49119,
+    "pct": 12.33,
+    "group": "VOX"
+   },
+   {
+    "party": "COMUNS-FRONT AMPLI",
+    "seats": 0,
+    "votes": 16773,
+    "pct": 4.21,
+    "group": "FA"
+   },
+   {
+    "party": "ALHORA",
+    "seats": 0,
+    "votes": 6959,
+    "pct": 1.74,
+    "group": "ALHORA"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 3377,
+    "pct": 0.84,
+    "group": "PACMA"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1243,
+    "pct": 0.31,
+    "group": "FO"
+   },
+   {
+    "party": "PCTC",
+    "seats": 0,
+    "votes": 653,
+    "pct": 0.16,
+    "group": "PCTC"
+   }
+  ],
+  "last": "VOX",
+  "closest": "ERC",
+  "remaining": 16901,
+  "valid": 398261,
+  "winner": "PSOE",
+  "winner_label": "PSC",
+  "winner_pct": 28.4
+ },
+ {
+  "community": "Andalucía",
+  "province": "Granada",
+  "counted": 100.0,
+  "seats": 7,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 3,
+    "votes": 201709,
+    "pct": 34.87,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 172788,
+    "pct": 29.87,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 2,
+    "votes": 121281,
+    "pct": 20.97,
+    "group": "VOX"
+   },
+   {
+    "party": "ADELANTE ANDALUCÍA",
+    "seats": 0,
+    "votes": 46051,
+    "pct": 7.96,
+    "group": "ADELANTE ANDALUCÍA"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 13363,
+    "pct": 2.31,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 11504,
+    "pct": 1.98,
+    "group": "SALF"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 1802,
+    "pct": 0.31,
+    "group": "PACMA"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 1653,
+    "pct": 0.28,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 966,
+    "pct": 0.16,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 668,
+    "pct": 0.11,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 587,
+    "pct": 0.1,
+    "group": "PCTE"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PSOE",
+  "remaining": 9134,
+  "valid": 578347,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 34.87
+ },
+ {
+  "community": "Castilla-La Mancha",
+  "province": "Guadalajara",
+  "counted": 100.0,
+  "seats": 3,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 1,
+    "votes": 59291,
+    "pct": 36.07,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 1,
+    "votes": 52797,
+    "pct": 32.11,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 37405,
+    "pct": 22.75,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 6020,
+    "pct": 3.66,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 3721,
+    "pct": 2.26,
+    "group": "SALF"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 846,
+    "pct": 0.51,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 596,
+    "pct": 0.36,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 525,
+    "pct": 0.31,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 288,
+    "pct": 0.17,
+    "group": "PCTE"
+   },
+   {
+    "party": "FE de las JONS",
+    "seats": 0,
+    "votes": 259,
+    "pct": 0.15,
+    "group": "FE de las JONS"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PP",
+  "remaining": 15520,
+  "valid": 164375,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 36.07
+ },
+ {
+  "community": "Andalucía",
+  "province": "Huelva",
+  "counted": 100.0,
+  "seats": 5,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 103287,
+    "pct": 33.99,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 97525,
+    "pct": 32.09,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 61988,
+    "pct": 20.39,
+    "group": "VOX"
+   },
+   {
+    "party": "ADELANTE ANDALUCÍA",
+    "seats": 0,
+    "votes": 21972,
+    "pct": 7.23,
+    "group": "ADELANTE ANDALUCÍA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 7620,
+    "pct": 2.5,
+    "group": "SALF"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 5188,
+    "pct": 1.7,
+    "group": "FA"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 1102,
+    "pct": 0.36,
+    "group": "PACMA"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 771,
+    "pct": 0.25,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 477,
+    "pct": 0.15,
+    "group": "FO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 234,
+    "pct": 0.07,
+    "group": "PCTE"
+   }
+  ],
+  "last": "PSOE",
+  "closest": "ADELANTE ANDALUCÍA",
+  "remaining": 26791,
+  "valid": 303873,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 33.99
+ },
+ {
+  "community": "Aragón",
+  "province": "Huesca",
+  "counted": 100.0,
+  "seats": 3,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 49058,
+    "pct": 37.95,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 1,
+    "votes": 44357,
+    "pct": 34.31,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 21930,
+    "pct": 16.96,
+    "group": "VOX"
+   },
+   {
+    "party": "CHA-IU-MS-FRENTE AMPLIO",
+    "seats": 0,
+    "votes": 7844,
+    "pct": 6.06,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 1684,
+    "pct": 1.3,
+    "group": "SALF"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 522,
+    "pct": 0.4,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 509,
+    "pct": 0.39,
+    "group": "FO"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 483,
+    "pct": 0.37,
+    "group": "PACMA"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 228,
+    "pct": 0.17,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "FIA",
+    "seats": 0,
+    "votes": 179,
+    "pct": 0.13,
+    "group": "FIA"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 168,
+    "pct": 0.12,
+    "group": "PCTE"
+   }
+  ],
+  "last": "PP",
+  "closest": "VOX",
+  "remaining": 2600,
+  "valid": 129270,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 37.95
+ },
+ {
+  "community": "Illes Balears",
+  "province": "Illes Balears",
+  "counted": 100.0,
+  "seats": 8,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 3,
+    "votes": 205728,
+    "pct": 34.54,
+    "group": "PP"
+   },
+   {
+    "party": "PSIB-PSOE",
+    "seats": 2,
+    "votes": 163370,
+    "pct": 27.43,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 2,
+    "votes": 120627,
+    "pct": 20.25,
+    "group": "VOX"
+   },
+   {
+    "party": "ARAMÉS-EU-MS",
+    "seats": 1,
+    "votes": 76139,
+    "pct": 12.78,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 16065,
+    "pct": 2.69,
+    "group": "SALF"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 3030,
+    "pct": 0.5,
+    "group": "FO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 1316,
+    "pct": 0.22,
+    "group": "PCTE"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PSIB-PSOE",
+  "remaining": 17571,
+  "valid": 595456,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 34.54
+ },
+ {
+  "community": "Andalucía",
+  "province": "Jaén",
+  "counted": 100.0,
+  "seats": 5,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 145634,
+    "pct": 36.38,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 136908,
+    "pct": 34.2,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 80313,
+    "pct": 20.06,
+    "group": "VOX"
+   },
+   {
+    "party": "ADELANTE ANDALUCÍA",
+    "seats": 0,
+    "votes": 14798,
+    "pct": 3.69,
+    "group": "ADELANTE ANDALUCÍA"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 8009,
+    "pct": 2.0,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 6429,
+    "pct": 1.6,
+    "group": "SALF"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 1329,
+    "pct": 0.33,
+    "group": "PACMA"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 1178,
+    "pct": 0.29,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 623,
+    "pct": 0.15,
+    "group": "FO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 462,
+    "pct": 0.11,
+    "group": "PCTE"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 341,
+    "pct": 0.08,
+    "group": "MUNDO+JUSTO"
+   }
+  ],
+  "last": "PSOE",
+  "closest": "ADELANTE ANDALUCÍA",
+  "remaining": 53657,
+  "valid": 400275,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 36.38
+ },
+ {
+  "community": "La Rioja",
+  "province": "La Rioja",
+  "counted": 100.0,
+  "seats": 4,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 75654,
+    "pct": 39.19,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 71070,
+    "pct": 36.82,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 34072,
+    "pct": 17.65,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 4387,
+    "pct": 2.27,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 1901,
+    "pct": 0.98,
+    "group": "SALF"
+   },
+   {
+    "party": "ESCAÑOS EN BLANCO",
+    "seats": 0,
+    "votes": 917,
+    "pct": 0.47,
+    "group": "ESCAÑOS EN BLANCO"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 698,
+    "pct": 0.36,
+    "group": "PACMA"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 602,
+    "pct": 0.31,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 473,
+    "pct": 0.24,
+    "group": "FO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 298,
+    "pct": 0.15,
+    "group": "PCTE"
+   }
+  ],
+  "last": "PSOE",
+  "closest": "VOX",
+  "remaining": 1464,
+  "valid": 193011,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 39.19
+ },
+ {
+  "community": "Canarias",
+  "province": "Las Palmas",
+  "counted": 100.0,
+  "seats": 8,
+  "rows": [
+   {
+    "party": "PSOE",
+    "seats": 3,
+    "votes": 183235,
+    "pct": 28.88,
+    "group": "PSOE"
+   },
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 178195,
+    "pct": 28.09,
+    "group": "PP"
+   },
+   {
+    "party": "VOX",
+    "seats": 2,
+    "votes": 121091,
+    "pct": 19.09,
+    "group": "VOX"
+   },
+   {
+    "party": "1.ºCAN-CCa",
+    "seats": 1,
+    "votes": 69624,
+    "pct": 10.97,
+    "group": "CCa"
+   },
+   {
+    "party": "NC-BC, PODEMOS, IU, SUMAR",
+    "seats": 0,
+    "votes": 47309,
+    "pct": 7.45,
+    "group": "NC-BC, PODEMOS, IU, SUMAR"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 18102,
+    "pct": 2.85,
+    "group": "SALF"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 2885,
+    "pct": 0.45,
+    "group": "PACMA"
+   },
+   {
+    "party": "D.R.G",
+    "seats": 0,
+    "votes": 2636,
+    "pct": 0.41,
+    "group": "D.R.G"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1836,
+    "pct": 0.28,
+    "group": "FO"
+   },
+   {
+    "party": "ESCAÑOS EN BLANCO",
+    "seats": 0,
+    "votes": 1168,
+    "pct": 0.18,
+    "group": "ESCAÑOS EN BLANCO"
+   },
+   {
+    "party": "LIB",
+    "seats": 0,
+    "votes": 1132,
+    "pct": 0.17,
+    "group": "LIB"
+   },
+   {
+    "party": "PCPC",
+    "seats": 0,
+    "votes": 963,
+    "pct": 0.15,
+    "group": "PCPC"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 675,
+    "pct": 0.1,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 457,
+    "pct": 0.07,
+    "group": "PCTE"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PP",
+  "remaining": 3442,
+  "valid": 634288,
+  "winner": "PSOE",
+  "winner_label": "PSOE",
+  "winner_pct": 28.88
+ },
+ {
+  "community": "Castilla y León",
+  "province": "León",
+  "counted": 100.0,
+  "seats": 4,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 115155,
+    "pct": 39.65,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 106084,
+    "pct": 36.52,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 49233,
+    "pct": 16.95,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 6045,
+    "pct": 2.08,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 3053,
+    "pct": 1.05,
+    "group": "SALF"
+   },
+   {
+    "party": "PREPAL",
+    "seats": 0,
+    "votes": 1749,
+    "pct": 0.6,
+    "group": "PREPAL"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 1000,
+    "pct": 0.34,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 865,
+    "pct": 0.29,
+    "group": "PACMA"
+   },
+   {
+    "party": "ESCAÑOS EN BLANCO",
+    "seats": 0,
+    "votes": 856,
+    "pct": 0.29,
+    "group": "ESCAÑOS EN BLANCO"
+   },
+   {
+    "party": "P. ALANTRE",
+    "seats": 0,
+    "votes": 728,
+    "pct": 0.25,
+    "group": "P. ALANTRE"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 689,
+    "pct": 0.23,
+    "group": "FO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 442,
+    "pct": 0.15,
+    "group": "PCTE"
+   }
+  ],
+  "last": "PSOE",
+  "closest": "VOX",
+  "remaining": 3810,
+  "valid": 290425,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 39.65
+ },
+ {
+  "community": "Catalunya",
+  "province": "Lleida",
+  "counted": 99.95,
+  "seats": 4,
+  "rows": [
+   {
+    "party": "PSC",
+    "seats": 1,
+    "votes": 60244,
+    "pct": 27.38,
+    "group": "PSOE"
+   },
+   {
+    "party": "ERC",
+    "seats": 1,
+    "votes": 51467,
+    "pct": 23.39,
+    "group": "ERC"
+   },
+   {
+    "party": "PP",
+    "seats": 1,
+    "votes": 37510,
+    "pct": 17.05,
+    "group": "PP"
+   },
+   {
+    "party": "JxCat",
+    "seats": 1,
+    "votes": 34823,
+    "pct": 15.83,
+    "group": "JxCat"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 22493,
+    "pct": 10.22,
+    "group": "VOX"
+   },
+   {
+    "party": "COMUNS-FRONT AMPLI",
+    "seats": 0,
+    "votes": 5517,
+    "pct": 2.5,
+    "group": "FA"
+   },
+   {
+    "party": "ALHORA",
+    "seats": 0,
+    "votes": 2632,
+    "pct": 1.19,
+    "group": "ALHORA"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 1343,
+    "pct": 0.61,
+    "group": "PACMA"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 636,
+    "pct": 0.28,
+    "group": "FO"
+   },
+   {
+    "party": "PCTC",
+    "seats": 0,
+    "votes": 340,
+    "pct": 0.15,
+    "group": "PCTC"
+   }
+  ],
+  "last": "JxCat",
+  "closest": "PSC",
+  "remaining": 9403,
+  "valid": 219963,
+  "winner": "PSOE",
+  "winner_label": "PSC",
+  "winner_pct": 27.38
+ },
+ {
+  "community": "Galicia",
+  "province": "Lugo",
+  "counted": 100.0,
+  "seats": 4,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 3,
+    "votes": 102807,
+    "pct": 49.93,
+    "group": "PP"
+   },
+   {
+    "party": "PSdeG-PSOE",
+    "seats": 1,
+    "votes": 61268,
+    "pct": 29.75,
+    "group": "PSOE"
+   },
+   {
+    "party": "BNG",
+    "seats": 0,
+    "votes": 24284,
+    "pct": 11.79,
+    "group": "BNG"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 11447,
+    "pct": 5.56,
+    "group": "VOX"
+   },
+   {
+    "party": "FRENTE AMPLIO-FRONTE AMPLA",
+    "seats": 0,
+    "votes": 1550,
+    "pct": 0.75,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 1311,
+    "pct": 0.63,
+    "group": "SALF"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 396,
+    "pct": 0.19,
+    "group": "FO"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 313,
+    "pct": 0.15,
+    "group": "PODEMOS"
+   }
+  ],
+  "last": "PP",
+  "closest": "PSdeG-PSOE",
+  "remaining": 7271,
+  "valid": 205879,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 49.93
+ },
+ {
+  "community": "Comunidad de Madrid",
+  "province": "Madrid",
+  "counted": 100.0,
+  "seats": 38,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 17,
+    "votes": 1660453,
+    "pct": 40.04,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 10,
+    "votes": 1044641,
+    "pct": 25.19,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 6,
+    "votes": 669480,
+    "pct": 16.14,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 5,
+    "votes": 513897,
+    "pct": 12.39,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 62033,
+    "pct": 1.49,
+    "group": "SALF"
+   },
+   {
+    "party": "D21",
+    "seats": 0,
+    "votes": 41878,
+    "pct": 1.01,
+    "group": "D21"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 41526,
+    "pct": 1.0,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 18265,
+    "pct": 0.44,
+    "group": "PACMA"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 15559,
+    "pct": 0.37,
+    "group": "FO"
+   },
+   {
+    "party": "IE",
+    "seats": 0,
+    "votes": 6686,
+    "pct": 0.16,
+    "group": "IE"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 5254,
+    "pct": 0.12,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "FE de las JONS",
+    "seats": 0,
+    "votes": 4453,
+    "pct": 0.1,
+    "group": "FE de las JONS"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 3958,
+    "pct": 0.09,
+    "group": "PCTE"
+   },
+   {
+    "party": "PH",
+    "seats": 0,
+    "votes": 2307,
+    "pct": 0.05,
+    "group": "PH"
+   }
+  ],
+  "last": "PP",
+  "closest": "VOX",
+  "remaining": 14236,
+  "valid": 4146288,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 40.04
+ },
+ {
+  "community": "Andalucía",
+  "province": "Málaga",
+  "counted": 100.0,
+  "seats": 11,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 4,
+    "votes": 332746,
+    "pct": 35.6,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 3,
+    "votes": 219759,
+    "pct": 23.51,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 3,
+    "votes": 204825,
+    "pct": 21.91,
+    "group": "VOX"
+   },
+   {
+    "party": "ADELANTE ANDALUCÍA",
+    "seats": 1,
+    "votes": 103562,
+    "pct": 11.08,
+    "group": "ADELANTE ANDALUCÍA"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 26617,
+    "pct": 2.84,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 25630,
+    "pct": 2.74,
+    "group": "SALF"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 4850,
+    "pct": 0.51,
+    "group": "PACMA"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 2273,
+    "pct": 0.24,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1568,
+    "pct": 0.16,
+    "group": "FO"
+   },
+   {
+    "party": "29",
+    "seats": 0,
+    "votes": 1501,
+    "pct": 0.16,
+    "group": "29"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 756,
+    "pct": 0.08,
+    "group": "PCTE"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PP",
+  "remaining": 8630,
+  "valid": 934443,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 35.6
+ },
+ {
+  "community": "Ciudad Autónoma de Melilla",
+  "province": "Melilla",
+  "counted": 100.0,
+  "seats": 1,
+  "rows": [
+   {
+    "party": "PSOE",
+    "seats": 1,
+    "votes": 19990,
+    "pct": 50.01,
+    "group": "PSOE"
+   },
+   {
+    "party": "PP",
+    "seats": 0,
+    "votes": 15308,
+    "pct": 38.29,
+    "group": "PP"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 3681,
+    "pct": 9.2,
+    "group": "VOX"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 423,
+    "pct": 1.05,
+    "group": "SALF"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 131,
+    "pct": 0.32,
+    "group": "FO"
+   }
+  ],
+  "last": "PSOE",
+  "closest": "PP",
+  "remaining": 4683,
+  "valid": 39972,
+  "winner": "PSOE",
+  "winner_label": "PSOE",
+  "winner_pct": 50.01
+ },
+ {
+  "community": "Región de Murcia",
+  "province": "Murcia",
+  "counted": 100.0,
+  "seats": 10,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 4,
+    "votes": 352523,
+    "pct": 40.39,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 3,
+    "votes": 229612,
+    "pct": 26.3,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 3,
+    "votes": 217539,
+    "pct": 24.92,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 32263,
+    "pct": 3.69,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 18881,
+    "pct": 2.16,
+    "group": "SALF"
+   },
+   {
+    "party": "ESCAÑOS EN BLANCO",
+    "seats": 0,
+    "votes": 3901,
+    "pct": 0.44,
+    "group": "ESCAÑOS EN BLANCO"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 3228,
+    "pct": 0.36,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 2577,
+    "pct": 0.29,
+    "group": "FO"
+   },
+   {
+    "party": "3e",
+    "seats": 0,
+    "votes": 1648,
+    "pct": 0.18,
+    "group": "3e"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 963,
+    "pct": 0.11,
+    "group": "PCTE"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PP",
+  "remaining": 10043,
+  "valid": 872788,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 40.39
+ },
+ {
+  "community": "Comunidad Foral de Navarra",
+  "province": "Navarra",
+  "counted": 100.0,
+  "seats": 5,
+  "rows": [
+   {
+    "party": "PSN-PSOE",
+    "seats": 2,
+    "votes": 125518,
+    "pct": 31.69,
+    "group": "PSOE"
+   },
+   {
+    "party": "UPN-PP",
+    "seats": 2,
+    "votes": 118540,
+    "pct": 29.92,
+    "group": "UPN-PP"
+   },
+   {
+    "party": "EH BILDU",
+    "seats": 1,
+    "votes": 85558,
+    "pct": 21.6,
+    "group": "EH BILDU"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 32022,
+    "pct": 8.08,
+    "group": "VOX"
+   },
+   {
+    "party": "FRENTE AMPLIO-FRONTE ZABALA",
+    "seats": 0,
+    "votes": 13789,
+    "pct": 3.48,
+    "group": "FA"
+   },
+   {
+    "party": "GBAI",
+    "seats": 0,
+    "votes": 6090,
+    "pct": 1.53,
+    "group": "GBAI"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 3019,
+    "pct": 0.76,
+    "group": "SALF"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 1457,
+    "pct": 0.36,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 1275,
+    "pct": 0.32,
+    "group": "PACMA"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1199,
+    "pct": 0.3,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 962,
+    "pct": 0.24,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "EGUZKILORE",
+    "seats": 0,
+    "votes": 412,
+    "pct": 0.1,
+    "group": "EGUZKILORE"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 379,
+    "pct": 0.09,
+    "group": "PCTE"
+   }
+  ],
+  "last": "UPN-PP",
+  "closest": "VOX",
+  "remaining": 27249,
+  "valid": 396061,
+  "winner": "PSOE",
+  "winner_label": "PSN-PSOE",
+  "winner_pct": 31.69
+ },
+ {
+  "community": "Galicia",
+  "province": "Ourense",
+  "counted": 100.0,
+  "seats": 4,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 3,
+    "votes": 96775,
+    "pct": 50.3,
+    "group": "PP"
+   },
+   {
+    "party": "PSdeG-PSOE",
+    "seats": 1,
+    "votes": 56507,
+    "pct": 29.37,
+    "group": "PSOE"
+   },
+   {
+    "party": "BNG",
+    "seats": 0,
+    "votes": 22282,
+    "pct": 11.58,
+    "group": "BNG"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 11065,
+    "pct": 5.75,
+    "group": "VOX"
+   },
+   {
+    "party": "FRENTE AMPLIO-FRONTE AMPLA",
+    "seats": 0,
+    "votes": 1312,
+    "pct": 0.68,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 1249,
+    "pct": 0.64,
+    "group": "SALF"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 313,
+    "pct": 0.16,
+    "group": "FO"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 253,
+    "pct": 0.13,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 187,
+    "pct": 0.09,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PCTG",
+    "seats": 0,
+    "votes": 87,
+    "pct": 0.04,
+    "group": "PCTG"
+   }
+  ],
+  "last": "PP",
+  "closest": "PSdeG-PSOE",
+  "remaining": 8010,
+  "valid": 192385,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 50.3
+ },
+ {
+  "community": "Castilla y León",
+  "province": "Palencia",
+  "counted": 100.0,
+  "seats": 3,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 43753,
+    "pct": 42.45,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 1,
+    "votes": 35412,
+    "pct": 34.35,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 17426,
+    "pct": 16.9,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 2102,
+    "pct": 2.03,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 1157,
+    "pct": 1.12,
+    "group": "SALF"
+   },
+   {
+    "party": "ESCAÑOS EN BLANCO",
+    "seats": 0,
+    "votes": 373,
+    "pct": 0.36,
+    "group": "ESCAÑOS EN BLANCO"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 344,
+    "pct": 0.33,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 285,
+    "pct": 0.27,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 227,
+    "pct": 0.22,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 114,
+    "pct": 0.11,
+    "group": "PCTE"
+   },
+   {
+    "party": "FE de las JONS",
+    "seats": 0,
+    "votes": 108,
+    "pct": 0.1,
+    "group": "FE de las JONS"
+   }
+  ],
+  "last": "PP",
+  "closest": "VOX",
+  "remaining": 4451,
+  "valid": 103062,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 42.45
+ },
+ {
+  "community": "Galicia",
+  "province": "Pontevedra",
+  "counted": 100.0,
+  "seats": 7,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 3,
+    "votes": 240551,
+    "pct": 39.09,
+    "group": "PP"
+   },
+   {
+    "party": "PSdeG-PSOE",
+    "seats": 3,
+    "votes": 195824,
+    "pct": 31.82,
+    "group": "PSOE"
+   },
+   {
+    "party": "BNG",
+    "seats": 1,
+    "votes": 105141,
+    "pct": 17.08,
+    "group": "BNG"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 42628,
+    "pct": 6.92,
+    "group": "VOX"
+   },
+   {
+    "party": "FRENTE AMPLIO - FRONTE AMPLA",
+    "seats": 0,
+    "votes": 13161,
+    "pct": 2.13,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 6114,
+    "pct": 0.99,
+    "group": "SALF"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 1635,
+    "pct": 0.26,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "ESCAÑOS EN BLANCO",
+    "seats": 0,
+    "votes": 1448,
+    "pct": 0.23,
+    "group": "ESCAÑOS EN BLANCO"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1360,
+    "pct": 0.22,
+    "group": "FO"
+   },
+   {
+    "party": "PCTG",
+    "seats": 0,
+    "votes": 433,
+    "pct": 0.07,
+    "group": "PCTG"
+   }
+  ],
+  "last": "PSdeG-PSOE",
+  "closest": "PP",
+  "remaining": 20548,
+  "valid": 615373,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 39.09
+ },
+ {
+  "community": "Castilla y León",
+  "province": "Salamanca",
+  "counted": 100.0,
+  "seats": 4,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 101267,
+    "pct": 47.21,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 1,
+    "votes": 64277,
+    "pct": 29.96,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 37424,
+    "pct": 17.44,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 3843,
+    "pct": 1.79,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 2100,
+    "pct": 0.97,
+    "group": "SALF"
+   },
+   {
+    "party": "PREPAL",
+    "seats": 0,
+    "votes": 742,
+    "pct": 0.34,
+    "group": "PREPAL"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 698,
+    "pct": 0.32,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 455,
+    "pct": 0.21,
+    "group": "FO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 294,
+    "pct": 0.13,
+    "group": "PCTE"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PSOE",
+  "remaining": 10572,
+  "valid": 214495,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 47.21
+ },
+ {
+  "community": "Canarias",
+  "province": "Santa Cruz de Tenerife",
+  "counted": 100.0,
+  "seats": 7,
+  "rows": [
+   {
+    "party": "PSOE",
+    "seats": 3,
+    "votes": 176703,
+    "pct": 30.03,
+    "group": "PSOE"
+   },
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 175015,
+    "pct": 29.75,
+    "group": "PP"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 114649,
+    "pct": 19.48,
+    "group": "VOX"
+   },
+   {
+    "party": "CCa-1ºCAN",
+    "seats": 1,
+    "votes": 59442,
+    "pct": 10.1,
+    "group": "CCa"
+   },
+   {
+    "party": "NC-BC, PODEMOS, IU, SUMAR",
+    "seats": 0,
+    "votes": 30048,
+    "pct": 5.1,
+    "group": "NC-BC, PODEMOS, IU, SUMAR"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 16137,
+    "pct": 2.74,
+    "group": "SALF"
+   },
+   {
+    "party": "D.R.G",
+    "seats": 0,
+    "votes": 4662,
+    "pct": 0.79,
+    "group": "D.R.G"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 3258,
+    "pct": 0.55,
+    "group": "PACMA"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1524,
+    "pct": 0.25,
+    "group": "FO"
+   },
+   {
+    "party": "LIB",
+    "seats": 0,
+    "votes": 913,
+    "pct": 0.15,
+    "group": "LIB"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 505,
+    "pct": 0.08,
+    "group": "PCTE"
+   },
+   {
+    "party": "PARTIDO AUTÓNOMOS",
+    "seats": 0,
+    "votes": 483,
+    "pct": 0.08,
+    "group": "PARTIDO AUTÓNOMOS"
+   }
+  ],
+  "last": "PSOE",
+  "closest": "PP",
+  "remaining": 1689,
+  "valid": 588253,
+  "winner": "PSOE",
+  "winner_label": "PSOE",
+  "winner_pct": 30.03
+ },
+ {
+  "community": "Castilla y León",
+  "province": "Segovia",
+  "counted": 100.0,
+  "seats": 3,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 41541,
+    "pct": 43.59,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 1,
+    "votes": 30262,
+    "pct": 31.75,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 16867,
+    "pct": 17.7,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 2636,
+    "pct": 2.76,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 1108,
+    "pct": 1.16,
+    "group": "SALF"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 429,
+    "pct": 0.45,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 293,
+    "pct": 0.3,
+    "group": "FO"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 277,
+    "pct": 0.29,
+    "group": "PACMA"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 230,
+    "pct": 0.24,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 120,
+    "pct": 0.12,
+    "group": "PCTE"
+   }
+  ],
+  "last": "PP",
+  "closest": "VOX",
+  "remaining": 3904,
+  "valid": 95291,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 43.59
+ },
+ {
+  "community": "Andalucía",
+  "province": "Sevilla",
+  "counted": 99.93,
+  "seats": 12,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 4,
+    "votes": 398405,
+    "pct": 31.91,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 4,
+    "votes": 359476,
+    "pct": 28.8,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 2,
+    "votes": 209966,
+    "pct": 16.82,
+    "group": "VOX"
+   },
+   {
+    "party": "ADELANTE ANDALUCÍA",
+    "seats": 2,
+    "votes": 181034,
+    "pct": 14.5,
+    "group": "ADELANTE ANDALUCÍA"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 38043,
+    "pct": 3.04,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 32498,
+    "pct": 2.6,
+    "group": "SALF"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 5059,
+    "pct": 0.4,
+    "group": "PACMA"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 4477,
+    "pct": 0.35,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 2318,
+    "pct": 0.18,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 1150,
+    "pct": 0.09,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 993,
+    "pct": 0.07,
+    "group": "PCTE"
+   }
+  ],
+  "last": "PSOE",
+  "closest": "PP",
+  "remaining": 50941,
+  "valid": 1248144,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 31.91
+ },
+ {
+  "community": "Castilla y León",
+  "province": "Soria",
+  "counted": 100.0,
+  "seats": 2,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 1,
+    "votes": 23794,
+    "pct": 44.41,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 1,
+    "votes": 17191,
+    "pct": 32.09,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 6107,
+    "pct": 11.4,
+    "group": "VOX"
+   },
+   {
+    "party": "SY",
+    "seats": 0,
+    "votes": 4248,
+    "pct": 7.92,
+    "group": "SY"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 753,
+    "pct": 1.4,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 357,
+    "pct": 0.66,
+    "group": "SALF"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 175,
+    "pct": 0.32,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "ESCAÑOS EN BLANCO",
+    "seats": 0,
+    "votes": 93,
+    "pct": 0.17,
+    "group": "ESCAÑOS EN BLANCO"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 74,
+    "pct": 0.13,
+    "group": "FO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 65,
+    "pct": 0.12,
+    "group": "PCTE"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 20,
+    "pct": 0.03,
+    "group": "MUNDO+JUSTO"
+   }
+  ],
+  "last": "PSOE",
+  "closest": "PP",
+  "remaining": 10589,
+  "valid": 53569,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 44.41
+ },
+ {
+  "community": "Catalunya",
+  "province": "Tarragona",
+  "counted": 100.0,
+  "seats": 6,
+  "rows": [
+   {
+    "party": "PSC",
+    "seats": 2,
+    "votes": 131612,
+    "pct": 29.47,
+    "group": "PSOE"
+   },
+   {
+    "party": "ERC",
+    "seats": 2,
+    "votes": 95703,
+    "pct": 21.42,
+    "group": "ERC"
+   },
+   {
+    "party": "PP",
+    "seats": 1,
+    "votes": 69946,
+    "pct": 15.66,
+    "group": "PP"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 65835,
+    "pct": 14.74,
+    "group": "VOX"
+   },
+   {
+    "party": "JxCat",
+    "seats": 0,
+    "votes": 40859,
+    "pct": 9.14,
+    "group": "JxCat"
+   },
+   {
+    "party": "COMUNS-FRONT AMPLI",
+    "seats": 0,
+    "votes": 19167,
+    "pct": 4.29,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 9321,
+    "pct": 2.08,
+    "group": "SALF"
+   },
+   {
+    "party": "ALHORA",
+    "seats": 0,
+    "votes": 3557,
+    "pct": 0.79,
+    "group": "ALHORA"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 2994,
+    "pct": 0.67,
+    "group": "PACMA"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1234,
+    "pct": 0.27,
+    "group": "FO"
+   },
+   {
+    "party": "PCTC",
+    "seats": 0,
+    "votes": 515,
+    "pct": 0.11,
+    "group": "PCTC"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 462,
+    "pct": 0.1,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "CNV",
+    "seats": 0,
+    "votes": 256,
+    "pct": 0.05,
+    "group": "CNV"
+   }
+  ],
+  "last": "ERC",
+  "closest": "JxCat",
+  "remaining": 6993,
+  "valid": 446589,
+  "winner": "PSOE",
+  "winner_label": "PSC",
+  "winner_pct": 29.47
+ },
+ {
+  "community": "Aragón",
+  "province": "Teruel",
+  "counted": 100.0,
+  "seats": 3,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 1,
+    "votes": 28983,
+    "pct": 36.14,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 1,
+    "votes": 26138,
+    "pct": 32.59,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 15196,
+    "pct": 18.94,
+    "group": "VOX"
+   },
+   {
+    "party": "TERUEL EXISTE",
+    "seats": 0,
+    "votes": 6865,
+    "pct": 8.56,
+    "group": "TERUEL EXISTE"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 947,
+    "pct": 1.18,
+    "group": "SALF"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 402,
+    "pct": 0.5,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 270,
+    "pct": 0.33,
+    "group": "FO"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 194,
+    "pct": 0.24,
+    "group": "PACMA"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 158,
+    "pct": 0.19,
+    "group": "PCTE"
+   },
+   {
+    "party": "FE de las JONS",
+    "seats": 0,
+    "votes": 81,
+    "pct": 0.1,
+    "group": "FE de las JONS"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PP",
+  "remaining": 1410,
+  "valid": 80190,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 36.14
+ },
+ {
+  "community": "Castilla-La Mancha",
+  "province": "Toledo",
+  "counted": 100.0,
+  "seats": 6,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 3,
+    "votes": 166392,
+    "pct": 37.62,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 140454,
+    "pct": 31.76,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 104622,
+    "pct": 23.65,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 12093,
+    "pct": 2.73,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 8103,
+    "pct": 1.83,
+    "group": "SALF"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 1721,
+    "pct": 0.38,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 1519,
+    "pct": 0.34,
+    "group": "FO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 753,
+    "pct": 0.17,
+    "group": "PCTE"
+   },
+   {
+    "party": "FE de las JONS",
+    "seats": 0,
+    "votes": 571,
+    "pct": 0.12,
+    "group": "FE de las JONS"
+   }
+  ],
+  "last": "PP",
+  "closest": "VOX",
+  "remaining": 6307,
+  "valid": 442221,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 37.62
+ },
+ {
+  "community": "Comunitat Valenciana",
+  "province": "València/Valencia",
+  "counted": 100.0,
+  "seats": 16,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 6,
+    "votes": 531535,
+    "pct": 32.99,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 5,
+    "votes": 425685,
+    "pct": 26.42,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 3,
+    "votes": 317072,
+    "pct": 19.68,
+    "group": "VOX"
+   },
+   {
+    "party": "COMPROMIS-EUPV-PODEM-ERPV",
+    "seats": 2,
+    "votes": 253854,
+    "pct": 15.75,
+    "group": "COMPROMIS-EUPV-PODEM-ERPV"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 33280,
+    "pct": 2.06,
+    "group": "SALF"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 9567,
+    "pct": 0.59,
+    "group": "PACMA"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 7509,
+    "pct": 0.46,
+    "group": "FO"
+   },
+   {
+    "party": "VLC",
+    "seats": 0,
+    "votes": 2953,
+    "pct": 0.18,
+    "group": "VLC"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 2554,
+    "pct": 0.15,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "AGENDA VALENCIANA",
+    "seats": 0,
+    "votes": 2214,
+    "pct": 0.13,
+    "group": "AGENDA VALENCIANA"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 1760,
+    "pct": 0.1,
+    "group": "PCTE"
+   },
+   {
+    "party": "FE de las JONS",
+    "seats": 0,
+    "votes": 1282,
+    "pct": 0.07,
+    "group": "FE de las JONS"
+   },
+   {
+    "party": "RRB",
+    "seats": 0,
+    "votes": 634,
+    "pct": 0.03,
+    "group": "RRB"
+   }
+  ],
+  "last": "PSOE",
+  "closest": "COMPROMIS-EUPV-PODEM-ERPV",
+  "remaining": 1558,
+  "valid": 1611059,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 32.99
+ },
+ {
+  "community": "Castilla y León",
+  "province": "Valladolid",
+  "counted": 100.0,
+  "seats": 5,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 151515,
+    "pct": 43.63,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 114075,
+    "pct": 32.84,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 55915,
+    "pct": 16.1,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 9669,
+    "pct": 2.78,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 3778,
+    "pct": 1.08,
+    "group": "SALF"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 1394,
+    "pct": 0.4,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "PACMA",
+    "seats": 0,
+    "votes": 1282,
+    "pct": 0.36,
+    "group": "PACMA"
+   },
+   {
+    "party": "ESCAÑOS EN BLANCO",
+    "seats": 0,
+    "votes": 1201,
+    "pct": 0.34,
+    "group": "ESCAÑOS EN BLANCO"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 965,
+    "pct": 0.27,
+    "group": "FO"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 566,
+    "pct": 0.16,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "PANCAL-URCI",
+    "seats": 0,
+    "votes": 497,
+    "pct": 0.14,
+    "group": "PANCAL-URCI"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 461,
+    "pct": 0.13,
+    "group": "PCTE"
+   },
+   {
+    "party": "FE de las JONS",
+    "seats": 0,
+    "votes": 417,
+    "pct": 0.12,
+    "group": "FE de las JONS"
+   }
+  ],
+  "last": "VOX",
+  "closest": "PP",
+  "remaining": 16231,
+  "valid": 347263,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 43.63
+ },
+ {
+  "community": "Castilla y León",
+  "province": "Zamora",
+  "counted": 100.0,
+  "seats": 3,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 2,
+    "votes": 47724,
+    "pct": 44.47,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 1,
+    "votes": 35018,
+    "pct": 32.63,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 0,
+    "votes": 18601,
+    "pct": 17.33,
+    "group": "VOX"
+   },
+   {
+    "party": "FA",
+    "seats": 0,
+    "votes": 1830,
+    "pct": 1.7,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 1166,
+    "pct": 1.08,
+    "group": "SALF"
+   },
+   {
+    "party": "PREPAL",
+    "seats": 0,
+    "votes": 611,
+    "pct": 0.56,
+    "group": "PREPAL"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 334,
+    "pct": 0.31,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 274,
+    "pct": 0.25,
+    "group": "FO"
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 110,
+    "pct": 0.1,
+    "group": "PCTE"
+   }
+  ],
+  "last": "PP",
+  "closest": "VOX",
+  "remaining": 5262,
+  "valid": 107311,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 44.47
+ },
+ {
+  "community": "Aragón",
+  "province": "Zaragoza",
+  "counted": 100.0,
+  "seats": 7,
+  "rows": [
+   {
+    "party": "PP",
+    "seats": 3,
+    "votes": 212539,
+    "pct": 36.38,
+    "group": "PP"
+   },
+   {
+    "party": "PSOE",
+    "seats": 2,
+    "votes": 156554,
+    "pct": 26.8,
+    "group": "PSOE"
+   },
+   {
+    "party": "VOX",
+    "seats": 1,
+    "votes": 110733,
+    "pct": 18.95,
+    "group": "VOX"
+   },
+   {
+    "party": "CHA-IU-MS-FRENTE AMPLIO",
+    "seats": 1,
+    "votes": 77083,
+    "pct": 13.19,
+    "group": "FA"
+   },
+   {
+    "party": "SALF",
+    "seats": 0,
+    "votes": 8584,
+    "pct": 1.46,
+    "group": "SALF"
+   },
+   {
+    "party": "FO",
+    "seats": 0,
+    "votes": 3054,
+    "pct": 0.52,
+    "group": "FO"
+   },
+   {
+    "party": "PODEMOS",
+    "seats": 0,
+    "votes": 2232,
+    "pct": 0.38,
+    "group": "PODEMOS"
+   },
+   {
+    "party": "MUNDO+JUSTO",
+    "seats": 0,
+    "votes": 1201,
+    "pct": 0.2,
+    "group": "MUNDO+JUSTO"
+   },
+   {
+    "party": "F.I.A.",
+    "seats": 0,
+    "votes": 1020,
+    "pct": 0.17,
+    "group": "F.I.A."
+   },
+   {
+    "party": "PCTE",
+    "seats": 0,
+    "votes": 692,
+    "pct": 0.11,
+    "group": "PCTE"
+   }
+  ],
+  "last": "PP",
+  "closest": "VOX",
+  "remaining": 30960,
+  "valid": 584141,
+  "winner": "PP",
+  "winner_label": "PP",
+  "winner_pct": 36.38
+ }
+]
