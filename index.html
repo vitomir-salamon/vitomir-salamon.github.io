@@ -1,212 +1,343 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vitomir Salamon – data visualisation portfolio · EU Meets Data</title>
-<meta name="description" content="Maps, charts and short videos about the EU, Europe and the world: elections, defence, the economy and everyday life, built from official open data.">
+<meta name="description" content="Vitomir Salamon: data visualisation portfolio. Maps, charts and short videos about the EU, Europe and the world: elections, defence, the economy and everyday life, built from official open data.">
+<link rel="canonical" href="https://vitomir-salamon.github.io/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://vitomir-salamon.github.io/">
+<meta property="og:title" content="Vitomir Salamon – data visualisation portfolio">
+<meta property="og:description" content="Vitomir Salamon: data visualisation portfolio. Maps, charts and short videos about the EU, Europe and the world: elections, defence, the economy and everyday life, built from official open data.">
+<meta property="og:image" content="https://vitomir-salamon.github.io/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://vitomir-salamon.github.io/og.jpg">
+<meta name="theme-color" content="#0A1F44">
 <link rel="icon" href="brand/symbol_navy.png">
+<link rel="preload" href="brand/fonts/TitilliumWeb-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Vitomir Salamon", "url": "https://vitomir-salamon.github.io/", "jobTitle": "Data visualisation designer", "sameAs": ["https://www.linkedin.com/in/vitomir-salamon/", "https://www.instagram.com/eu_meets_data/", "https://x.com/eu_meets_data"]}</script>
 <style>
-@font-face{font-family:"Titillium Web";src:url(brand/fonts/TitilliumWeb-Regular.ttf);font-weight:400;font-style:normal}
-@font-face{font-family:"Titillium Web";src:url(brand/fonts/TitilliumWeb-SemiBold.ttf);font-weight:600;font-style:normal}
-@font-face{font-family:"Titillium Web";src:url(brand/fonts/TitilliumWeb-Bold.ttf);font-weight:700;font-style:normal}
+@font-face{font-family:"Titillium Web";src:url(brand/fonts/TitilliumWeb-Regular.ttf);font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Titillium Web";src:url(brand/fonts/TitilliumWeb-SemiBold.ttf);font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Titillium Web";src:url(brand/fonts/TitilliumWeb-Bold.ttf);font-weight:700;font-style:normal;font-display:swap}
+:root{--navy:#0A1F44;--navy2:#0E2858;--ink:#0A1F44;--soft:#3D4F73;--muted:#6B7A99;--line:#C9D3E6;--ground:#F5F7FC;
+--blue:#1F4FD8;--yellow:#F7C948;--slate:#9FB0D0;--onnavy:#C9D4F5;--navyline:#2B3F6B;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box}
-body{margin:0;background:#F5F7FC;color:#0A1F44;font:400 17px/1.45 "Titillium Web",system-ui,sans-serif}
-a{color:#1F4FD8;text-decoration:none} a:hover{text-decoration:underline}
-header,main,footer{max-width:1240px;margin:0 auto;padding:0 32px}
-header{padding-top:48px;padding-bottom:40px;border-top:6px solid #F2B705;margin-top:0}
-header img{height:44px;display:block;margin-bottom:28px}
-h1{font-size:40px;line-height:1.1;font-weight:700;margin:0 0 12px;max-width:760px}
-header p{margin:0 0 8px;max-width:760px;color:#3D4F73}
-header p.lead{font-size:21px;color:#0A1F44}
-main{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:40px 28px;padding-bottom:64px}
-article .img{display:block;background:#fff;border:1px solid #C9D3E6}
-article img{width:100%;display:block}
-.kind{margin:12px 0 2px;color:#6B7A99;font-size:15px}
-h2{font-size:19px;line-height:1.25;font-weight:600;margin:0 0 6px}
-.src{margin:0 0 6px;color:#3D4F73;font-size:15px}
-.links{margin:0;font-size:15px}
-footer{padding-bottom:48px;color:#6B7A99;font-size:15px;border-top:1px solid #C9D3E6;padding-top:20px}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 17px/1.5 "Titillium Web",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+.wrap{max-width:1320px;margin:0 auto;padding:0 40px}
+.grain{position:relative;isolation:isolate}
+.grain::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.09;mix-blend-mode:overlay;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .35s var(--ease),border-color .35s,color .35s;
+color:#fff;border-bottom:1px solid transparent}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+nav .who{font-weight:700;font-size:18px;text-decoration:none;letter-spacing:.01em;display:flex;align-items:center;gap:12px}
+nav .who img{height:24px}
+nav ul{list-style:none;display:flex;gap:32px;margin:0;padding:0}
+nav ul a{text-decoration:none;font-weight:600;font-size:15px;opacity:.85;transition:opacity .2s}
+nav ul a:hover{opacity:1}
+nav.solid{background:var(--ground);color:var(--ink);border-color:var(--line)}
+nav .sym-dark{display:none} nav.solid .sym-dark{display:block} nav.solid .sym-light{display:none}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:148px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:end}
+.hero .lockup{height:52px;margin-bottom:48px}
+.hero h1{font-size:clamp(56px,8.4vw,116px);line-height:.92;font-weight:700;letter-spacing:-.025em;margin:0 0 28px}
+.hero h1 span{display:block;color:var(--yellow)}
+.hero .lead{font-size:clamp(20px,1.8vw,24px);line-height:1.4;color:var(--onnavy);max-width:560px;margin:0 0 40px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:72px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;font-weight:700;font-size:16px;text-decoration:none;
+border:2px solid var(--yellow);transition:transform .25s var(--ease),background .25s,color .25s}
+.btn.solid{background:var(--yellow);color:var(--navy)}
+.btn.ghost{color:#fff;border-color:rgba(255,255,255,.35)}
+.btn.ghost:hover{border-color:#fff}
+.btn svg{width:16px;height:16px}
+.stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0 56px;border-top:1px solid var(--navyline);padding:28px 0 56px}
+.stats b{display:block;font-size:clamp(34px,3.4vw,48px);line-height:1;font-weight:700;letter-spacing:-.02em}
+.stats span{display:block;margin-top:8px;color:var(--slate);font-size:15px;max-width:190px;line-height:1.35}
+.reel{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:end;padding-bottom:72px}
+.phone{position:relative;aspect-ratio:9/16;background:#061430;border:1px solid var(--navyline);overflow:hidden;
+}
+.phone video{width:100%;height:100%;object-fit:cover}
+.phone figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;font-size:13px;line-height:1.3;
+background:#061430;color:var(--onnavy);border-top:1px solid var(--navyline)}
+
+/* work */
+.work{padding:112px 0 80px}
+.head{display:flex;align-items:end;justify-content:space-between;gap:32px;flex-wrap:wrap;margin-bottom:44px}
+h2{font-size:clamp(36px,4vw,56px);line-height:1;font-weight:700;letter-spacing:-.02em;margin:0}
+.head p{margin:14px 0 0;color:var(--soft);max-width:520px}
+.filters{display:flex;gap:28px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.filters button{all:unset;cursor:pointer;padding:0 0 12px;font-weight:600;font-size:16px;color:var(--muted);
+border-bottom:3px solid transparent;margin-bottom:-1px;transition:color .2s,border-color .2s}
+.filters button:hover{color:var(--ink)}
+.filters button[aria-pressed=true]{color:var(--ink);border-color:var(--yellow)}
+.filters button sup{font-size:11px;margin-left:3px;color:var(--muted)}
+.grid{columns:4 260px;column-gap:28px}
+.card{break-inside:avoid;display:block;margin:0 0 40px;text-decoration:none;cursor:pointer}
+.card[hidden]{display:none}
+.card .media{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.card img,.card video{width:100%;height:auto}
+.card video{position:absolute;inset:0;height:100%;object-fit:cover;opacity:0;transition:opacity .35s}
+.card.playing video{opacity:1}
+.badge{position:absolute;right:10px;bottom:10px;display:flex;align-items:center;gap:7px;padding:6px 10px 6px 9px;
+background:rgba(10,31,68,.88);color:#fff;font-size:12px;font-weight:700;letter-spacing:.02em;z-index:2}
+.badge i{width:0;height:0;border-left:8px solid var(--yellow);border-top:5px solid transparent;border-bottom:5px solid transparent}
+.card .kind{display:block;margin:14px 0 4px;color:var(--muted);font-size:14px}
+.card h3{margin:0;font-size:19px;line-height:1.25;font-weight:600;transition:color .2s}
+.card:hover h3{color:var(--blue)}
+
+/* about */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:104px 0}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.about .big{font-size:clamp(24px,2.4vw,32px);line-height:1.3;margin:24px 0 0;font-weight:600}
+.about .big em{font-style:normal;font-weight:700}
+.about ul{list-style:none;margin:0;padding:0}
+.about li{padding:20px 0;border-top:1px solid var(--line)}
+.about li:last-child{border-bottom:1px solid var(--line)}
+.about li b{display:block;font-size:18px;margin-bottom:2px}
+.about li span{color:var(--soft)}
+.about li a{color:var(--blue)}
+
+/* contact */
+.contact{background:var(--navy);color:#fff;padding:96px 0}
+
+.contact p{color:var(--onnavy);font-size:20px;max-width:620px;margin:24px 0 40px}
+footer{background:var(--navy);color:var(--slate);font-size:14px;border-top:1px solid var(--navyline)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:28px 40px}
+footer a{color:var(--onnavy);text-decoration:none} footer a:hover{color:#fff}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(5,14,34,.96);display:none;
+align-items:center;justify-content:center;padding:40px}
+.lb.open{display:flex}
+.lb .box{display:grid;grid-template-columns:auto minmax(300px,400px);gap:48px;align-items:center;max-height:100%;color:#fff}
+.lb .stage{display:flex;justify-content:center;max-height:calc(100vh - 80px)}
+.lb .stage img,.lb .stage video{max-height:calc(100vh - 80px);max-width:min(62vw,900px);width:auto;height:auto;background:#000}
+.lb .info .kind{color:var(--yellow);font-weight:700;font-size:14px;margin:0 0 10px}
+.lb .info h3{font-size:30px;line-height:1.15;margin:0 0 18px;font-weight:700;letter-spacing:-.01em}
+.lb .info p{color:var(--onnavy);margin:0 0 16px}
+.lb .info .src{color:var(--slate);font-size:15px;border-top:1px solid var(--navyline);padding-top:16px}
+.lb .info .btn{margin-top:12px;font-size:15px;padding:12px 20px}
+.lb .x,.lb .nav{all:unset;cursor:pointer;position:absolute;color:#fff;opacity:.7;transition:opacity .2s;display:grid;place-items:center}
+.lb .x:hover,.lb .nav:hover{opacity:1}
+.lb .x{top:20px;right:24px;width:44px;height:44px}
+.lb .nav{top:50%;width:56px;height:56px;margin-top:-28px}
+.lb .prev{left:12px} .lb .next{right:12px}
+.lb svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:2}
+
+@media (max-width:1000px){
+ .hero .wrap,.about .wrap{grid-template-columns:1fr;gap:48px}
+ .reel{max-width:560px}
+ .hero{padding-top:120px}
+ .lb .box{grid-template-columns:1fr;gap:24px;overflow:auto;max-height:100%}
+ .lb .stage img,.lb .stage video{max-width:100%;max-height:60vh}
+}
+@media (max-width:640px){
+ .wrap{padding:0 20px} nav ul{gap:18px} nav ul li.hide-s{display:none}
+ .grid{columns:2 150px;column-gap:16px} .card h3{font-size:16px} .card{margin-bottom:28px}
+ .lb{padding:16px} .lb .nav{display:none}
+ .filters{flex-wrap:nowrap;overflow-x:auto;gap:22px;scrollbar-width:none} .filters button{white-space:nowrap}
+ .hero .wrap{gap:0} .cta{margin-bottom:48px} .reel{padding-bottom:48px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
-<header>
-<img src="brand/lockup_transparent_for-light-backgrounds.png" alt="EU Meets Data">
-<h1>Vitomir Salamon</h1>
-<p class="lead">Data visualisation portfolio. Creator of EU Meets Data: maps, charts and short videos about the EU, Europe and the world: elections, defence, the economy and everyday life, built from official open data.</p>
-<p>Most-read post so far: 960,000+ accounts reached on Instagram.</p>
-<p><a href="https://www.linkedin.com/in/vitomir-salamon/">LinkedIn</a> · <a href="https://www.instagram.com/eu_meets_data/">Instagram</a> · <a href="https://x.com/eu_meets_data">X</a> · <a href="https://github.com/vitomir-salamon/vitomir-salamon.github.io">Code on GitHub</a></p>
-</header>
-<main>
-<article>
-<a class="img" href="videos/spain-exit-poll.mp4"><img src="gallery/spain-exit-poll-poster.jpg" alt="Exit poll: Sánchez on the edge, PP + Vox could reach 176" loading="lazy"></a>
-<p class="kind">Spain 2026 · election night</p>
-<h2>Exit poll: Sánchez on the edge, PP + Vox could reach 176</h2>
-<p class="src">Sigma Dos exit poll for RTVE, 29 Nov 2026</p><p class="links"><a href="videos/spain-exit-poll.mp4">Video</a> · <a href="projects/spain-exit-poll/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="videos/spain-results-map.mp4"><img src="gallery/spain-results-map-poster.jpg" alt="Spain election: PP and Vox win a majority, 184 of 350 seats" loading="lazy"></a>
-<p class="kind">Spain 2026 · results map</p>
-<h2>Spain election: PP and Vox win a majority, 184 of 350 seats</h2>
-<p class="src">Provisional results of the 2026 general election, by constituency</p><p class="links"><a href="videos/spain-results-map.mp4">Video</a> · <a href="projects/spain-results-map/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="videos/spain-next-congress.mp4"><img src="gallery/spain-next-congress-poster.jpg" alt="Spain&#x27;s next Congress: PP + Vox clear 176, the left falls short" loading="lazy"></a>
-<p class="kind">Spain 2026 · seat projection</p>
-<h2>Spain&#x27;s next Congress: PP + Vox clear 176, the left falls short</h2>
-<p class="src">40dB seat projection for El País/SER, 16–20 Nov 2026</p><p class="links"><a href="videos/spain-next-congress.mp4">Video</a> · <a href="projects/spain-next-congress/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="videos/spain-2023-map-by-group.mp4"><img src="gallery/spain-2023-map-by-group-poster.jpg" alt="Spain&#x27;s 2023 election map, if only one group had voted" loading="lazy"></a>
-<p class="kind">Spain 2026 · map video</p>
-<h2>Spain&#x27;s 2023 election map, if only one group had voted</h2>
-<p class="src">CIS study 3420; official 2023 results</p><p class="links"><a href="videos/spain-2023-map-by-group.mp4">Video</a> · <a href="projects/spain-2023-map-by-group/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="videos/spain-born-abroad.mp4"><img src="gallery/spain-born-abroad-poster.jpg" alt="Who do Spain&#x27;s voters born abroad back?" loading="lazy"></a>
-<p class="kind">Spain 2026 · map video</p>
-<h2>Who do Spain&#x27;s voters born abroad back?</h2>
-<p class="src">El País / CIS, voting intention by country of birth</p><p class="links"><a href="videos/spain-born-abroad.mp4">Video</a> · <a href="projects/spain-born-abroad/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="videos/spain-voting-divides.mp4"><img src="gallery/spain-voting-divides-poster.jpg" alt="Spain&#x27;s election: the biggest voting divides, region by region" loading="lazy"></a>
-<p class="kind">Spain 2026 · map video</p>
-<h2>Spain&#x27;s election: the biggest voting divides, region by region</h2>
-<p class="src">CIS study 3584, calibrated to the 2026 results</p><p class="links"><a href="videos/spain-voting-divides.mp4">Video</a> · <a href="projects/spain-voting-divides/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="videos/spain-16-elections.mp4"><img src="gallery/spain-16-elections-poster.jpg" alt="Spain&#x27;s 16 elections since 1977: who rose, who fell, who ruled" loading="lazy"></a>
-<p class="kind">Spain 2026 · hemicycle history</p>
-<h2>Spain&#x27;s 16 elections since 1977: who rose, who fell, who ruled</h2>
-<p class="src">Official results of Spain&#x27;s general elections, 1977–2023</p><p class="links"><a href="videos/spain-16-elections.mp4">Video</a> · <a href="projects/spain-16-elections/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="videos/spain-vox-rise.mp4"><img src="gallery/spain-vox-rise-poster.jpg" alt="From 0.2% to kingmaker: Vox&#x27;s rise in Spain" loading="lazy"></a>
-<p class="kind">Spain 2026 · map video</p>
-<h2>From 0.2% to kingmaker: Vox&#x27;s rise in Spain</h2>
-<p class="src">Vox seats by province; 40dB polls</p><p class="links"><a href="videos/spain-vox-rise.mp4">Video</a> · <a href="projects/spain-vox-rise/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="videos/spain-polls.mp4"><img src="gallery/spain-polls-poster.jpg" alt="Spain votes on 29 November: PP leads, but PSOE is closing in" loading="lazy"></a>
-<p class="kind">Spain 2026 · polls</p>
-<h2>Spain votes on 29 November: PP leads, but PSOE is closing in</h2>
-<p class="src">40dB polls for El País/SER; Sigma Dos regional projection</p><p class="links"><a href="videos/spain-polls.mp4">Video</a> · <a href="projects/spain-polls/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="videos/serbia-2026.mp4"><img src="gallery/serbia-2026-poster.jpg" alt="Serbia&#x27;s 2026 parliamentary election" loading="lazy"></a>
-<p class="kind">Elections · results video</p>
-<h2>Serbia&#x27;s 2026 parliamentary election</h2>
-<p class="links"><a href="videos/serbia-2026.mp4">Video</a></p>
-</article>
-<article>
-<a class="img" href="videos/germany-bundestag-projection.mp4"><img src="gallery/germany-bundestag-projection.jpg" alt="If Germany voted today: AfD would win 117 of 299 districts" loading="lazy"></a>
-<p class="kind">Elections · map video</p>
-<h2>If Germany voted today: AfD would win 117 of 299 districts</h2>
-<p class="src">Die Bundeswahlleiterin (2025 results), wahlrecht.de (polls)</p><p class="links"><a href="videos/germany-bundestag-projection.mp4">Video</a> · <a href="projects/germany-bundestag-projection/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="videos/france-2027-polls.mp4"><img src="gallery/france-2027-polls.jpg" alt="France 2027: the race in the polls" loading="lazy"></a>
-<p class="kind">Elections · bar-chart race</p>
-<h2>France 2027: the race in the polls</h2>
-<p class="src">54 published first-round polls (Ifop, Odoxa, Elabe, Ipsos BVA, OpinionWay, Toluna Harris Interactive, Cluster17 …)</p><p class="links"><a href="videos/france-2027-polls.mp4">Video</a> · <a href="projects/france-2027-polls/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="projects/slovenia-local-elections-2026/"><img src="gallery/slovenia-local-elections-2026.jpg" alt="Maps that explain Slovenia&#x27;s local elections" loading="lazy"></a>
-<p class="kind">Elections · map series</p>
-<h2>Maps that explain Slovenia&#x27;s local elections</h2>
-<p class="src">DVK (State Election Commission), preliminary results, 17 Nov 2026; municipal boundaries: GURS</p><p class="links"><a href="projects/slovenia-local-elections-2026/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="projects/israel-knesset-2026/"><img src="gallery/israel-knesset-2026.jpg" alt="What the next Knesset could look like" loading="lazy"></a>
-<p class="kind">Elections · hemicycle</p>
-<h2>What the next Knesset could look like</h2>
-<p class="src">Kan 11 poll via Haaretz, October 2026</p><p class="links"><a href="projects/israel-knesset-2026/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="projects/eu-rail-deaths/"><img src="gallery/eu-rail-deaths.jpg" alt="Who dies on the EU&#x27;s railways" loading="lazy"></a>
-<p class="kind">Stacked bars</p>
-<h2>Who dies on the EU&#x27;s railways</h2>
-<p class="src">Eurostat tran_sf_railvi (ERA), 2015–2024</p><p class="links"><a href="projects/eu-rail-deaths/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="projects/cats-vs-dogs/"><img src="gallery/cats-vs-dogs.jpg" alt="Cat countries vs dog countries" loading="lazy"></a>
-<p class="kind">Choropleth map</p>
-<h2>Cat countries vs dog countries</h2>
-<p class="src">FEDIAF, Facts &amp; Figures 2026 (data 2024)</p><p class="links"><a href="projects/cats-vs-dogs/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="videos/oldest-cars.mp4"><img src="gallery/oldest-cars.jpg" alt="Who drives the oldest cars in the EU?" loading="lazy"></a>
-<p class="kind">Ranked chart + video</p>
-<h2>Who drives the oldest cars in the EU?</h2>
-<p class="src">ACEA, Vehicles on European Roads (January 2026), data for 2024</p><p class="links"><a href="videos/oldest-cars.mp4">Video</a> · <a href="projects/oldest-cars/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="projects/antidepressants/"><img src="gallery/antidepressants.jpg" alt="Antidepressant use in Europe" loading="lazy"></a>
-<p class="kind">Isotype bars</p>
-<h2>Antidepressant use in Europe</h2>
-<p class="src">OECD Health Statistics 2026, Pharmaceutical consumption (ATC N06A)</p><p class="links"><a href="projects/antidepressants/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="projects/cremation/"><img src="gallery/cremation.jpg" alt="How many of the dead are cremated in the EU?" loading="lazy"></a>
-<p class="kind">Ranked bars</p>
-<h2>How many of the dead are cremated in the EU?</h2>
-<p class="src">The Cremation Society (International Statistics 2024); INSEE (FR); national funeral-sector estimates</p><p class="links"><a href="projects/cremation/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="projects/commission-presidents/"><img src="gallery/commission-presidents.jpg" alt="Every European Commission president" loading="lazy"></a>
-<p class="kind">Photo album</p>
-<h2>Every European Commission president</h2>
-<p class="src">European Commission (Presidents of the Commission); photos: Wikimedia Commons</p><p class="links"><a href="projects/commission-presidents/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="projects/cash-or-card/"><img src="gallery/cash-or-card.jpg" alt="Who still pays cash?" loading="lazy"></a>
-<p class="kind">Stacked bars</p>
-<h2>Who still pays cash?</h2>
-<p class="src">ECB, SPACE 2024 (survey Sep 2023 – Jun 2024)</p><p class="links"><a href="projects/cash-or-card/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="projects/youth-deaths/"><img src="gallery/youth-deaths.jpg" alt="One day, 114 young lives" loading="lazy"></a>
-<p class="kind">Dot chart</p>
-<h2>One day, 114 young lives</h2>
-<p class="src">Eurostat hlth_cd_aro, demo_magec (2023)</p><p class="links"><a href="projects/youth-deaths/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="projects/first-time-mothers/"><img src="gallery/first-time-mothers.jpg" alt="First-time mothers are getting older" loading="lazy"></a>
-<p class="kind">Dumbbell chart</p>
-<h2>First-time mothers are getting older</h2>
-<p class="src">Eurostat demo_find (2003 or first year available → 2024)</p><p class="links"><a href="projects/first-time-mothers/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="projects/tourist-nights/"><img src="gallery/tourist-nights.jpg" alt="Tourist nights per resident" loading="lazy"></a>
-<p class="kind">Isotype bars</p>
-<h2>Tourist nights per resident</h2>
-<p class="src">Eurostat tour_occ_nin2, tps00001 (2025)</p><p class="links"><a href="projects/tourist-nights/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="projects/what-europeans-use-ai-for/"><img src="gallery/what-europeans-use-ai-for.jpg" alt="What do Europeans use AI for?" loading="lazy"></a>
-<p class="kind">Small multiples</p>
-<h2>What do Europeans use AI for?</h2>
-<p class="src">Eurostat isoc_ai_iaiu (2025)</p><p class="links"><a href="projects/what-europeans-use-ai-for/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="videos/eu-council-presidencies.mp4"><img src="gallery/eu-council-presidencies-poster.jpg" alt="Who chairs the Council of the EU, and when" loading="lazy"></a>
-<p class="kind">Explainer video</p>
-<h2>Who chairs the Council of the EU, and when</h2>
-<p class="src">Council of the EU; Decision 2009/908/EU as amended by (EU) 2016/1316</p><p class="links"><a href="videos/eu-council-presidencies.mp4">Video</a> · <a href="projects/eu-council-presidencies/">Code and data</a></p>
-</article>
-<article>
-<a class="img" href="videos/krakow-route.mp4"><img src="gallery/krakow-route-poster.jpg" alt="Kraków shooting: how the attack unfolded" loading="lazy"></a>
-<p class="kind">Map video</p>
-<h2>Kraków shooting: how the attack unfolded</h2>
-<p class="links"><a href="videos/krakow-route.mp4">Video</a></p>
-</article>
-<article>
-<a class="img" href="videos/new-zealand-2026.mp4"><img src="gallery/new-zealand-2026-poster.jpg" alt="New Zealand votes: who leads where?" loading="lazy"></a>
-<p class="kind">Elections · map video</p>
-<h2>New Zealand votes: who leads where?</h2>
-<p class="links"><a href="videos/new-zealand-2026.mp4">Video</a></p>
-</article>
-<article>
-<a class="img" href="videos/us-senate-2026.mp4"><img src="gallery/us-senate-2026-poster.jpg" alt="7 states, 7 flips: how the Senate turned blue" loading="lazy"></a>
-<p class="kind">Elections · map video</p>
-<h2>7 states, 7 flips: how the Senate turned blue</h2>
-<p class="links"><a href="videos/us-senate-2026.mp4">Video</a></p>
-</article>
-</main>
-<footer>Graphics and videos © EU Meets Data. Data belong to the sources named with each project.</footer>
+
+<nav id="nav"><div class="wrap">
+ <a class="who" href="#top"><img class="sym-light" src="brand/symbol_yellow.png" alt=""><img class="sym-dark" src="brand/symbol_navy.png" alt="">Vitomir Salamon</a>
+ <ul><li><a href="#work">Work</a></li><li class="hide-s"><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<header class="hero grain" id="top"><div class="wrap">
+ <div>
+  <img class="lockup" src="brand/lockup_transparent_for-dark-backgrounds.png" alt="EU Meets Data">
+  <h1>Vitomir<span>Salamon</span></h1>
+  <p class="lead">Maps, charts and short videos about Europe, built from official data. My most-read post on EU Meets Data reached 960,000 accounts on Instagram.</p>
+  <div class="cta">
+   <a class="btn solid" href="#work">See the work <svg viewBox="0 0 16 16"><path d="M8 2v11M3 8l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+   <a class="btn ghost" href="https://www.linkedin.com/in/vitomir-salamon/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+ </div>
+ <div class="reel" aria-hidden="true"><figure class="phone" style="margin:0"><video src="videos/spain-exit-poll.mp4" poster="gallery/spain-exit-poll-poster.jpg" muted loop playsinline preload="metadata"></video><figcaption>Spain, election night</figcaption></figure><figure class="phone" style="margin:0"><video src="videos/germany-bundestag-projection.mp4" poster="gallery/germany-bundestag-projection.jpg" muted loop playsinline preload="metadata"></video><figcaption>Germany, district projection</figcaption></figure><figure class="phone" style="margin:0"><video src="videos/spain-results-map.mp4" poster="gallery/spain-results-map-poster.jpg" muted loop playsinline preload="metadata"></video><figcaption>Spain, results map</figcaption></figure></div>
+</div></header>
+
+<main class="work" id="work"><div class="wrap">
+ <div class="head">
+  <div><h2>Selected work</h2><p>Every graphic is built from a named official source. Click any piece for the story behind it, the source and, where published, the code and data.</p></div>
+ </div>
+ <div class="filters" role="toolbar" aria-label="Filter projects" style="margin-bottom:40px"><button data-f="all" aria-pressed="true">All<sup>29</sup></button><button data-f="elections" aria-pressed="false">Elections<sup>16</sup></button><button data-f="europe" aria-pressed="false">Europe and the EU<sup>13</sup></button><button data-f="video" aria-pressed="false">Videos<sup>17</sup></button><button data-f="code" aria-pressed="false">With code and data<sup>25</sup></button></div>
+ <div class="grid" id="grid">
+<a class="card" href="#work/spain-exit-poll" data-slug="spain-exit-poll" data-tags="elections video code">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/spain-exit-poll-poster.jpg" width="720" height="1280" alt="Exit poll: Sánchez on the edge, PP + Vox could reach 176" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/spain-exit-poll.mp4"></video></div>
+<span class="kind">Spain 2026 · election night</span><h3>Exit poll: Sánchez on the edge, PP + Vox could reach 176</h3></a>
+<a class="card" href="#work/spain-results-map" data-slug="spain-results-map" data-tags="elections video code">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/spain-results-map-poster.jpg" width="720" height="1280" alt="Spain election: PP and Vox win a majority, 184 of 350 seats" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/spain-results-map.mp4"></video></div>
+<span class="kind">Spain 2026 · results map</span><h3>Spain election: PP and Vox win a majority, 184 of 350 seats</h3></a>
+<a class="card" href="#work/spain-next-congress" data-slug="spain-next-congress" data-tags="elections video code">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/spain-next-congress-poster.jpg" width="720" height="1280" alt="Spain&#x27;s next Congress: PP + Vox clear 176, the left falls short" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/spain-next-congress.mp4"></video></div>
+<span class="kind">Spain 2026 · seat projection</span><h3>Spain&#x27;s next Congress: PP + Vox clear 176, the left falls short</h3></a>
+<a class="card" href="#work/spain-2023-map-by-group" data-slug="spain-2023-map-by-group" data-tags="elections video code">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/spain-2023-map-by-group-poster.jpg" width="720" height="1280" alt="Spain&#x27;s 2023 election map, if only one group had voted" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/spain-2023-map-by-group.mp4"></video></div>
+<span class="kind">Spain 2026 · map video</span><h3>Spain&#x27;s 2023 election map, if only one group had voted</h3></a>
+<a class="card" href="#work/spain-born-abroad" data-slug="spain-born-abroad" data-tags="elections video code">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/spain-born-abroad-poster.jpg" width="720" height="1280" alt="Who do Spain&#x27;s voters born abroad back?" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/spain-born-abroad.mp4"></video></div>
+<span class="kind">Spain 2026 · map video</span><h3>Who do Spain&#x27;s voters born abroad back?</h3></a>
+<a class="card" href="#work/spain-voting-divides" data-slug="spain-voting-divides" data-tags="elections video code">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/spain-voting-divides-poster.jpg" width="720" height="1280" alt="Spain&#x27;s election: the biggest voting divides, region by region" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/spain-voting-divides.mp4"></video></div>
+<span class="kind">Spain 2026 · map video</span><h3>Spain&#x27;s election: the biggest voting divides, region by region</h3></a>
+<a class="card" href="#work/spain-16-elections" data-slug="spain-16-elections" data-tags="elections video code">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/spain-16-elections-poster.jpg" width="720" height="1280" alt="Spain&#x27;s 16 elections since 1977: who rose, who fell, who ruled" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/spain-16-elections.mp4"></video></div>
+<span class="kind">Spain 2026 · hemicycle history</span><h3>Spain&#x27;s 16 elections since 1977: who rose, who fell, who ruled</h3></a>
+<a class="card" href="#work/spain-vox-rise" data-slug="spain-vox-rise" data-tags="elections video code">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/spain-vox-rise-poster.jpg" width="720" height="1280" alt="From 0.2% to kingmaker: Vox&#x27;s rise in Spain" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/spain-vox-rise.mp4"></video></div>
+<span class="kind">Spain 2026 · map video</span><h3>From 0.2% to kingmaker: Vox&#x27;s rise in Spain</h3></a>
+<a class="card" href="#work/spain-polls" data-slug="spain-polls" data-tags="elections video code">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/spain-polls-poster.jpg" width="720" height="1280" alt="Spain votes on 29 November: PP leads, but PSOE is closing in" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/spain-polls.mp4"></video></div>
+<span class="kind">Spain 2026 · polls</span><h3>Spain votes on 29 November: PP leads, but PSOE is closing in</h3></a>
+<a class="card" href="#work/serbia-2026" data-slug="serbia-2026" data-tags="elections video">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/serbia-2026-poster.jpg" width="720" height="1280" alt="Serbia&#x27;s 2026 parliamentary election" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/serbia-2026.mp4"></video></div>
+<span class="kind">Elections · results video</span><h3>Serbia&#x27;s 2026 parliamentary election</h3></a>
+<a class="card" href="#work/germany-bundestag-projection" data-slug="germany-bundestag-projection" data-tags="elections video code">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/germany-bundestag-projection.jpg" width="1080" height="1920" alt="If Germany voted today: AfD would win 117 of 299 districts" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/germany-bundestag-projection.mp4"></video></div>
+<span class="kind">Elections · map video</span><h3>If Germany voted today: AfD would win 117 of 299 districts</h3></a>
+<a class="card" href="#work/france-2027-polls" data-slug="france-2027-polls" data-tags="elections video code">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/france-2027-polls.jpg" width="1080" height="1920" alt="France 2027: the race in the polls" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/france-2027-polls.mp4"></video></div>
+<span class="kind">Elections · bar-chart race</span><h3>France 2027: the race in the polls</h3></a>
+<a class="card" href="#work/slovenia-local-elections-2026" data-slug="slovenia-local-elections-2026" data-tags="elections code">
+<div class="media"><img src="gallery/slovenia-local-elections-2026.jpg" width="1080" height="608" alt="Maps that explain Slovenia&#x27;s local elections" loading="lazy" decoding="async"></div>
+<span class="kind">Elections · map series</span><h3>Maps that explain Slovenia&#x27;s local elections</h3></a>
+<a class="card" href="#work/israel-knesset-2026" data-slug="israel-knesset-2026" data-tags="elections code">
+<div class="media"><img src="gallery/israel-knesset-2026.jpg" width="1080" height="1350" alt="What the next Knesset could look like" loading="lazy" decoding="async"></div>
+<span class="kind">Elections · hemicycle</span><h3>What the next Knesset could look like</h3></a>
+<a class="card" href="#work/eu-rail-deaths" data-slug="eu-rail-deaths" data-tags="europe code">
+<div class="media"><img src="gallery/eu-rail-deaths.jpg" width="1080" height="1440" alt="Who dies on the EU&#x27;s railways" loading="lazy" decoding="async"></div>
+<span class="kind">Stacked bars</span><h3>Who dies on the EU&#x27;s railways</h3></a>
+<a class="card" href="#work/cats-vs-dogs" data-slug="cats-vs-dogs" data-tags="europe code">
+<div class="media"><img src="gallery/cats-vs-dogs.jpg" width="1080" height="1440" alt="Cat countries vs dog countries" loading="lazy" decoding="async"></div>
+<span class="kind">Choropleth map</span><h3>Cat countries vs dog countries</h3></a>
+<a class="card" href="#work/oldest-cars" data-slug="oldest-cars" data-tags="europe video code">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/oldest-cars.jpg" width="1080" height="1350" alt="Who drives the oldest cars in the EU?" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/oldest-cars.mp4"></video></div>
+<span class="kind">Ranked chart + video</span><h3>Who drives the oldest cars in the EU?</h3></a>
+<a class="card" href="#work/antidepressants" data-slug="antidepressants" data-tags="europe code">
+<div class="media"><img src="gallery/antidepressants.jpg" width="1080" height="1350" alt="Antidepressant use in Europe" loading="lazy" decoding="async"></div>
+<span class="kind">Isotype bars</span><h3>Antidepressant use in Europe</h3></a>
+<a class="card" href="#work/cremation" data-slug="cremation" data-tags="europe code">
+<div class="media"><img src="gallery/cremation.jpg" width="1080" height="1440" alt="How many of the dead are cremated in the EU?" loading="lazy" decoding="async"></div>
+<span class="kind">Ranked bars</span><h3>How many of the dead are cremated in the EU?</h3></a>
+<a class="card" href="#work/commission-presidents" data-slug="commission-presidents" data-tags="europe code">
+<div class="media"><img src="gallery/commission-presidents.jpg" width="1080" height="1350" alt="Every European Commission president" loading="lazy" decoding="async"></div>
+<span class="kind">Photo album</span><h3>Every European Commission president</h3></a>
+<a class="card" href="#work/cash-or-card" data-slug="cash-or-card" data-tags="europe code">
+<div class="media"><img src="gallery/cash-or-card.jpg" width="1080" height="1440" alt="Who still pays cash?" loading="lazy" decoding="async"></div>
+<span class="kind">Stacked bars</span><h3>Who still pays cash?</h3></a>
+<a class="card" href="#work/youth-deaths" data-slug="youth-deaths" data-tags="europe code">
+<div class="media"><img src="gallery/youth-deaths.jpg" width="1080" height="1440" alt="One day, 114 young lives" loading="lazy" decoding="async"></div>
+<span class="kind">Dot chart</span><h3>One day, 114 young lives</h3></a>
+<a class="card" href="#work/first-time-mothers" data-slug="first-time-mothers" data-tags="europe code">
+<div class="media"><img src="gallery/first-time-mothers.jpg" width="1080" height="1440" alt="First-time mothers are getting older" loading="lazy" decoding="async"></div>
+<span class="kind">Dumbbell chart</span><h3>First-time mothers are getting older</h3></a>
+<a class="card" href="#work/tourist-nights" data-slug="tourist-nights" data-tags="europe code">
+<div class="media"><img src="gallery/tourist-nights.jpg" width="1080" height="1440" alt="Tourist nights per resident" loading="lazy" decoding="async"></div>
+<span class="kind">Isotype bars</span><h3>Tourist nights per resident</h3></a>
+<a class="card" href="#work/what-europeans-use-ai-for" data-slug="what-europeans-use-ai-for" data-tags="europe code">
+<div class="media"><img src="gallery/what-europeans-use-ai-for.jpg" width="1080" height="1350" alt="What do Europeans use AI for?" loading="lazy" decoding="async"></div>
+<span class="kind">Small multiples</span><h3>What do Europeans use AI for?</h3></a>
+<a class="card" href="#work/eu-council-presidencies" data-slug="eu-council-presidencies" data-tags="europe video code">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/eu-council-presidencies-poster.jpg" width="720" height="1280" alt="Who chairs the Council of the EU, and when" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/eu-council-presidencies.mp4"></video></div>
+<span class="kind">Explainer video</span><h3>Who chairs the Council of the EU, and when</h3></a>
+<a class="card" href="#work/krakow-route" data-slug="krakow-route" data-tags="europe video">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/krakow-route-poster.jpg" width="720" height="1280" alt="Kraków shooting: how the attack unfolded" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/krakow-route.mp4"></video></div>
+<span class="kind">Map video</span><h3>Kraków shooting: how the attack unfolded</h3></a>
+<a class="card" href="#work/new-zealand-2026" data-slug="new-zealand-2026" data-tags="elections video">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/new-zealand-2026-poster.jpg" width="720" height="1280" alt="New Zealand votes: who leads where?" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/new-zealand-2026.mp4"></video></div>
+<span class="kind">Elections · map video</span><h3>New Zealand votes: who leads where?</h3></a>
+<a class="card" href="#work/us-senate-2026" data-slug="us-senate-2026" data-tags="elections video">
+<div class="media"><span class="badge"><i></i>Video</span><img src="gallery/us-senate-2026-poster.jpg" width="720" height="1280" alt="7 states, 7 flips: how the Senate turned blue" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="videos/us-senate-2026.mp4"></video></div>
+<span class="kind">Elections · map video</span><h3>7 states, 7 flips: how the Senate turned blue</h3></a>
+ </div>
+</div></main>
+
+<section class="about" id="about"><div class="wrap">
+ <div>
+  <h2>About</h2>
+  <p class="big">I run <em>EU Meets Data</em>, a channel that explains elections, the EU and everyday Europe in one picture or fifteen seconds of video. Every number comes from a named source.</p>
+ </div>
+ <ul><li><b>Sources</b><span>Eurostat, European Parliament Open Data, EUR-Lex, OECD, ECB, NATO and national election commissions.</span></li><li><b>Checks</b><span>Totals, seat counts and country counts are asserted in code; estimates are marked, never hidden.</span></li><li><b>Design</b><span>Python (matplotlib, pandas, Pillow) and a shared <a href="https://github.com/vitomir-salamon/vitomir-salamon.github.io/blob/main/brand/brand.py">style module</a>, so every format follows one design system.</span></li><li><b>Video</b><span>Remotion (React + TypeScript) and ffmpeg for map and chart videos made for Reels and Shorts.</span></li></ul>
+</div></section>
+
+<section class="contact grain" id="contact"><div class="wrap">
+ <h2>Contact</h2>
+ <p>Open to roles and commissions in data visualisation, data journalism and political communication.</p>
+ <div class="cta" style="margin:0">
+  <a class="btn solid" href="https://www.linkedin.com/in/vitomir-salamon/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+  <a class="btn ghost" href="https://www.instagram.com/eu_meets_data/" target="_blank" rel="noopener">Follow EU Meets Data</a>
+ </div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Vitomir Salamon · Graphics and videos © EU Meets Data. Data belong to the sources named with each project.</span><span><a href="https://www.linkedin.com/in/vitomir-salamon/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.instagram.com/eu_meets_data/" target="_blank" rel="noopener">Instagram</a> · <a href="https://x.com/eu_meets_data" target="_blank" rel="noopener">X</a> · <a href="https://github.com/vitomir-salamon" target="_blank" rel="noopener">GitHub</a></span></div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Project">
+ <button class="x" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+ <button class="nav prev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+ <button class="nav next" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
+ <div class="box"><div class="stage"></div><div class="info"></div></div>
+</div>
+
+<script>
+const DATA=[{"slug": "spain-exit-poll", "title": "Exit poll: Sánchez on the edge, PP + Vox could reach 176", "kind": "Spain 2026 · election night", "source": "Sigma Dos exit poll for RTVE, 29 Nov 2026", "desc": "Animated video for Instagram, Facebook and X, made with Python, matplotlib and ffmpeg.", "image": "spain-exit-poll-poster.jpg", "video": "spain-exit-poll.mp4", "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/spain-exit-poll"}, {"slug": "spain-results-map", "title": "Spain election: PP and Vox win a majority, 184 of 350 seats", "kind": "Spain 2026 · results map", "source": "Provisional results of the 2026 general election, by constituency", "desc": "Animated video for Instagram, Facebook and X, made with Python, matplotlib and ffmpeg.", "image": "spain-results-map-poster.jpg", "video": "spain-results-map.mp4", "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/spain-results-map"}, {"slug": "spain-next-congress", "title": "Spain's next Congress: PP + Vox clear 176, the left falls short", "kind": "Spain 2026 · seat projection", "source": "40dB seat projection for El País/SER, 16–20 Nov 2026", "desc": "Animated video for Instagram, Facebook and X, made with Python, matplotlib and ffmpeg.", "image": "spain-next-congress-poster.jpg", "video": "spain-next-congress.mp4", "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/spain-next-congress"}, {"slug": "spain-2023-map-by-group", "title": "Spain's 2023 election map, if only one group had voted", "kind": "Spain 2026 · map video", "source": "CIS study 3420; official 2023 results", "desc": "Animated video for Instagram, Facebook and X, made with Python, matplotlib and ffmpeg.", "image": "spain-2023-map-by-group-poster.jpg", "video": "spain-2023-map-by-group.mp4", "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/spain-2023-map-by-group"}, {"slug": "spain-born-abroad", "title": "Who do Spain's voters born abroad back?", "kind": "Spain 2026 · map video", "source": "El País / CIS, voting intention by country of birth", "desc": "Animated video for Instagram, Facebook and X, made with Python, matplotlib and ffmpeg.", "image": "spain-born-abroad-poster.jpg", "video": "spain-born-abroad.mp4", "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/spain-born-abroad"}, {"slug": "spain-voting-divides", "title": "Spain's election: the biggest voting divides, region by region", "kind": "Spain 2026 · map video", "source": "CIS study 3584, calibrated to the 2026 results", "desc": "Animated video for Instagram, Facebook and X, made with Python, matplotlib and ffmpeg.", "image": "spain-voting-divides-poster.jpg", "video": "spain-voting-divides.mp4", "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/spain-voting-divides"}, {"slug": "spain-16-elections", "title": "Spain's 16 elections since 1977: who rose, who fell, who ruled", "kind": "Spain 2026 · hemicycle history", "source": "Official results of Spain's general elections, 1977–2023", "desc": "Animated video for Instagram, Facebook and X, made with Python, matplotlib and ffmpeg.", "image": "spain-16-elections-poster.jpg", "video": "spain-16-elections.mp4", "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/spain-16-elections"}, {"slug": "spain-vox-rise", "title": "From 0.2% to kingmaker: Vox's rise in Spain", "kind": "Spain 2026 · map video", "source": "Vox seats by province; 40dB polls", "desc": "Animated video for Instagram, Facebook and X, made with Python, matplotlib and ffmpeg.", "image": "spain-vox-rise-poster.jpg", "video": "spain-vox-rise.mp4", "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/spain-vox-rise"}, {"slug": "spain-polls", "title": "Spain votes on 29 November: PP leads, but PSOE is closing in", "kind": "Spain 2026 · polls", "source": "40dB polls for El País/SER; Sigma Dos regional projection", "desc": "Animated video for Instagram, Facebook and X, made with Python, matplotlib and ffmpeg.", "image": "spain-polls-poster.jpg", "video": "spain-polls.mp4", "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/spain-polls"}, {"slug": "serbia-2026", "title": "Serbia's 2026 parliamentary election", "kind": "Elections · results video", "source": "", "desc": "Animated video for Instagram, Facebook and X, made with Python, matplotlib and ffmpeg.", "image": "serbia-2026-poster.jpg", "video": "serbia-2026.mp4", "code": ""}, {"slug": "germany-bundestag-projection", "title": "If Germany voted today: AfD would win 117 of 299 districts", "kind": "Elections · map video", "source": "Die Bundeswahlleiterin (2025 results), wahlrecht.de (polls)", "desc": "Constituency-level projection for the Bundestag. Each party's 2025 first-vote result in every district is scaled by the ratio of its current poll average to its 2025 second-vote share; the leader in each of the 299 districts is then mapped. Animated in Remotion (React), data prepared in Python.", "image": "germany-bundestag-projection.jpg", "video": "germany-bundestag-projection.mp4", "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/germany-bundestag-projection"}, {"slug": "france-2027-polls", "title": "France 2027: the race in the polls", "kind": "Elections · bar-chart race", "source": "54 published first-round polls (Ifop, Odoxa, Elabe, Ipsos BVA, OpinionWay, Toluna Harris Interactive, Cluster17 …)", "desc": "Rolling average of every published first-round poll for the 2027 French presidential election, animated as a race. Candidates are averaged only over the polls that tested them.", "image": "france-2027-polls.jpg", "video": "france-2027-polls.mp4", "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/france-2027-polls"}, {"slug": "slovenia-local-elections-2026", "title": "Maps that explain Slovenia's local elections", "kind": "Elections · map series", "source": "DVK (State Election Commission), preliminary results, 17 Nov 2026; municipal boundaries: GURS", "desc": "A carousel of municipal maps of Slovenia's 2026 local elections, one message per map.", "image": "slovenia-local-elections-2026.jpg", "video": null, "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/slovenia-local-elections-2026"}, {"slug": "israel-knesset-2026", "title": "What the next Knesset could look like", "kind": "Elections · hemicycle", "source": "Kan 11 poll via Haaretz, October 2026", "desc": "Seat projection for Israel's 120-seat Knesset as a hemicycle, one dot per seat, grouped by bloc.", "image": "israel-knesset-2026.jpg", "video": null, "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/israel-knesset-2026"}, {"slug": "eu-rail-deaths", "title": "Who dies on the EU's railways", "kind": "Stacked bars", "source": "Eurostat tran_sf_railvi (ERA), 2015–2024", "desc": "People killed in railway accidents by EU country, split by who was killed (passengers, trespassers, level crossings, railway staff), 2015–2024 total.", "image": "eu-rail-deaths.jpg", "video": null, "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/eu-rail-deaths"}, {"slug": "cats-vs-dogs", "title": "Cat countries vs dog countries", "kind": "Choropleth map", "source": "FEDIAF, Facts & Figures 2026 (data 2024)", "desc": "Pet cats per pet dog in each EU country, on an equal-area map of Europe.", "image": "cats-vs-dogs.jpg", "video": null, "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/cats-vs-dogs"}, {"slug": "oldest-cars", "title": "Who drives the oldest cars in the EU?", "kind": "Ranked chart + video", "source": "ACEA, Vehicles on European Roads (January 2026), data for 2024", "desc": "Average age of passenger cars on the road by country, with the share of cars older than ten years.", "image": "oldest-cars.jpg", "video": "oldest-cars.mp4", "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/oldest-cars"}, {"slug": "antidepressants", "title": "Antidepressant use in Europe", "kind": "Isotype bars", "source": "OECD Health Statistics 2026, Pharmaceutical consumption (ATC N06A)", "desc": "Daily doses per 1,000 people, drawn as capsules (one capsule = 10 doses).", "image": "antidepressants.jpg", "video": null, "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/antidepressants"}, {"slug": "cremation", "title": "How many of the dead are cremated in the EU?", "kind": "Ranked bars", "source": "The Cremation Society (International Statistics 2024); INSEE (FR); national funeral-sector estimates", "desc": "Cremations as a share of all deaths, latest available year; estimates hatched.", "image": "cremation.jpg", "video": null, "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/cremation"}, {"slug": "commission-presidents", "title": "Every European Commission president", "kind": "Photo album", "source": "European Commission (Presidents of the Commission); photos: Wikimedia Commons", "desc": "Thirteen presidents since 1958, each with time in office drawn as squares (one square = one year).", "image": "commission-presidents.jpg", "video": null, "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/commission-presidents"}, {"slug": "cash-or-card", "title": "Who still pays cash?", "kind": "Stacked bars", "source": "ECB, SPACE 2024 (survey Sep 2023 – Jun 2024)", "desc": "Share of payments at the point of sale by cash, card and mobile, by euro-area country.", "image": "cash-or-card.jpg", "video": null, "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/cash-or-card"}, {"slug": "youth-deaths", "title": "One day, 114 young lives", "kind": "Dot chart", "source": "Eurostat hlth_cd_aro, demo_magec (2023)", "desc": "People aged 15–34 who die in the EU on an average day, by cause; one dot = one death per day.", "image": "youth-deaths.jpg", "video": null, "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/youth-deaths"}, {"slug": "first-time-mothers", "title": "First-time mothers are getting older", "kind": "Dumbbell chart", "source": "Eurostat demo_find (2003 or first year available → 2024)", "desc": "Mean age of women at the birth of their first child, then and now, by country.", "image": "first-time-mothers.jpg", "video": null, "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/first-time-mothers"}, {"slug": "tourist-nights", "title": "Tourist nights per resident", "kind": "Isotype bars", "source": "Eurostat tour_occ_nin2, tps00001 (2025)", "desc": "Nights spent in hotels, campsites and rentals per resident, split into foreign and domestic tourists. The script can fetch fresh data from the Eurostat API (--download).", "image": "tourist-nights.jpg", "video": null, "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/tourist-nights"}, {"slug": "what-europeans-use-ai-for", "title": "What do Europeans use AI for?", "kind": "Small multiples", "source": "Eurostat isoc_ai_iaiu (2025)", "desc": "Share of generative-AI users who used it for private use, work and formal education, by country.", "image": "what-europeans-use-ai-for.jpg", "video": null, "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/what-europeans-use-ai-for"}, {"slug": "eu-council-presidencies", "title": "Who chairs the Council of the EU, and when", "kind": "Explainer video", "source": "Council of the EU; Decision 2009/908/EU as amended by (EU) 2016/1316", "desc": "Animated map timeline of the rotating six-month presidencies of the Council of the EU.", "image": "eu-council-presidencies-poster.jpg", "video": "eu-council-presidencies.mp4", "code": "https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/eu-council-presidencies"}, {"slug": "krakow-route", "title": "Kraków shooting: how the attack unfolded", "kind": "Map video", "source": "", "desc": "Animated map video for Instagram, Facebook and X.", "image": "krakow-route-poster.jpg", "video": "krakow-route.mp4", "code": ""}, {"slug": "new-zealand-2026", "title": "New Zealand votes: who leads where?", "kind": "Elections · map video", "source": "", "desc": "Animated map video for Instagram, Facebook and X.", "image": "new-zealand-2026-poster.jpg", "video": "new-zealand-2026.mp4", "code": ""}, {"slug": "us-senate-2026", "title": "7 states, 7 flips: how the Senate turned blue", "kind": "Elections · map video", "source": "", "desc": "Animated map video for Instagram, Facebook and X.", "image": "us-senate-2026-poster.jpg", "video": "us-senate-2026.mp4", "code": ""}];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const nav=$('#nav'),hero=$('.hero');
+const onScroll=()=>nav.classList.toggle('solid',scrollY>hero.offsetHeight-70);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+
+// hero reel: play only while visible
+const rio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;e.isIntersecting?v.play().catch(()=>{}):v.pause()}));
+$$('.phone video').forEach(v=>rio.observe(v));
+
+// filters
+$$('.filters button').forEach(b=>b.addEventListener('click',()=>{
+ $$('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const f=b.dataset.f;
+ $$('.card').forEach(c=>{c.hidden=!(f==='all'||c.dataset.tags.split(' ').includes(f))});
+}));
+
+// hover preview for videos (desktop only)
+if(matchMedia('(hover:hover)').matches){
+ $$('.card').forEach(c=>{const v=c.querySelector('video');if(!v)return;
+  c.addEventListener('mouseenter',()=>{if(!v.src)v.src=v.dataset.src;v.currentTime=0;v.play().then(()=>c.classList.add('playing')).catch(()=>{})});
+  c.addEventListener('mouseleave',()=>{v.pause();c.classList.remove('playing')});
+ });
+}
+
+// lightbox with deep links (#work/slug)
+const lb=$('#lb'),stage=lb.querySelector('.stage'),info=lb.querySelector('.info');
+let cur=-1,lastFocus=null;
+const visible=()=>$$('.card').filter(c=>!c.hidden).map(c=>c.dataset.slug);
+const esc=s=>s.replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+function show(slug){
+ const d=DATA.find(x=>x.slug===slug);if(!d)return;
+ cur=slug;stage.innerHTML=d.video
+  ?`<video src="videos/${d.video}" poster="gallery/${d.image}" controls autoplay playsinline></video>`
+  :`<img src="gallery/${d.image}" alt="${esc(d.title)}">`;
+ info.innerHTML=`<p class="kind">${esc(d.kind)}</p><h3>${esc(d.title)}</h3>`+
+  (d.desc?`<p>${esc(d.desc)}</p>`:'')+
+  (d.source?`<p class="src">Source: ${esc(d.source)}</p>`:'')+
+  (d.code?`<a class="btn solid" href="${d.code}" target="_blank" rel="noopener">Code and data on GitHub</a>`:'');
+ if(!lb.classList.contains('open')){lastFocus=document.activeElement;lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.x').focus()}
+ history.replaceState(null,'','#work/'+slug);
+}
+function close(){lb.classList.remove('open');stage.innerHTML='';document.body.style.overflow='';history.replaceState(null,'',location.pathname+'#work');lastFocus&&lastFocus.focus()}
+function step(k){const v=visible(),i=v.indexOf(cur);show(v[(i+k+v.length)%v.length])}
+$$('.card').forEach(c=>c.addEventListener('click',e=>{e.preventDefault();show(c.dataset.slug)}));
+lb.querySelector('.x').onclick=close;lb.querySelector('.prev').onclick=()=>step(-1);lb.querySelector('.next').onclick=()=>step(1);
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('box'))close()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;
+ if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+let tx=0;lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
+lb.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>60)step(dx<0?1:-1)});
+const m=location.hash.match(/^#work\/(.+)$/);if(m)show(decodeURIComponent(m[1]));
+</script>
 </body></html>
