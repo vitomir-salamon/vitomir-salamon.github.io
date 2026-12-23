@@ -1,0 +1,26 @@
+code,country,year,ddd,eu,definition_differs,flags
+IS,Iceland,2024,167.7,False,True,Definition differs
+PT,Portugal,2024,161.7,True,True,Definition differs
+UK,United Kingdom,2024,139.7,False,True,Definition differs
+SE,Sweden,2024,121.8,True,False,
+ES,Spain,2024,107.1,True,False,
+FI,Finland,2024,97.7,True,False,
+DK,Denmark,2024,96.2,True,False,
+BE,Belgium,2024,95.4,True,True,Definition differs
+EL,Greece,2024,80.2,True,True,Definition differs
+CZ,Czechia,2024,78.8,True,False,
+DE,Germany,2024,70.5,True,True,Definition differs
+SI,Slovenia,2023,70.2,True,False,
+FR,France,2024,66.7,True,False,
+NO,Norway,2024,65.3,False,False,
+AT,Austria,2024,62.5,True,True,Definition differs
+LU,Luxembourg,2024,62.0,True,True,Definition differs Provisional value
+SK,Slovakia,2024,53.1,True,False,
+EE,Estonia,2024,52.5,True,False,
+NL,Netherlands,2024,52.2,True,True,Definition differs
+IT,Italy,2024,48.7,True,False,
+LT,Lithuania,2024,45.1,True,False,
+PL,Poland,2024,44.3,True,True,Definition differs
+HR,Croatia,2023,39.4,True,False,
+HU,Hungary,2024,31.4,True,True,Definition differs
+LV,Latvia,2024,28.5,True,False,

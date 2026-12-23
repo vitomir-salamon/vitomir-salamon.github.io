@@ -1,0 +1,248 @@
+group,label,region,n,lead,lead_pct,second,second_pct,too_few
+all,everyone (actual result),Andalucía,,PP,36.4,PSOE,33.5,0
+all,everyone (actual result),Aragón,,PP,36.3,PSOE,31.1,0
+all,everyone (actual result),Asturias,,PP,35.6,PSOE,34.3,0
+all,everyone (actual result),Baleares,,PP,35.6,PSOE,30.2,0
+all,everyone (actual result),País Vasco,,PSOE,25.3,EAJ-PNV,24.0,0
+all,everyone (actual result),Canarias,,PSOE,33.3,PP,30.4,0
+all,everyone (actual result),Cantabria,,PP,42.1,PSOE,33.3,0
+all,everyone (actual result),Castilla y León,,PP,41.5,PSOE,32.3,0
+all,everyone (actual result),Castilla-La Mancha,,PP,38.9,PSOE,34.2,0
+all,everyone (actual result),Cataluña,,PSOE,34.5,Sumar,14.0,0
+all,everyone (actual result),Ceuta,,PP,38.8,PSOE,34.0,0
+all,everyone (actual result),Extremadura,,PSOE,39.1,PP,37.9,0
+all,everyone (actual result),Galicia,,PP,43.6,PSOE,29.8,0
+all,everyone (actual result),La Rioja,,PP,45.6,PSOE,35.7,0
+all,everyone (actual result),Madrid,,PP,40.5,PSOE,27.8,0
+all,everyone (actual result),Melilla,,PP,49.2,PSOE,25.4,0
+all,everyone (actual result),Murcia,,PP,41.2,PSOE,25.3,0
+all,everyone (actual result),Navarra,,PSOE,27.4,EH Bildu,17.2,0
+all,everyone (actual result),Comunidad Valenciana,,PP,34.9,PSOE,32.1,0
+women,women,Andalucía,623,PP,39.4,PSOE,37.7,0
+women,women,Aragón,113,PSOE,41.8,PP,30.8,0
+women,women,Asturias,94,PSOE,41.5,PP,32.8,0
+women,women,Baleares,83,PP,37.3,PSOE,30.0,0
+women,women,País Vasco,189,PSOE,28.2,EAJ-PNV,24.6,0
+women,women,Canarias,172,PSOE,34.3,PP,31.5,0
+women,women,Cantabria,90,PP,41.2,PSOE,35.3,0
+women,women,Castilla y León,180,PSOE,41.2,PP,39.3,0
+women,women,Castilla-La Mancha,150,PP,43.3,PSOE,38.5,0
+women,women,Cataluña,518,PSOE,39.4,Sumar,14.9,0
+women,women,Ceuta,17,,,,,1
+women,women,Extremadura,96,PSOE,43.5,PP,36.4,0
+women,women,Galicia,236,PP,40.6,PSOE,32.1,0
+women,women,La Rioja,90,PP,43.9,PSOE,41.0,0
+women,women,Madrid,533,PP,42.3,PSOE,31.1,0
+women,women,Melilla,15,,,,,1
+women,women,Murcia,82,PP,45.2,PSOE,34.9,0
+women,women,Navarra,73,PSOE,34.1,Sumar,18.0,0
+women,women,Comunidad Valenciana,350,PP,38.0,PSOE,32.0,0
+men,men,Andalucía,659,PP,33.5,PSOE,29.4,0
+men,men,Aragón,129,PP,41.2,PSOE,21.5,0
+men,men,Asturias,101,PP,38.6,PSOE,26.6,0
+men,men,Baleares,80,PP,33.8,PSOE,30.5,0
+men,men,País Vasco,176,EH Bildu,25.9,EAJ-PNV,23.3,0
+men,men,Canarias,152,PSOE,32.1,PP,29.1,0
+men,men,Cantabria,97,PP,43.0,PSOE,31.4,0
+men,men,Castilla y León,193,PP,43.5,PSOE,24.2,0
+men,men,Castilla-La Mancha,170,PP,34.9,PSOE,30.3,0
+men,men,Cataluña,547,PSOE,29.5,ERC,14.5,0
+men,men,Ceuta,14,,,,,1
+men,men,Extremadura,110,PP,39.3,PSOE,35.2,0
+men,men,Galicia,230,PP,46.7,PSOE,27.4,0
+men,men,La Rioja,90,PP,47.4,PSOE,30.0,0
+men,men,Madrid,514,PP,38.5,PSOE,24.3,0
+men,men,Melilla,10,,,,,1
+men,men,Murcia,106,PP,38.4,VOX,29.8,0
+men,men,Navarra,95,PSOE,22.1,PP,20.6,0
+men,men,Comunidad Valenciana,360,PSOE,32.2,PP,31.8,0
+u35,under-35s,Andalucía,270,PSOE,36.2,PP,29.7,0
+u35,under-35s,Aragón,40,VOX,29.6,PSOE,27.1,0
+u35,under-35s,Asturias,24,,,,,1
+u35,under-35s,Baleares,32,,,,,1
+u35,under-35s,País Vasco,49,EH Bildu,37.4,Sumar,18.8,0
+u35,under-35s,Canarias,63,PSOE,25.2,CCa,19.0,0
+u35,under-35s,Cantabria,33,,,,,1
+u35,under-35s,Castilla y León,66,PSOE,31.6,PP,25.6,0
+u35,under-35s,Castilla-La Mancha,71,PP,32.4,PSOE,29.4,0
+u35,under-35s,Cataluña,176,PSOE,25.1,Sumar,22.8,0
+u35,under-35s,Ceuta,8,,,,,1
+u35,under-35s,Extremadura,40,PSOE,42.0,PP,33.1,0
+u35,under-35s,Galicia,84,PSOE,30.5,PP,25.1,0
+u35,under-35s,La Rioja,24,,,,,1
+u35,under-35s,Madrid,185,PP,30.1,PSOE,23.3,0
+u35,under-35s,Melilla,1,,,,,1
+u35,under-35s,Murcia,39,,,,,1
+u35,under-35s,Navarra,27,,,,,1
+u35,under-35s,Comunidad Valenciana,130,PP,29.9,PSOE,29.0,0
+35_54,35- to 54-year-olds,Andalucía,528,PP,36.6,PSOE,27.6,0
+35_54,35- to 54-year-olds,Aragón,88,PP,34.6,VOX,23.8,0
+35_54,35- to 54-year-olds,Asturias,71,PP,43.6,PSOE,26.3,0
+35_54,35- to 54-year-olds,Baleares,60,PP,43.9,PSOE,26.2,0
+35_54,35- to 54-year-olds,País Vasco,135,EAJ-PNV,25.4,PSOE,22.5,0
+35_54,35- to 54-year-olds,Canarias,133,PSOE,31.9,PP,30.7,0
+35_54,35- to 54-year-olds,Cantabria,72,PP,46.4,PSOE,26.0,0
+35_54,35- to 54-year-olds,Castilla y León,146,PP,43.7,PSOE,28.6,0
+35_54,35- to 54-year-olds,Castilla-La Mancha,121,PP,44.3,PSOE,30.0,0
+35_54,35- to 54-year-olds,Cataluña,407,PSOE,29.5,Sumar,15.7,0
+35_54,35- to 54-year-olds,Ceuta,11,,,,,1
+35_54,35- to 54-year-olds,Extremadura,74,PSOE,39.2,PP,35.4,0
+35_54,35- to 54-year-olds,Galicia,179,PP,44.4,PSOE,26.5,0
+35_54,35- to 54-year-olds,La Rioja,73,PP,40.1,PSOE,36.9,0
+35_54,35- to 54-year-olds,Madrid,436,PP,40.8,PSOE,23.4,0
+35_54,35- to 54-year-olds,Melilla,13,,,,,1
+35_54,35- to 54-year-olds,Murcia,82,PP,41.6,VOX,25.9,0
+35_54,35- to 54-year-olds,Navarra,61,PSOE,26.2,PP,20.1,0
+35_54,35- to 54-year-olds,Comunidad Valenciana,286,PP,35.9,PSOE,24.2,0
+55p,over-55s,Andalucía,484,PP,40.1,PSOE,37.9,0
+55p,over-55s,Aragón,114,PP,42.9,PSOE,39.6,0
+55p,over-55s,Asturias,100,PSOE,35.7,PP,34.7,0
+55p,over-55s,Baleares,71,PSOE,35.7,PP,35.6,0
+55p,over-55s,País Vasco,181,PSOE,30.2,EAJ-PNV,25.6,0
+55p,over-55s,Canarias,128,PSOE,38.7,PP,37.0,0
+55p,over-55s,Cantabria,82,PP,43.9,PSOE,37.9,0
+55p,over-55s,Castilla y León,161,PP,46.8,PSOE,35.8,0
+55p,over-55s,Castilla-La Mancha,128,PSOE,41.0,PP,38.1,0
+55p,over-55s,Cataluña,482,PSOE,41.9,PP,15.5,0
+55p,over-55s,Ceuta,12,,,,,1
+55p,over-55s,Extremadura,92,PP,41.9,PSOE,37.7,0
+55p,over-55s,Galicia,203,PP,50.0,PSOE,31.9,0
+55p,over-55s,La Rioja,83,PP,53.3,PSOE,33.5,0
+55p,over-55s,Madrid,426,PP,44.8,PSOE,33.8,0
+55p,over-55s,Melilla,11,,,,,1
+55p,over-55s,Murcia,67,PP,44.0,PSOE,30.4,0
+55p,over-55s,Navarra,80,PSOE,32.3,EH Bildu,22.3,0
+55p,over-55s,Comunidad Valenciana,294,PSOE,40.6,PP,36.4,0
+uni,university graduates,Andalucía,621,PP,36.2,PSOE,33.8,0
+uni,university graduates,Aragón,114,PP,35.4,PSOE,28.3,0
+uni,university graduates,Asturias,100,PP,39.5,PSOE,36.3,0
+uni,university graduates,Baleares,88,PP,39.1,PSOE,23.4,0
+uni,university graduates,País Vasco,200,EH Bildu,24.0,EAJ-PNV,21.9,0
+uni,university graduates,Canarias,159,PP,35.1,PSOE,33.7,0
+uni,university graduates,Cantabria,72,PSOE,37.4,PP,36.5,0
+uni,university graduates,Castilla y León,181,PP,42.5,PSOE,34.8,0
+uni,university graduates,Castilla-La Mancha,131,PP,39.0,PSOE,34.2,0
+uni,university graduates,Cataluña,525,PSOE,29.4,Sumar,16.4,0
+uni,university graduates,Ceuta,15,,,,,1
+uni,university graduates,Extremadura,98,PP,40.5,PSOE,35.4,0
+uni,university graduates,Galicia,219,PP,37.6,PSOE,32.6,0
+uni,university graduates,La Rioja,76,PP,53.9,PSOE,28.9,0
+uni,university graduates,Madrid,628,PP,43.5,PSOE,24.3,0
+uni,university graduates,Melilla,11,,,,,1
+uni,university graduates,Murcia,102,PP,44.1,VOX,21.8,0
+uni,university graduates,Navarra,82,PSOE,24.1,EH Bildu,19.7,0
+uni,university graduates,Comunidad Valenciana,370,PP,38.1,PSOE,30.4,0
+norelig,non-religious people,Andalucía,521,PSOE,45.5,Sumar,22.9,0
+norelig,non-religious people,Aragón,110,PSOE,33.5,PP,23.0,0
+norelig,non-religious people,Asturias,98,PSOE,47.2,Sumar,27.1,0
+norelig,non-religious people,Baleares,72,PSOE,31.4,Sumar,29.9,0
+norelig,non-religious people,País Vasco,202,EH Bildu,35.6,PSOE,21.3,0
+norelig,non-religious people,Canarias,139,PSOE,42.3,Sumar,24.1,0
+norelig,non-religious people,Cantabria,74,PSOE,48.6,Sumar,22.6,0
+norelig,non-religious people,Castilla y León,150,PSOE,47.9,PP,19.1,0
+norelig,non-religious people,Castilla-La Mancha,120,PSOE,46.0,PP,20.5,0
+norelig,non-religious people,Cataluña,585,PSOE,31.8,Sumar,22.0,0
+norelig,non-religious people,Ceuta,9,,,,,1
+norelig,non-religious people,Extremadura,72,PSOE,53.3,PP,17.9,0
+norelig,non-religious people,Galicia,267,PSOE,34.7,PP,22.9,0
+norelig,non-religious people,La Rioja,79,PSOE,58.5,PP,18.1,0
+norelig,non-religious people,Madrid,493,PSOE,38.0,Sumar,29.3,0
+norelig,non-religious people,Melilla,5,,,,,1
+norelig,non-religious people,Murcia,84,PSOE,39.0,PP,27.0,0
+norelig,non-religious people,Navarra,82,EH Bildu,29.0,PSOE,27.5,0
+norelig,non-religious people,Comunidad Valenciana,350,PSOE,42.6,Sumar,27.6,0
+cath,practising Catholics,Andalucía,221,PP,61.0,PSOE,17.6,0
+cath,practising Catholics,Aragón,37,,,,,1
+cath,practising Catholics,Asturias,30,,,,,1
+cath,practising Catholics,Baleares,24,,,,,1
+cath,practising Catholics,País Vasco,55,EAJ-PNV,36.9,PP,28.2,0
+cath,practising Catholics,Canarias,59,PP,38.1,PSOE,30.1,0
+cath,practising Catholics,Cantabria,32,,,,,1
+cath,practising Catholics,Castilla y León,69,PP,63.1,PSOE,18.0,0
+cath,practising Catholics,Castilla-La Mancha,69,PP,57.8,PSOE,21.1,0
+cath,practising Catholics,Cataluña,83,PSOE,32.0,PP,29.3,0
+cath,practising Catholics,Ceuta,2,,,,,1
+cath,practising Catholics,Extremadura,47,PP,61.9,VOX,19.3,0
+cath,practising Catholics,Galicia,61,PP,75.2,PSOE,13.7,0
+cath,practising Catholics,La Rioja,36,,,,,1
+cath,practising Catholics,Madrid,176,PP,65.5,VOX,20.8,0
+cath,practising Catholics,Melilla,7,,,,,1
+cath,practising Catholics,Murcia,30,,,,,1
+cath,practising Catholics,Navarra,38,,,,,1
+cath,practising Catholics,Comunidad Valenciana,82,PP,59.6,PSOE,18.5,0
+work,people in work,Andalucía,754,PP,36.3,PSOE,30.7,0
+work,people in work,Aragón,142,PP,34.5,PSOE,26.2,0
+work,people in work,Asturias,101,PP,36.1,PSOE,32.6,0
+work,people in work,Baleares,106,PP,33.5,PSOE,27.6,0
+work,people in work,País Vasco,216,EH Bildu,27.6,PSOE,21.9,0
+work,people in work,Canarias,191,PSOE,32.4,PP,32.3,0
+work,people in work,Cantabria,104,PP,40.0,PSOE,30.5,0
+work,people in work,Castilla y León,233,PP,38.4,PSOE,31.2,0
+work,people in work,Castilla-La Mancha,179,PP,42.2,PSOE,28.1,0
+work,people in work,Cataluña,651,PSOE,29.2,Sumar,15.9,0
+work,people in work,Ceuta,14,,,,,1
+work,people in work,Extremadura,112,PP,37.6,PSOE,36.1,0
+work,people in work,Galicia,262,PP,40.7,PSOE,29.2,0
+work,people in work,La Rioja,108,PP,36.7,PSOE,36.5,0
+work,people in work,Madrid,671,PP,38.5,PSOE,23.9,0
+work,people in work,Melilla,16,,,,,1
+work,people in work,Murcia,110,PP,43.4,VOX,25.5,0
+work,people in work,Navarra,88,PSOE,20.7,PP,20.0,0
+work,people in work,Comunidad Valenciana,424,PP,36.1,PSOE,26.7,0
+retired,pensioners,Andalucía,263,PSOE,39.9,PP,39.0,0
+retired,pensioners,Aragón,68,PP,44.7,PSOE,38.8,0
+retired,pensioners,Asturias,65,PP,38.2,PSOE,32.7,0
+retired,pensioners,Baleares,44,PP,39.3,PSOE,36.3,0
+retired,pensioners,País Vasco,103,PSOE,33.1,EAJ-PNV,27.4,0
+retired,pensioners,Canarias,73,PSOE,38.6,PP,36.1,0
+retired,pensioners,Cantabria,48,PP,48.8,PSOE,35.6,0
+retired,pensioners,Castilla y León,86,PP,50.5,PSOE,35.8,0
+retired,pensioners,Castilla-La Mancha,67,PSOE,48.6,PP,32.4,0
+retired,pensioners,Cataluña,289,PSOE,46.8,PP,14.5,0
+retired,pensioners,Ceuta,7,,,,,1
+retired,pensioners,Extremadura,54,PSOE,42.7,PP,34.3,0
+retired,pensioners,Galicia,122,PP,52.5,PSOE,32.7,0
+retired,pensioners,La Rioja,48,PP,60.0,PSOE,36.0,0
+retired,pensioners,Madrid,238,PP,46.2,PSOE,37.5,0
+retired,pensioners,Melilla,5,,,,,1
+retired,pensioners,Murcia,39,,,,,1
+retired,pensioners,Navarra,51,PSOE,38.2,EH Bildu,20.3,0
+retired,pensioners,Comunidad Valenciana,168,PSOE,44.6,PP,31.9,0
+workcl,self-described working class,Andalucía,282,PSOE,38.5,PP,23.6,0
+workcl,self-described working class,Aragón,43,Sumar,28.4,PSOE,27.7,0
+workcl,self-described working class,Asturias,60,PSOE,35.9,Sumar,26.7,0
+workcl,self-described working class,Baleares,25,,,,,1
+workcl,self-described working class,País Vasco,75,EH Bildu,39.1,PSOE,24.4,0
+workcl,self-described working class,Canarias,61,PSOE,28.4,Sumar,21.0,0
+workcl,self-described working class,Cantabria,50,PP,42.8,PSOE,29.8,0
+workcl,self-described working class,Castilla y León,72,PSOE,37.9,PP,25.3,0
+workcl,self-described working class,Castilla-La Mancha,61,PSOE,45.0,PP,24.9,0
+workcl,self-described working class,Cataluña,245,PSOE,37.1,Sumar,19.2,0
+workcl,self-described working class,Ceuta,4,,,,,1
+workcl,self-described working class,Extremadura,55,PSOE,46.9,PP,23.5,0
+workcl,self-described working class,Galicia,129,PSOE,34.3,PP,29.4,0
+workcl,self-described working class,La Rioja,45,PSOE,45.6,Sumar,17.8,0
+workcl,self-described working class,Madrid,184,PSOE,37.4,Sumar,25.3,0
+workcl,self-described working class,Melilla,3,,,,,1
+workcl,self-described working class,Murcia,34,,,,,1
+workcl,self-described working class,Navarra,34,,,,,1
+workcl,self-described working class,Comunidad Valenciana,169,Sumar,28.5,PP,28.0,0
+small,"towns under 10,000 people",Andalucía,221,PP,34.3,PSOE,34.3,0
+small,"towns under 10,000 people",Aragón,75,PP,34.7,PSOE,27.7,0
+small,"towns under 10,000 people",Asturias,27,,,,,1
+small,"towns under 10,000 people",Baleares,31,,,,,1
+small,"towns under 10,000 people",País Vasco,66,EAJ-PNV,31.0,EH Bildu,30.2,0
+small,"towns under 10,000 people",Canarias,30,,,,,1
+small,"towns under 10,000 people",Cantabria,66,PP,47.0,PSOE,29.9,0
+small,"towns under 10,000 people",Castilla y León,143,PP,37.9,PSOE,34.6,0
+small,"towns under 10,000 people",Castilla-La Mancha,123,PSOE,37.0,PP,31.9,0
+small,"towns under 10,000 people",Cataluña,162,PSOE,30.6,Junts,18.1,0
+small,"towns under 10,000 people",Ceuta,0,,,,,1
+small,"towns under 10,000 people",Extremadura,90,PSOE,47.5,PP,34.9,0
+small,"towns under 10,000 people",Galicia,113,PP,46.6,PSOE,29.5,0
+small,"towns under 10,000 people",La Rioja,53,PP,50.8,PSOE,35.1,0
+small,"towns under 10,000 people",Madrid,60,PP,38.4,PSOE,25.5,0
+small,"towns under 10,000 people",Melilla,0,,,,,1
+small,"towns under 10,000 people",Murcia,4,,,,,1
+small,"towns under 10,000 people",Navarra,67,PSOE,32.8,PP,18.4,0
+small,"towns under 10,000 people",Comunidad Valenciana,110,PP,39.2,PSOE,28.3,0

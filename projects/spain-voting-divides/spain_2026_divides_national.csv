@@ -1,0 +1,15 @@
+step,heading,side,label,n,p1,p2,p3,p1_pct,p2_pct,p3_pct
+religion,Religion,A,Practising Catholics,7027,PP,Vox,PSOE,54.1,19.3,18.2
+religion,Religion,B,Atheists,7428,PSOE,Frente Amplio,PP,35.0,13.9,9.7
+class,Social class,A,Upper and upper-middle class,1813,PP,PSOE,Vox,42.7,18.7,15.8
+class,Social class,B,Working class,7516,PSOE,PP,Frente Amplio,36.9,14.0,12.0
+age,Age,A,Aged 18 to 29,4757,Vox,PP,PSOE,24.5,23.9,20.4
+age,Age,B,Aged 65 and over,9160,PSOE,PP,Vox,39.7,38.7,6.4
+news,Main source of news,A,Mostly social media,7972,Vox,PSOE,PP,28.1,21.5,20.1
+news,Main source of news,B,Mostly television,16058,PP,PSOE,Vox,36.1,34.2,13.7
+education,Education,A,University degree,19332,PP,PSOE,Vox,36.2,22.9,12.0
+education,Education,B,Lower secondary or less,6217,PSOE,PP,Vox,36.1,31.6,17.0
+income,Household income,A,"Over €3,900 a month",11816,PP,PSOE,Vox,36.0,22.1,15.5
+income,Household income,B,"Under €1,800 a month",9634,PSOE,PP,Vox,35.0,30.6,16.8
+young_sex,Young women and men,A,Women aged 18 to 29,2087,PSOE,PP,Vox,27.0,22.9,17.3
+young_sex,Young women and men,B,Men aged 18 to 29,2670,Vox,PP,PSOE,31.3,24.8,14.2

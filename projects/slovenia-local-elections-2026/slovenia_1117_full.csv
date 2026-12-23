@@ -1,0 +1,213 @@
+id,municipality,status,party,share,counted,turnout,turnout_2022,first_name,female
+1,Ajdovščina,elected,SD,59,99,61.4,55.2,Tadej,0
+2,Beltinci,elected,Independent / local list,70,99,56.2,40.9,Marko,0
+3,Bled,elected,Independent / local list,81,99,51.6,57.0,Anton,0
+4,Bohinj,runoff,Independent / local list,47,99,64.0,61.4,Tomaž,0
+5,Borovnica,elected,Independent / local list,63,99,53.3,52.7,Peter,0
+6,Bovec,runoff,SDS,43,99,56.3,58.2,Damir,0
+7,Brda,elected,Independent / local list,54,99,68.8,65.7,Silvan,0
+8,Brezovica,elected,Independent / local list,64,99,55.1,34.0,Metod,0
+9,Brežice,elected,Independent / local list,52,99,55.4,51.3,Ivan,0
+10,Tišina,runoff,Independent / local list,42,99,68.2,62.7,Simon,0
+11,Celje,elected,Svoboda,64,99,53.2,41.5,Matija,0
+12,Cerklje na Gorenjskem,elected,Independent / local list,99,99,47.7,57.7,Franc,0
+13,Cerknica,runoff,SDS,43,99,60.6,56.5,Marko,0
+14,Cerkno,runoff,Svoboda,48,99,66.1,58.2,Urška,1
+15,Črenšovci,runoff,Independent / local list,46,99,65.6,40.0,Vera,1
+16,Črna na Koroškem,elected,Independent / local list,52,99,79.4,71.1,Romana,1
+17,Črnomelj,elected,Independent / local list,82,99,53.8,50.6,Andrej,0
+18,Destrnik,elected,SDS,65,99,70.0,68.6,Vlasta,1
+19,Divača,runoff,Independent / local list,39,99,56.7,54.3,Ivan,0
+20,Dobrepolje,elected,NSi,68,99,64.2,40.6,Rok,0
+21,Dobrova-Polhov Gradec,elected,Independent / local list,99,99,40.3,58.0,Jure,0
+22,Dol pri Ljubljani,elected,Independent / local list,59,99,55.9,37.5,Željko,0
+23,Domžale,elected,Independent / local list,62,99,49.6,44.9,Renata,1
+24,Dornava,elected,Independent / local list,99,99,40.7,63.4,Milan,0
+25,Dravograd,elected,Independent / local list,99,99,41.2,53.9,Anton,0
+26,Duplek,elected,Independent / local list,53,99,61.4,35.0,Mitja,0
+27,Gorenja vas-Poljane,elected,SDS,99,99,44.6,36.3,Milan,0
+28,Gorišnica,runoff,Independent / local list,49,99,71.8,66.2,Borut,0
+29,Gornja Radgona,elected,Independent / local list,69,99,55.5,46.4,Urška,1
+30,Gornji Grad,elected,Independent / local list,73,99,68.0,30.5,Toni,0
+31,Gornji Petrovci,elected,Independent / local list,69,99,67.0,64.9,Milan,0
+32,Grosuplje,elected,SDS,51,99,49.8,46.6,Peter,0
+33,Šalovci,elected,Independent / local list,99,99,56.3,70.2,Iztok,0
+34,Hrastnik,runoff,Independent / local list,42,99,55.8,48.6,Marko,0
+35,Hrpelje-Kozina,elected,Independent / local list,72,99,57.7,58.4,Saša,1
+36,Idrija,runoff,Independent / local list,41,99,62.3,52.4,Matevž,0
+37,Ig,elected,Independent / local list,72,99,55.1,52.4,Zlatko,0
+38,Ilirska Bistrica,elected,Independent / local list,56,99,61.2,57.2,Gregor,0
+39,Ivančna Gorica,elected,SDS,65,99,47.8,45.6,Dušan,0
+40,Izola,runoff,Independent / local list,45,99,58.2,45.3,Boris,0
+41,Jesenice,elected,SD,50,99,44.0,35.7,Peter,0
+42,Juršinci,elected,Independent / local list,99,99,50.1,64.9,Robert,0
+43,Kamnik,runoff,Independent / local list,49,99,54.0,44.5,Matej,0
+44,Kanal,elected,Independent / local list,64,99,59.1,64.6,Andrej,0
+45,Kidričevo,runoff,Independent / local list,37,99,65.3,57.6,Damjan,0
+46,Kobarid,runoff,Independent / local list,38,99,70.5,65.7,Marko,0
+47,Kobilje,elected,SLS,99,99,61.6,71.9,Darko,0
+48,Kočevje,elected,Independent / local list,81,99,44.7,45.8,Gregor,0
+49,Komen,runoff,Independent / local list,49,99,66.1,61.1,Erik,0
+50,Koper,runoff,Independent / local list,47,99,55.9,53.9,Aleš,0
+51,Kozje,elected,Independent / local list,66,99,60.4,37.7,Milenca,1
+52,Kranj,runoff,Independent / local list,28,99,52.8,42.2,Janez,0
+53,Kranjska Gora,elected,Independent / local list,51,99,57.0,58.0,Henrika,1
+54,Krško,elected,Independent / local list,56,99,50.0,47.0,Janez,0
+55,Kungota,elected,Independent / local list,85,99,47.8,36.7,Tamara,1
+56,Kuzma,elected,NSi,57,99,71.3,46.6,Jožef,0
+57,Laško,elected,Independent / local list,56,99,51.1,52.3,Marko,0
+58,Lenart,elected,Independent / local list,99,99,38.4,31.8,Marko,0
+59,Lendava,runoff,SDS,46,99,58.4,46.1,Janez,0
+60,Litija,runoff,SLS,42,99,54.7,47.8,Franc,0
+61,Ljubljana,runoff,Independent / local list,34,99,55.5,40.0,Zoran,0
+62,Ljubno,runoff,Independent / local list,46,99,69.2,24.7,Ivica,0
+63,Ljutomer,elected,Independent / local list,60,99,58.1,49.5,Niko,0
+64,Logatec,elected,Independent / local list,61,99,64.6,51.6,Matevž,0
+65,Loška dolina,elected,Independent / local list,99,99,46.8,62.4,Matjaž,0
+66,Loški Potok,elected,Independent / local list,86,99,55.3,47.0,Vlado,0
+67,Luče,elected,Independent / local list,99,99,50.9,61.5,Klavdij,0
+68,Lukovica,elected,Independent / local list,57,99,58.8,62.0,Olga,1
+69,Majšperk,elected,SLS,83,99,51.4,56.5,Sašo,0
+70,Maribor,runoff,Levica,28,99,45.3,41.2,Matevž,0
+71,Medvode,elected,Independent / local list,66,99,53.5,33.7,Nejc,0
+72,Mengeš,elected,Independent / local list,67,99,52.6,50.2,Bogo,0
+73,Metlika,elected,Independent / local list,73,99,53.4,51.5,Martina,1
+74,Mežica,elected,Independent / local list,79,99,61.2,57.8,Mark,0
+75,Miren-Kostanjevica,elected,Independent / local list,53,99,61.9,55.1,Franc,0
+76,Mislinja,elected,SD,68,99,68.1,67.1,Bojan,0
+77,Moravče,runoff,NSi,27,99,71.2,68.7,Nataša,1
+78,Moravske Toplice,runoff,Independent / local list,45,99,68.4,66.3,Sašo,0
+79,Mozirje,elected,Independent / local list,73,99,51.2,37.6,Ivan,0
+80,Murska Sobota,elected,SD,65,99,54.0,51.1,Damjan,0
+81,Muta,elected,Independent / local list,99,99,47.0,71.6,Angelca,1
+82,Naklo,elected,SLS,73,99,56.6,47.8,Primož,0
+83,Nazarje,elected,Independent / local list,66,99,63.0,42.2,Matej,0
+84,Nova Gorica,runoff,Svoboda,33,99,48.4,46.1,Samo,0
+85,Novo mesto,elected,Independent / local list,72,99,50.5,43.8,Gregor,0
+86,Odranci,elected,Independent / local list,99,99,42.2,63.9,Barbara,1
+87,Ormož,elected,SDS,99,99,48.2,51.3,Danijel,0
+88,Osilnica,elected,Independent / local list,54,99,70.9,62.0,Alenka,1
+89,Pesnica,elected,Independent / local list,78,99,48.7,33.5,Gregor,0
+90,Piran,elected,Independent / local list,59,99,46.0,41.7,Andrej,0
+91,Pivka,elected,SLS,68,99,48.7,38.6,Robert,0
+92,Podčetrtek,elected,Independent / local list,99,99,47.9,44.0,Peter,0
+93,Podvelka,elected,Independent / local list,68,99,66.4,70.2,Miran,0
+94,Postojna,runoff,Independent / local list,41,99,54.1,40.1,Igor,0
+95,Preddvor,elected,Independent / local list,99,99,42.5,42.5,Rok,0
+96,Ptuj,runoff,SD,44,99,52.5,47.6,Nuška,1
+97,Puconci,elected,SLS,79,99,60.8,59.6,Uroš,0
+98,Rače-Fram,elected,Independent / local list,99,99,42.0,34.1,Samo,0
+99,Radeče,elected,Independent / local list,52,99,74.5,44.5,Darjan,0
+100,Radenci,elected,Independent / local list,63,99,71.3,71.2,Roman,0
+101,Radlje ob Dravi,elected,Independent / local list,71,99,61.1,60.8,Alan,0
+102,Radovljica,runoff,Independent / local list,35,99,51.9,44.7,Ciril,0
+103,Ravne na Koroškem,elected,Independent / local list,99,99,47.0,43.5,Tomaž,0
+104,Ribnica,elected,Independent / local list,73,99,63.5,47.1,Samo,0
+105,Rogašovci,elected,Independent / local list,99,99,43.5,59.9,Rihard,0
+106,Rogaška Slatina,elected,Demokrati,75,99,44.2,42.5,Peter,0
+107,Rogatec,runoff,Independent / local list,48,99,62.4,53.5,Vlado,0
+108,Ruše,runoff,Independent / local list,48,99,57.0,52.7,Urška,1
+109,Semič,elected,Independent / local list,50,99,66.3,44.0,Rudi,0
+110,Sevnica,runoff,Independent / local list,42,99,54.5,51.3,Mitja,0
+111,Sežana,elected,Independent / local list,80,99,49.4,49.3,Andrej,0
+112,Slovenj Gradec,elected,Independent / local list,99,99,47.7,46.0,Tilen,0
+113,Slovenska Bistrica,elected,SLS,54,99,47.6,43.3,Ivan,0
+114,Slovenske Konjice,runoff,SDS,34,99,57.1,50.3,Irena,1
+115,Starše,elected,Independent / local list,62,99,55.8,36.9,Stanislav,0
+116,Sveti Jurij ob Ščavnici,elected,Independent / local list,57,99,68.1,68.2,Andrej,0
+117,Šenčur,elected,SDS,64,99,56.0,50.7,Aleš,0
+118,Šentilj,runoff,Independent / local list,43,99,55.9,49.4,Petra,1
+119,Šentjernej,elected,Independent / local list,99,99,44.4,53.9,Jože,0
+120,Šentjur,elected,Independent / local list,67,99,53.8,54.4,Marko,0
+121,Škocjan,elected,SDS,53,99,62.9,49.1,Jože,0
+122,Škofja Loka,elected,Independent / local list,79,99,48.9,49.9,Tine,0
+123,Škofljica,elected,Independent / local list,61,99,54.1,52.3,Primož,0
+124,Šmarje pri Jelšah,elected,Independent / local list,99,99,39.0,37.0,Matija,0
+125,Šmartno ob Paki,runoff,Independent / local list,37,99,66.4,65.0,Peter,0
+126,Šoštanj,elected,Independent / local list,64,99,60.8,55.9,Boris,0
+127,Štore,elected,Independent / local list,65,99,55.9,54.5,Miran,0
+128,Tolmin,elected,SD,99,99,50.6,57.9,Alen,0
+129,Trbovlje,elected,SD,62,99,51.2,45.0,Zoran,0
+130,Trebnje,elected,Independent / local list,55,99,56.3,54.9,Mateja,1
+131,Tržič,elected,Independent / local list,59,99,53.6,43.5,Peter,0
+132,Turnišče,elected,SDS,99,99,41.0,49.4,Borut,0
+133,Velenje,elected,SD,62,99,55.6,47.3,Peter,0
+134,Velike Lašče,elected,Independent / local list,59,99,56.1,59.7,Matjaž,0
+135,Videm,elected,Independent / local list,58,99,66.6,59.5,Brane,0
+136,Vipava,elected,Independent / local list,99,99,57.0,66.3,Anton,0
+137,Vitanje,elected,Independent / local list,99,99,57.9,69.3,Andraž,0
+138,Vodice,elected,Independent / local list,50,99,68.9,62.9,Uroš,0
+139,Vojnik,elected,NSi,58,99,48.3,44.6,Branko,0
+140,Vrhnika,elected,Independent / local list,60,99,49.1,47.1,Daniel,0
+141,Vuzenica,elected,Independent / local list,63,99,74.9,63.5,Franjo,0
+142,Zagorje ob Savi,elected,Independent / local list,79,99,54.3,49.7,Matjaž,0
+143,Zavrč,runoff,NSi,44,99,54.5,37.6,Slavko,0
+144,Zreče,elected,SDS,58,99,61.1,50.8,Lucija,1
+146,Železniki,elected,Independent / local list,83,99,65.3,66.5,Marko,0
+147,Žiri,elected,Independent / local list,73,99,66.5,61.7,Franc,0
+148,Benedikt,elected,Independent / local list,56,99,62.5,33.8,Rok,0
+149,Bistrica ob Sotli,elected,Independent / local list,99,99,44.7,67.4,Valerija,1
+150,Bloke,elected,SLS,57,99,69.1,66.7,Jože,0
+151,Braslovče,elected,Independent / local list,91,99,47.8,49.9,Tomaž,0
+152,Cankova,elected,Independent / local list,99,99,36.4,45.0,Danilo,0
+153,Cerkvenjak,elected,NSi,79,99,67.8,40.6,Andrej,0
+154,Dobje,elected,Independent / local list,54,99,75.0,42.0,Miran,0
+155,Dobrna,elected,Independent / local list,52,99,64.8,56.7,Tadej,0
+156,Dobrovnik,elected,Independent / local list,63,99,77.8,40.8,Teodor,0
+157,Dolenjske Toplice,runoff,SD,38,99,64.9,57.5,Tanja,1
+158,Grad,runoff,Independent / local list,44,99,71.6,65.9,Mihaela,1
+159,Hajdina,elected,SDS,56,99,59.5,54.9,Stanislav,0
+160,Hoče-Slivnica,elected,Independent / local list,57,99,47.5,40.6,Marko,0
+161,Hodoš,elected,Independent / local list,99,99,53.0,73.7,Denis,0
+162,Horjul,runoff,Independent / local list,43,99,62.6,22.6,Anže,0
+163,Jezersko,elected,Independent / local list,53,99,79.3,70.4,Andrej,0
+164,Komenda,elected,Independent / local list,70,99,56.0,57.0,Jurij,0
+165,Kostel,elected,Independent / local list,77,99,66.0,65.7,Nataša,1
+166,Križevci,elected,Independent / local list,99,99,51.0,44.0,Branko,0
+167,Lovrenc na Pohorju,elected,Independent / local list,90,99,59.2,40.2,Marko,0
+168,Markovci,elected,Independent / local list,55,99,69.5,70.1,Milan,0
+169,Miklavž na Dravskem polju,elected,Independent / local list,75,99,48.7,46.4,Egon,0
+170,Mirna Peč,elected,Independent / local list,62,99,65.3,58.8,Leopold,0
+171,Oplotnica,elected,Independent / local list,50,99,68.6,63.8,Aleš,0
+172,Podlehnik,elected,Independent / local list,99,99,49.5,45.4,Sebastian,0
+173,Polzela,elected,Independent / local list,50,99,65.5,58.4,Jože,0
+174,Prebold,elected,Independent / local list,88,99,51.4,57.0,Marko,0
+175,Prevalje,elected,Independent / local list,99,99,57.3,62.9,Matija,0
+176,Razkrižje,elected,Independent / local list,99,99,42.9,33.4,Stanko,0
+177,Ribnica na Pohorju,elected,SDS,61,99,76.6,73.7,Miroslav,0
+178,Selnica ob Dravi,runoff,SDS,47,99,62.1,39.0,Vlasta,1
+179,Sodražica,elected,NSi,99,99,40.9,36.4,Blaž,0
+180,Solčava,elected,Independent / local list,57,99,82.7,59.7,Katarina,1
+181,Sveta Ana,elected,Independent / local list,99,99,40.4,59.3,Martin,0
+182,Sveti Andraž v Slov. goricah,elected,Independent / local list,99,99,52.9,48.3,Darja,1
+183,Šempeter-Vrtojba,runoff,Independent / local list,45,99,55.1,51.0,Milan,0
+184,Tabor,elected,Independent / local list,99,99,56.4,51.0,Marko,0
+185,Trnovska vas,elected,SLS,81,99,68.0,71.0,Andreja,1
+186,Trzin,elected,Independent / local list,90,99,50.6,50.1,Peter,0
+187,Velika Polana,elected,Independent / local list,99,99,49.8,60.2,Damijan,0
+188,Veržej,elected,Independent / local list,58,99,74.5,72.4,Igor,0
+189,Vransko,elected,NSi,67,99,62.1,68.4,Nataša,1
+190,Žalec,elected,SD,56,99,47.1,41.2,Matej,0
+191,Žetale,elected,Independent / local list,99,99,63.7,42.8,Matjaž,0
+192,Žirovnica,elected,Independent / local list,57,99,55.6,47.6,Izidor,0
+193,Žužemberk,runoff,Independent / local list,39,99,71.5,67.7,Franc,0
+194,Šmartno pri Litiji,elected,Independent / local list,99,99,50.2,58.7,Blaž,0
+195,Apače,elected,SDS,99,99,50.0,57.9,Andrej,0
+196,Cirkulane,elected,Independent / local list,99,99,40.5,57.6,Antonija,1
+197,Kostanjevica na Krki,runoff,NSi,41,99,68.6,68.9,Alen,0
+198,Makole,runoff,Independent / local list,44,99,69.8,66.9,Boštjan,0
+199,Mokronog-Trebelno,elected,Svoboda,99,99,41.3,63.0,Franc,0
+200,Poljčane,elected,Independent / local list,55,99,64.4,55.6,Petra,1
+201,Renče-Vogrsko,runoff,Independent / local list,47,99,58.0,60.3,Andraž,0
+202,Središče ob Dravi,elected,Independent / local list,59,99,75.8,66.7,Toni,0
+203,Straža,elected,Independent / local list,52,99,64.8,59.6,Samo,0
+204,Sveta Trojica v Slovenskih goricah,elected,Independent / local list,99,99,50.4,68.7,David,0
+205,Sveti Tomaž,elected,NSi,78,99,61.4,51.1,Mirko,0
+206,Šmarješke Toplice,elected,Independent / local list,80,99,55.2,70.4,Marjan,0
+207,Gorje,elected,Independent / local list,68,99,55.0,71.9,Peter,0
+208,Log-Dragomer,elected,Independent / local list,70,99,50.9,40.8,Miran,0
+209,Rečica ob Savinji,elected,NSi,99,99,47.9,54.7,Majda,1
+210,Sveti Jurij v Slovenskih goricah,runoff,Independent / local list,35,99,66.8,26.9,Simona,1
+211,Šentrupert,elected,Independent / local list,81,99,63.7,64.1,Tomaž,0
+212,Mirna,elected,Independent / local list,65,99,67.9,31.0,Stanko,0
+213,Ankaran,elected,Independent / local list,58,99,57.1,57.7,Gregor,0

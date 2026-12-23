@@ -1,0 +1,15 @@
+party,label,candidate,bloc,seats_low,seats_high,color,photo,logo,crop
+PSOE,PSOE,Pedro Sánchez,left,119,124,#E0394A,sanchez.jpg,logo_psoe.png,"0.50,0.40,0.80"
+FA,Frente Amplio,Ada Colau,left,10,11,#E8743B,colau.jpg,logo_fa.png,"0.44,0.33,0.50"
+Compromis,Compromís,,left,4,4,#A23FC8,,,
+UPC,UPC,,left,1,1,#A23FC8,,,
+ERC,ERC,,left,9,10,#A23FC8,,,
+Bildu,EH Bildu,,left,7,8,#A23FC8,,,
+Adelante,Adelante Andalucía,,left,4,5,#A23FC8,,,
+BNG,BNG,,left,2,2,#A23FC8,,,
+Junts,Junts,,other,4,5,#1FA5A0,,,
+PNV,PNV,,other,2,3,#1FA5A0,,,
+CC,CC,,other,1,1,#1FA5A0,,,
+PP,PP,Alberto Núñez Feijóo,right,129,134,#1F4FD8,feijoo.jpg,logo_pp.png,"0.50,0.33,0.82"
+VOX,Vox,Santiago Abascal,right,44,48,#2E9E4F,abascal.jpg,logo_vox.png,"0.48,0.38,0.85"
+UPN,UPN,,right,2,2,#0B2A6F,,,

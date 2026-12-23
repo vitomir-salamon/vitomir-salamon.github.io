@@ -1,0 +1,10 @@
+key,label,iso2,adults_in_spain,psoe,pp,vox,group
+ma,Morocco,ma,281904,69,16,4,country
+co,Colombia,co,296689,44,22,22,country
+oth,Other countries,,1373302,39,26,18,country
+ec,Ecuador,ec,330975,41,23,22,country
+ar,Argentina,ar,186263,32,22,25,country
+cu,Cuba,cu,150637,37,24,28,country
+ve,Venezuela,ve,246662,14,47,30,country
+fb,Foreign-born (total),,2866432,38,27,20,total
+sb,Spanish-born,es,32490651,29,32,18,total

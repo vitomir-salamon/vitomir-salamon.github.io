@@ -1,0 +1,28 @@
+country,code,pct,year,kind,source
+Denmark,DK,87.94,2024,counted,The Cremation Society - International Statistics 2024
+Slovenia,SI,87.19,2024,counted,The Cremation Society - International Statistics 2024
+Czechia,CZ,86.29,2023,counted,The Cremation Society - International Statistics 2024 (2023 column)
+Sweden,SE,84.70,2023,counted,The Cremation Society - International Statistics 2024 (2023 column)
+Slovakia,SK,82,,estimate,Industry estimate reported by noviny.sk
+Germany,DE,78.00,2024,counted,The Cremation Society - International Statistics 2024 (rounded figures)
+Luxembourg,LU,74.49,2024,counted,The Cremation Society - International Statistics 2024
+Hungary,HU,73.54,2022,counted,The Cremation Society - Hungary 2022 (OTEI)
+Belgium,BE,68.90,2024,counted,The Cremation Society - International Statistics 2024
+Netherlands,NL,67.85,2024,counted,The Cremation Society - International Statistics 2024
+Finland,FI,65.40,2024,counted,The Cremation Society - International Statistics 2024
+Spain,ES,50.11,2024,counted,The Cremation Society - International Statistics 2024
+Austria,AT,45,,estimate,Austrian funeral directors' association estimate (Der Standard)
+France,FR,42.90,2022,counted,286132 cremations / 659882 deaths (INSEE) - Ville de Thionville 2024
+Poland,PL,40,,estimate,Industry estimate (IBPiC via PAP)
+Italy,IT,38.94,2024,counted,The Cremation Society - International Statistics 2024
+Lithuania,LT,35.40,2023,counted,The Cremation Society - International Statistics 2024 (2023 column)
+Ireland,IE,26.56,2024,counted,The Cremation Society - International Statistics 2024
+Portugal,PT,18,2018,estimate,About 20200 cremations in 2018 (national average ~19%) - INMLCF poster 2019
+Croatia,HR,15,2025,estimate,Own estimate: up to ~8000 (Zagreb) + ~300 (Osijek) cremations / ~50000 deaths
+Bulgaria,BG,6.63,2023,counted,The Cremation Society - International Statistics 2024 (2023 column)
+Greece,EL,5.17,2024,counted,The Cremation Society - International Statistics 2024
+Romania,RO,0.5,2019,estimate,1372 cremations in 2019 (Amurg association) / ~260000 deaths
+Cyprus,CY,,,no_crematorium,No crematorium (legal since 2016)
+Malta,MT,,,no_crematorium,No operating crematorium (legal since 2019)
+Estonia,EE,,,no_data,No recent figure
+Latvia,LV,,,no_data,No recent figure

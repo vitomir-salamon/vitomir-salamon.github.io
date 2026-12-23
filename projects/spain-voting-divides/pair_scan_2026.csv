@@ -1,0 +1,18 @@
+pair,A,B,nA,nB,TVD,PP_A,PSOE_A,VOX_A,FA_A,PP_B,PSOE_B,VOX_B,FA_B,regions_ok,leader_differs
+religion,Practising Catholics,Atheists,7027,7428,56.4,54.1,18.2,19.3,0.7,9.7,35.0,8.3,13.9,17,17
+religion2,Practising Catholics,Non-religious,7027,17786,49.6,54.1,18.2,19.3,0.7,14.9,35.3,9.9,10.9,17,17
+class,Upper / upper-middle class,Working class,1813,7516,39.8,42.7,18.7,15.8,4.4,14.0,36.9,9.7,12.0,11,11
+age,Aged 18-29,Aged 65+,4757,9160,35.8,23.9,20.4,24.5,7.3,38.7,39.7,6.4,2.8,17,15
+news,News mainly from social media,News mainly from TV,7972,16058,29.5,20.1,21.5,28.1,6.7,36.1,34.2,13.7,3.3,17,14
+study_ret,Students,Pensioners,1428,9155,26.7,28.1,23.2,18.1,7.3,36.7,39.6,7.2,3.1,12,8
+young_sex,Women aged 18-29,Men aged 18-29,2087,2670,20.9,22.9,27.0,17.3,9.7,24.8,14.2,31.3,4.9,13,10
+edu,University degree,Lower secondary or less,19332,6217,19.1,36.2,22.9,12.0,7.8,31.6,36.1,17.0,2.7,17,9
+marital,Single,Married,13469,21472,17.9,24.9,24.4,20.2,7.6,36.4,30.0,14.9,3.6,17,7
+income,"Household income over 3,900 €","Under 1,800 €",11816,9634,15.2,36.0,22.1,15.5,5.9,30.6,35.0,16.8,3.6,17,10
+nat,Naturalised Spaniards,Spanish from birth,1991,38980,14.4,27.1,40.1,17.8,3.6,32.8,28.4,16.2,5.0,12,8
+net,Follow politics on TikTok,Follow politics on Facebook,2000,3101,14.4,20.4,29.4,27.5,3.8,29.6,33.7,21.5,2.9,12,9
+town2,"Villages under 2,000","Cities over 400,000",2936,6346,13.6,32.4,32.3,16.9,3.2,36.2,26.0,14.0,10.1,4,2
+work,Unemployed,In work,2669,25884,11.2,23.6,31.2,20.4,5.3,31.7,23.1,20.2,5.7,14,11
+sex,Women,Men,19565,21416,9.8,33.5,32.8,13.1,4.9,31.5,25.1,19.6,4.9,19,6
+town,"Towns under 10,000",Regional & provincial capitals,8584,15374,9.5,31.1,30.4,17.3,3.2,36.1,27.8,14.3,6.5,16,4
+net2,Follow politics on Instagram,Follow politics on X,6417,3394,8.2,25.7,22.5,22.6,7.1,22.5,20.5,21.9,7.3,16,6
