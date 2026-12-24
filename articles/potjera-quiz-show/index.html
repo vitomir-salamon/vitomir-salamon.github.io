@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The chaser wins 73% of the time · Vitomir Salamon</title>
+<meta name="description" content="Croatia&#x27;s version of The Chase has been on air since 2013, and its viewers have plenty of theories about it. I tested seven of them on 1,912 episodes. Take a guess before each answer.">
+<link rel="canonical" href="https://vitomir-salamon.github.io/articles/potjera-quiz-show/">
+<meta property="og:type" content="article"><meta property="og:url" content="https://vitomir-salamon.github.io/articles/potjera-quiz-show/">
+<meta property="og:title" content="The chaser wins 73% of the time"><meta property="og:description" content="Croatia&#x27;s version of The Chase has been on air since 2013, and its viewers have plenty of theories about it. I tested seven of them on 1,912 episodes. Take a guess before each answer.">
+<meta property="og:image" content="https://vitomir-salamon.github.io/articles/potjera-quiz-show/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0A1F44">
+<link rel="icon" href="../../brand/symbol_navy.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The chaser wins 73% of the time", "description": "Croatia's version of The Chase has been on air since 2013, and its viewers have plenty of theories about it. I tested seven of them on 1,912 episodes. Take a guess before each answer.", "image": "https://vitomir-salamon.github.io/articles/potjera-quiz-show/og.jpg", "datePublished": "2026-12", "author": {"@type": "Person", "name": "Vitomir Salamon", "url": "https://vitomir-salamon.github.io/"}}</script>
+<style>
+@font-face{font-family:"Titillium Web";src:url(../../brand/fonts/TitilliumWeb-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:"Titillium Web";src:url(../../brand/fonts/TitilliumWeb-SemiBold.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:"Titillium Web";src:url(../../brand/fonts/TitilliumWeb-Bold.ttf);font-weight:700;font-display:swap}
+:root{--navy:#0A1F44;--soft:#3D4F73;--muted:#5F6F8F;--line:#C9D3E6;--ground:#F5F7FC;--blue:#1F4FD8;--yellow:#F7C948;--onnavy:#C9D4F5;--win:#2E9E62;--loss:#E5555C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--navy);font:400 20px/1.55 "Titillium Web",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 40px}
+nav{background:var(--navy);color:#fff}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+nav a{color:#fff;text-decoration:none;font-weight:600;font-size:16px} nav a:first-child{font-weight:700;font-size:18px}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+header{background:var(--navy);color:#fff;padding:72px 0 80px}
+h1{font-size:clamp(40px,6vw,84px);line-height:1;letter-spacing:-.02em;margin:0 0 28px;max-width:16ch}
+header p{max-width:640px;margin:0;font-size:clamp(20px,1.8vw,24px);line-height:1.45;color:var(--onnavy)}
+header .by{margin-top:24px;font-size:17px}
+h2{font-size:clamp(28px,3vw,40px);line-height:1.12;letter-spacing:-.01em;margin:0 0 16px}
+.story .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:64px}
+.stage{grid-column:2;grid-row:1;position:sticky;top:0;height:100vh;padding:6vh 0}
+canvas{display:block;width:100%;height:100%}
+.steps{grid-column:1;grid-row:1;padding:12vh 0 30vh}
+.step{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;opacity:.25;transition:opacity .4s}
+.step.on{opacity:1} .step p{margin:0 0 14px;color:var(--soft)} .step p b{color:var(--navy)}
+.w{color:var(--win);font-weight:700}.l{color:#C93A42;font-weight:700}
+.guess{display:flex;gap:12px;margin-top:10px}
+button{font:700 20px/1 "Titillium Web",system-ui,sans-serif;padding:15px 26px;border:2px solid var(--navy);border-radius:0;background:#fff;color:var(--navy);cursor:pointer}
+button:hover{background:var(--navy);color:#fff} button[aria-pressed=true]{background:var(--navy);color:#fff}
+.you{font-weight:600}
+.you:empty{display:none}
+.text{background:#fff;border-top:1px solid var(--line);padding:96px 0;position:relative}
+.text .wrap{max-width:900px}
+.text p{margin:0 0 20px;color:var(--soft)} .text p b{color:var(--navy)}
+.text h2:not(:first-child){margin-top:72px}
+.src{font-size:17px} .text ul{padding-left:20px;color:var(--soft);font-size:18px} .text li{margin:0 0 10px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:17px;line-height:1.35;margin:12px 0 20px;min-width:640px}
+th,td{text-align:left;padding:12px 16px 12px 0;border-bottom:1px solid var(--line);vertical-align:top} th{font-weight:700;border-color:var(--navy)}
+td:last-child,th:last-child{text-align:right;padding-right:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+footer{background:var(--navy);color:var(--onnavy);font-size:16px;padding:40px 0;position:relative} footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between} footer a{color:#fff}
+@media (max-width:900px){
+ body{font-size:18px}
+ .wrap{padding:0 20px} header{padding:48px 0 56px}
+ .story .wrap{display:block}
+ .stage{height:50vh;height:50svh;z-index:2;background:var(--ground);padding:14px 20px 10px;margin:0 -20px;border-bottom:1px solid var(--line)}
+ .steps{padding:4vh 0 12vh} .step{min-height:62vh}
+ .text{padding:64px 0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<nav><div class="wrap"><a href="../../">Vitomir Salamon</a><a href="../../#articles">All case studies</a></div></nav>
+<header><div class="wrap">
+ <h1>The chaser wins 73% of the time</h1>
+ <p>Croatia&#x27;s version of The Chase has been on air since 2013, and its viewers have plenty of theories about it. I tested seven of them on 1,912 episodes. Take a guess before each answer.</p>
+ <p class="by">Vitomir Salamon, December 2026</p>
+</div></header>
+<main>
+<div class="story"><div class="wrap">
+ <div class="stage"><canvas role="img" aria-label="1,912 squares, one per episode, that rearrange into a new chart for every step of the text"></canvas></div>
+ <div class="steps"><section class="step" data-k="meet"><h2>Four contestants against one professional</h2><p>Potjera is Croatian for “the chase”. In every episode <span class="w">four contestants</span> play as a team against <span class="l">the chaser</span>, one of the country's best quiz players.</p></section><section class="step" data-k="offer"><h2>First, everyone plays alone</h2><p>A minute of quick questions earns each contestant some money. The chaser then makes two more offers: a bigger sum if you start one step closer to the chaser, or a smaller one if you start one step further away.</p></section><section class="step" data-k="board"><h2>Get caught and you're out</h2><p>Contestant and chaser answer the same questions, and each correct answer moves them one step down the board. Reach the bottom and your money goes into the shared pot. If the chaser catches you, you go home with nothing.</p></section><section class="step" data-k="final"><h2>Then it's one last chase</h2><p>Whoever is left has two minutes to set a target. They get one step for each player and one for each correct answer. The chaser gets two minutes to match it. If the chaser fails, the team splits the pot.</p></section><section class="step" data-k="wall"><h2>This is every episode since 2013</h2><p>A fan of the show has logged them all, from the first one on 3 November 2013. Each square is one episode, up to 23 December 2026.</p></section><section class="step" data-k="split"><h2>The chaser won 73% of them</h2><p>Contestants beat the chaser <span class="w">517 times</span> and lost <span class="l">1,395 times</span>. The colours mean the same from here on. Now for the theories.</p></section><section class="step" data-k="kresimir-q"><h2>“Krešimir is the hardest chaser to beat.”</h2><p>Five chasers have played nearly every episode. Krešimir Sučević Međeral has the fearsome reputation.</p><div class="guess" data-q="kresimir" data-t="1"><button value="1" aria-pressed="false">True</button><button value="0" aria-pressed="false">False</button></div></section><section class="step" data-k="kresimir-a"><p class="you" role="status"></p><h2>True, by a wide margin</h2><p>Teams beat Krešimir in one episode out of six. Against the other four chasers they win about three in ten. Each column's width shows how many episodes that chaser has played.</p></section><section class="step" data-k="streak"><h2>He once won 19 in a row</h2><p>These are his 423 episodes in order. From May to December 2025 nobody beat him. The best run by any other chaser is 15.</p></section><section class="step" data-k="morana-q"><h2>“Morana is the weakest chaser.”</h2><p>Morana Zibar is the only woman among the five.</p><div class="guess" data-q="morana" data-t="0"><button value="1" aria-pressed="false">True</button><button value="0" aria-pressed="false">False</button></div></section><section class="step" data-k="morana-a"><p class="you" role="status"></p><h2>False</h2><p>Teams beat Morana 31.2% of the time and Dean Kotiga 31.6%. The late Mirko Miočić, a chaser until 2016, lost 32.7%.</p><p>The gaps between these three are so small that they could easily be chance.</p></section><section class="step" data-k="seconds-q"><h2>“The chaser always wins in the last second.”</h2><p>It makes good television, so it's what people remember.</p><div class="guess" data-q="seconds" data-t="0"><button value="1" aria-pressed="false">True</button><button value="0" aria-pressed="false">False</button></div></section><section class="step" data-k="seconds-a"><p class="you" role="status"></p><h2>False</h2><p>In half of the chaser's wins there were 26 seconds or more left. Only 19% came in the last ten seconds.</p><p>The catch came with a second or less on the clock 51 times in 13 years.</p></section><section class="step" data-k="spring-q"><h2>“By spring the prize money has run out, so it gets harder to win.”</h2><p>A season runs from September to June. The theory says the broadcaster gets stingy towards the end.</p><div class="guess" data-q="spring" data-t="0"><button value="1" aria-pressed="false">True</button><button value="0" aria-pressed="false">False</button></div></section><section class="step" data-k="spring-a"><p class="you" role="status"></p><h2>False, but watch out for autumn</h2><p>Teams win 29% of episodes from March to May, slightly more than in the rest of the season. October and November are the hard months, at 21%.</p><p>June is low too, but it has only 65 episodes. The season ends early in the month.</p></section><section class="step" data-k="round-q"><h2>“Contestants win more often in anniversary episodes.”</h2><p>That means episode 100, 200 and so on, up to 1,900.</p><div class="guess" data-q="round" data-t="1"><button value="1" aria-pressed="false">True</button><button value="0" aria-pressed="false">False</button></div></section><section class="step" data-k="round-a"><p class="you" role="status"></p><h2>True so far</h2><p>Teams won 10 of the 19 round-number episodes. That's 53%, about twice their usual 27%.</p><p>Nineteen episodes is a small sample. A result like this would turn up by luck about once in 60 tries.</p></section><section class="step" data-k="steps-q"><h2>“With 15 steps, the money is safe.”</h2><p>Fifteen is a strong score. Only about one team in five gets that far.</p><div class="guess" data-q="steps" data-t="0"><button value="1" aria-pressed="false">True</button><button value="0" aria-pressed="false">False</button></div></section><section class="step" data-k="steps-a"><p class="you" role="status"></p><h2>False</h2><p>The chaser still catches 45% of teams that set 15. It's the first score where a team wins more often than it loses.</p><p>Nobody has lost with 20 or more, but only six teams have managed it.</p></section><section class="step" data-k="names-q"><h2>“Some first names are luckier.”</h2><p>I took the 37 names that have played in at least 25 finals. Darko wins half of his finals, Dražen one in five.</p><div class="guess" data-q="names" data-t="0"><button value="1" aria-pressed="false">True</button><button value="0" aria-pressed="false">False</button></div></section><section class="step" data-k="names-a"><p class="you" role="status"></p><h2>False, it's just luck</h2><p>Rare names swing widely because a few wins change a lot. Common ones like Ivan and Tomislav stay near the average of 33%.</p><p>Nearly every name falls where pure luck would put it.</p></section><section class="step" data-k="shuffle"><h2>Try it yourself</h2><p>Here every final is a weighted coin toss with the same odds for everyone. There will still be a “luckiest” name.</p><button class="shuffle">Shuffle the wins</button><p class="lucky" role="status" style="margin-top:16px"></p></section><section class="step" data-k="money"><h2>Meet the show's biggest free rider</h2><p>In one 2018 episode a contestant took the low offer and brought just €265 to the final. Two teammates brought more than €21,000.</p></section><section class="step" data-k="equal"><h2>Everyone took home €7,167</h2><p>The team won, and the pot is always split equally. They beat the chaser by ten steps, so they would have won without the free rider's step too.</p></section></div>
+</div></div>
+<div class="text"><div class="wrap"><h2>So, how did you do?</h2>
+ <p><b class="score">Two of the seven theories hold up.</b> Krešimir really is harder to beat, and round-number episodes have been kinder to contestants so far. The other five don't survive a look at the data.</p>
+ <p>None of this can show whether anything on the show is staged. It only tells you whether the results look the way a theory says they should.</p>
+ <h2>Where the data comes from</h2>
+ <p>The show airs on Croatia's public broadcaster, HRT. Everything here rests on an unofficial <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSDKzp59dx85bBD0zSL7MtJozRAIufdvaHOhdlz_HVegdZ8XW4Ks5jNOoCH88n9YCyou6moyBkP-6XV/pubhtml" target="_blank" rel="noopener">episode list kept by Semjon Fedotov</a>, a fan who has recorded the chaser, the players, the money, the final score and the seconds left. The list is Fedotov's work, so I link to it and publish only my summary tables.</p>
+ <p>I read the 14 season sheets with a Python script and rebuilt the totals from the single episodes. Episodes, chaser wins and winning streaks had to match the list's own statistics page before I went on.</p>
+ <h2>How I tested the theories</h2>
+ <p>For each theory I compared the share of episodes contestants won in one group with the share in another. The p-value says how often a gap at least that big would appear if there were no real difference. Below 0.05 is the usual bar.</p>
+ <div class="scroll" tabindex="0"><table><thead><tr><th>Theory</th><th>Group</th><th>Compared with</th><th>p-value</th></tr></thead><tbody><tr><td>Krešimir is the hardest chaser to beat</td><td>Krešimir: 16.5% of 423</td><td>the other four: 29.9% of 1,487</td><td>&lt; 0.001</td></tr><tr><td>Morana is the weakest chaser</td><td>Morana: 31.2% of 519</td><td>Dean: 31.6% of 526</td><td>0.96</td></tr><tr><td>Spring is harder</td><td>March to May: 28.8% of 614</td><td>other months: 25.9% of 1,292</td><td>0.19</td></tr><tr><td>Autumn is harder</td><td>October and November: 21.4% of 457</td><td>other months: 28.5% of 1,449</td><td>0.004</td></tr><tr><td>Round-number episodes are easier</td><td>every 100th episode: 52.6% of 19</td><td>all other episodes: 26.6% of 1,887</td><td>0.017</td></tr><tr><td>Some first names win more</td><td>37 names: 19% to 50%</td><td>average: 32.5%</td><td>0.80</td></tr></tbody></table></div>
+ <p>With several tests, one can pass by accident. The autumn dip wasn't a theory I set out to check; I noticed it in the chart, so treat it as a lead and not as proof. “The last second” and “15 steps” needed no test because a count answers them.</p>
+ <h2>Choices and limits</h2>
+ <ul>
+  <li><b>Specials.</b> Six New Year charity episodes count in the 73% and in the chasers' records, but not in the theories.</li>
+  <li><b>Steps.</b> A team's score is its correct answers plus one step per player, the way the show displays it. A few early episodes have no score or time on record and are left out where needed.</li>
+  <li><b>Money.</b> Croatia switched to the euro in 2023. Older amounts are converted at the official rate of 7.5345 kuna.</li>
+  <li><b>Free rider.</b> Someone who brought €500 or less, with the biggest gap between that and what they took home. Only episodes with known amounts count. I left out the name because this is a private person who played by the rules.</li>
+  <li><b>Names.</b> A name counts each time someone with that name reaches the final. Teammates win or lose together, so the real spread is a little wider than the band shows.</li>
+  <li><b>Not official.</b> The list may contain mistakes. This page isn't connected to HRT or the makers of The Chase.</li>
+ </ul>
+ <h2>How I made it</h2>
+ <p>The analysis is in Python. The charts are drawn live in the browser with plain JavaScript: the same squares move from one chart to the next, and a green one always stands for a team that won. I used AI help with the code, and the build stops if a number in the text no longer matches the data.</p>
+ <p class="src"><a href="https://github.com/vitomir-salamon/vitomir-salamon.github.io/tree/main/projects/potjera-quiz-show" target="_blank" rel="noopener">Analysis script and summary tables on GitHub</a></p>
+ <p class="src">Rules of the format: <a href="https://en.wikipedia.org/wiki/The_Chase_(British_game_show)" target="_blank" rel="noopener">The Chase</a>, first shown on ITV in the UK in 2009.</p></div></div>
+</main>
+<footer><div class="wrap"><span>© Vitomir Salamon · EU Meets Data</span><a href="../../">Back to the portfolio</a></div></footer>
+<script>
+const D={"total":[1912,517],"chasers":[["Krešimir",423,70],["Mladen",329,80],["Morana",519,162],["Dean",526,166],["Mirko",113,37]],"kseq":"000000000010100000000001100100000000000000101000000100000001000000001000000000000001100000000100000101000000000001010000000100010000100010000100000000000000100001000000000001001000010000000010100000000000100000000010010010010000000000000000110000000001001100100000001001000100001000001000000010000100100100100010111010000000000100100000000000100000000000100010100000001100000000000000000001010000000000000000001001001110000","run":[19,370],"seconds":[258,241,270,186,170,104,81,35,23,11],"months":[["Sep",131,38],["Oct",230,47],["Nov",227,51],["Dec",224,65],["Jan",214,65],["Feb",201,55],["Mar",220,67],["Apr",196,53],["May",198,57],["Jun",65,13]],"steps":[["≤8",285,8],["9",170,12],["10",213,23],["11",219,38],["12",259,51],["13",216,71],["14",173,81],["15",137,75],["16",98,62],["17",62,41],["18",26,19],["19",15,13],["20+",6,6]],"round":[[100,0],[200,1],[300,0],[400,1],[500,1],[600,1],[700,0],[800,1],[900,1],[1000,1],[1100,1],[1200,0],[1300,0],[1400,0],[1500,1],[1600,0],[1700,0],[1800,1],[1900,0]],"names":[["Darko",26,13],["Karlo",28,13],["Jakov",28,12],["Ivana",35,14],["Ana",36,14],["Tomislav",103,39],["Petar",37,14],["Mario",59,22],["Željko",46,17],["Igor",52,19],["Robert",34,12],["Ivan",157,55],["Luka",60,21],["Stjepan",29,10],["Ante",42,14],["Nikola",37,12],["Krešimir",34,11],["Josip",72,23],["Kristijan",29,9],["Marin",46,14],["Zoran",46,14],["Hrvoje",86,26],["Branimir",27,8],["Antonio",35,10],["Damir",39,11],["Ivica",33,9],["Alen",26,7],["Matej",34,9],["Filip",70,18],["Marko",90,23],["Goran",75,19],["Davor",40,10],["Bruno",28,7],["Boris",29,7],["Domagoj",35,8],["Vedran",31,7],["Dražen",31,6]],"name_avg":0.3251,"money":[11945,9291,265],"took":7167};
+const N=D.total[0],WINS=D.total[1],G='#2E9E62',R='#E5555C',X='#B4C1DA',INK='#0A1F44',SOFT='#5F6F8F',Y='#F7C948';
+const cv=document.querySelector('canvas'),c=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)');
+const rgb=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)),pc=(n,w,d=0)=>(100*w/n).toFixed(d)+'%';
+let W=0,H=0,S=null,from=[],cur=[],to=[],t0=0,raf=0;
+for(let i=0;i<N;i++)cur.push([0,0,0,0,...rgb(X),0]);
+const small=()=>W<560,fs=n=>Math.round(small()?Math.max(11,n*.66):n);
+function txt(s,x,y,o={}){c.font=`${o.w||700} ${o.s||fs(20)}px "Titillium Web",sans-serif`;c.fillStyle=o.c||INK;c.textAlign=o.a||'center';c.textBaseline='alphabetic';
+ if(o.halo){c.strokeStyle='#F5F7FC';c.lineWidth=6;c.lineJoin='round';c.strokeText(s,x,y)}c.fillText(s,x,y)}
+
+/* Each scene hands out squares. Squares 0..WINS-1 are contestants' wins and stay so in every chart. */
+function dealer(){let w=0,l=WINS;const out=[];
+ return{out,put(win,x,y,a,b,col){const i=win?w++:l++;out.push([i,x,y,a,b,col])}}}
+function share(cols,o={}){return()=>{            // columns of equal height, width = number of episodes, green share comparable
+ const d=dealer(),top=fs(o.top||44),bot=fs(o.bot||54),gap=small()?5:12,hh=H-top-bot,tot=cols.reduce((a,q)=>a+q.n,0),pl=small()?6:0,pr=small()?12:30,ww=W-pl-pr-gap*(cols.length-1);
+ const cell=Math.sqrt(ww*hh/tot),L=[];let x=pl;
+ for(const q of cols){const w=ww*q.n/tot,k=Math.max(1,Math.round(w/cell)),rows=Math.ceil(q.n/k),cw=w/k,ch=hh/rows,loss=q.n-q.w;
+  for(let j=0;j<q.n;j++)d.put(j>=loss,x+(j%k)*cw,top+hh-ch*(1+Math.floor(j/k)),cw*.86,ch*.86,o.mute?X:q.dim?(j>=loss?'#C4DDD0':'#EFCED1'):j>=loss?G:R);
+  L.push([q,x+w/2]);x+=w+gap}
+ return{d:d.out,draw(){for(const[q,m]of L){if(!o.mute&&!q.dim)txt(pc(q.n,q.w,o.dec||0),m,top-10,{c:G,s:fs(o.vs||24)});
+  txt(q.l,m,H-bot+fs(28),{s:fs(o.ls||20),c:q.dim?SOFT:INK});if(o.sub&&!small())txt(q.n+' episodes',m,H-bot+50,{w:400,s:16,c:SOFT})}}}}}
+function hist(cols,o={}){return()=>{             // column height = number of episodes
+ const d=dealer(),top=fs(44),bot=fs(o.axis?66:44),cw=W/cols.length,ww=cw*.88,hh=H-top-bot,mx=Math.max(...cols.map(q=>q.n));
+ let k=1;while(Math.ceil(mx/k)*ww/k>hh)k++;const s=ww/k,L=[];
+ cols.forEach((q,i)=>{const x=i*cw+(cw-ww)/2,loss=q.n-q.w;
+  for(let j=0;j<q.n;j++)d.put(j>=loss,x+(j%k)*s,top+hh-s*(1+Math.floor(j/k)),s*.86,s*.86,o.mute?X:o.col?o.col(i):j>=loss?G:R);
+  L.push([q,x+ww/2,top+hh-s*Math.ceil(q.n/k)])});
+ return{d:d.out,draw(){L.forEach(([q,x,y],i)=>{if(!o.mute)txt(o.val(q),x,y-8,{s:fs(o.vs||19),c:o.col?INK:G});txt(q.l,x,H-bot+fs(26),{s:fs(18),w:600})});
+  if(o.axis)txt(o.axis,W/2,H-6,{s:fs(18),w:400,c:SOFT})}}}}
+function wall(mode){return()=>{                   // all episodes in one block
+ const d=dealer(),s=Math.sqrt(W*(H-fs(60))/N),k=Math.floor(W/s),q=W/k,rows=Math.ceil(N/k),hh=Math.min(q,(H-fs(60))/rows);
+ for(let j=0;j<N;j++){const win=mode?j<WINS:j*WINS%N<WINS;d.put(win,(j%k)*q,fs(30)+Math.floor(j/k)*hh,q*.84,hh*.84,mode?(win?G:R):X)}
+ const yb=fs(30)+Math.ceil(WINS/k)*hh;
+ return{d:d.out,draw(){if(mode){const a='Contestants won '+WINS.toLocaleString('en')+' times';txt(a,0,fs(20),{a:'left',c:G,s:fs(24)});
+  txt('The chaser won '+(N-WINS).toLocaleString('en')+' times',0,H-4,{a:'left',c:'#C93A42',s:fs(24)})}else txt('One square = one episode',0,H-4,{a:'left',s:fs(20),w:600})}}}}
+function board(mode){return()=>{                  // the rules: a chaser hunts one contestant down the board
+ const rows=9,rh=Math.min((H-20)/rows,86),bw=Math.min(W*.62,rh*6.2),x0=(W-bw)/2,y0=(H-rows*rh)/2,p=rh*.5,d=[],at=(r,x)=>[x-p/2,y0+r*rh+(rh*.9-p)/2,p,p];
+ const cx=x0+bw/2,who=mode==='meet'?null:mode==='offer'?3:7,ch=mode==='offer'?0:5;
+ if(who===null){const s=Math.min(W/7,H/4);for(let i=0;i<4;i++)d.push([i,W/2-2*s*1.1+i*s*1.1+s*.05,H*.58,s,s,G]);d.push([WINS,W/2-s*.75,H*.58-s*2,s*1.5,s*1.5,R]);
+  return{d,draw(){txt('The chaser',W/2,H*.58-s*2-14,{c:'#C93A42',s:fs(26)});txt('Four contestants',W/2,H*.58+s+fs(36),{c:G,s:fs(26)})}}}
+ d.push([0,...at(who,cx),G],[WINS,...at(ch,cx),R]);
+ return{d,under(){for(let r=0;r<rows;r++){c.fillStyle=r===8?'#CFE8DA':r&&mode==='offer'&&[2,3,4].includes(r)?'#D3DDF3':'#E3E9F5';c.fillRect(x0,y0+r*rh,bw,rh*.9)}},
+  draw(){const o={a:'left',s:fs(19),w:600},L=(r,s,col)=>txt(s,cx+p,y0+r*rh+rh*.45+fs(19)*.35,{...o,c:col||INK});
+   L(8,'Safe',G);if(mode==='offer'){L(0,'Chaser','#C93A42');L(2,small()?'More':'More money');L(3,'Earned');L(4,small()?'Less':'Less money')}else{L(5,'Chaser','#C93A42');L(7,'Contestant',G)}}}}}
+function finalRound(){                             // two rows of steps, the team's and the chaser's
+ const n=15,m=11,g=W/n,s=g*.84,y=H*.36,d=[];
+ for(let i=0;i<n;i++)d.push([i,i*g,y,s,s,G]);for(let i=0;i<m;i++)d.push([WINS+i,i*g,y+g*2.6,s,s,R]);
+ return{d,under(){c.fillStyle='#E3E9F5';for(let i=0;i<n;i++)c.fillRect(i*g,y+g*2.6,s,s)},
+  draw(){txt('The team set 15 steps',0,y-16,{a:'left',c:G,s:fs(24)});txt('The chaser needs 15 to catch them',0,y+g*2.6-16,{a:'left',c:'#C93A42',s:fs(24)})}}}
+function streak(){const q=D.kseq,k=small()?18:25,rows=Math.ceil(q.length/k),s=Math.min(W/k,(H-fs(small()?90:80))/rows),d=dealer(),[len,a]=D.run,x0=(W-k*s)/2,y0=fs(40);
+ const pos=i=>[x0+(i%k)*s,y0+Math.floor(i/k)*s];
+ [...q].forEach((v,i)=>{const[x,y]=pos(i);d.put(v==='1',x,y,s*.86,s*.86,v==='1'?G:i>=a&&i<a+len?R:'#F1C3C6')});
+ return{d:d.out,draw(){const r=Math.floor(a/k);txt('First episode',x0,y0-12,{a:'left',w:600,s:fs(18),c:SOFT});
+  txt('19 in a row',x0+k*s,y0+rows*s+fs(26),{a:'right',s:fs(24),c:'#C93A42'})}}}
+function rounds(mute){return()=>{const k=5,g=Math.min(W/k,(H-10)/4),s=g*.92,x0=(W-k*g)/2,y0=(H-4*g)/2,d=dealer();
+ const p=D.round.map(([e,w],i)=>{const x=x0+(i%k)*g,y=y0+Math.floor(i/k)*g;d.put(w,x,y,s,s,mute?X:w?G:R);return[e,x+s/2,y+s/2]});
+ return{d:d.out,draw(){for(const[e,x,y]of p)txt(e.toLocaleString('en'),x,y+fs(26)*.35,{s:fs(28),c:mute?INK:'#fff'})}}}}
+let fake=null;                                     // win counts after a shuffle
+function names(mode){return()=>{const l=fs(56),b=fs(60),t=16,lo=20,hi=165,ym=62,x=v=>l+(Math.sqrt(v)-Math.sqrt(lo))/(Math.sqrt(hi)-Math.sqrt(lo))*(W-l-14),y=v=>H-b-v/ym*(H-b-t),d=[],av=D.name_avg*100;
+ const s=small()?8:13,src=mode==='shuffle'&&fake?fake:D.names.map(q=>q[2]);
+ D.names.forEach((q,i)=>{const v=100*src[i]/q[1];d.push([i,x(q[1])-s/2,y(v)-s/2,s,s,mode==='mute'?X:mode==='shuffle'?'#1F4FD8':G])});
+ return{d,under(){if(mode==='mute')return;c.fillStyle='#E3E9F5';c.beginPath();const e=n=>196*Math.sqrt(D.name_avg*(1-D.name_avg)/n);
+   for(let n=lo;n<=hi;n+=2)c.lineTo(x(n),y(av+e(n)));for(let n=hi;n>=lo;n-=2)c.lineTo(x(n),y(av-e(n)));c.fill();
+   c.strokeStyle=SOFT;c.lineWidth=1.5;c.beginPath();c.moveTo(x(lo),y(av));c.lineTo(x(hi),y(av));c.stroke()},
+  draw(){for(const v of[0,20,40,60])txt(v+'%',l-8,y(v)+6,{a:'right',w:400,s:fs(17),c:SOFT});for(const n of[25,50,100,150])txt(n,x(n),H-b+fs(26),{w:400,s:fs(17),c:SOFT});
+   txt('times someone with this name played a final',(l+W)/2,H-6,{w:400,s:fs(18),c:SOFT});
+   if(mode==='real')for(const n of['Darko','Dražen','Ivan','Tomislav','Marko']){const i=D.names.findIndex(q=>q[0]===n),q=D.names[i],up=q[2]/q[1]>D.name_avg;txt(n,x(q[1]),y(100*q[2]/q[1])+(up?-s:s+fs(16)),{s:fs(18),halo:1})}
+   if(mode==='shuffle')txt(fake?'Shuffled wins':'Real wins',W-10,t+fs(18),{a:'right',s:fs(22),c:'#1F4FD8'});
+   if(mode==='real')txt('Range of pure luck',W-14,y(av)+fs(24),{a:'right',w:600,s:fs(17),c:SOFT})}}}}
+function money(equal){return()=>{                  // one note bundle = 100 euros, the same 215 bundles in both scenes
+ const n=equal?[72,72,71]:D.money.map(v=>Math.round(v/100)),k=5,g=W/3,bw=g*.8/k,top=fs(50),bot=fs(50),bh=Math.min(bw*.5,(H-top-bot)/Math.ceil(119/k)),d=[],L=[];let i=0;
+ const take=equal?[[0,72],[119,72],[72,47,191,24]]:null;
+ const place=(id,p,j)=>d.push([id,p*g+g*.1+(j%k)*bw,H-bot-bh*(1+Math.floor(j/k)),bw*.93,bh*.84,G]);
+ if(!equal)n.forEach((m,p)=>{for(let j=0;j<m;j++)place(i++,p,j)});
+ else take.forEach((q,p)=>{let j=0;for(let a=0;a<q.length;a+=2)for(let z=0;z<q[a+1];z++)place(q[a]+z,p,j++)});
+ return{d,draw(){const v=equal?[D.took,D.took,D.took]:D.money;v.forEach((e,p)=>{const m=p*g+g/2,yy=H-bot-bh*Math.ceil(n[p]/k);txt('€'+e.toLocaleString('en'),m,yy-12,{s:fs(28)});
+  txt(p<2?'Teammate '+(p+1):'Free rider',m,H-bot+fs(32),{s:fs(20),w:p<2?400:700})})}}}}
+const C=D.chasers.map(([l,n,w])=>({l,n,w})),mon=D.months.map(([l,n,w])=>({l,n,w})),stp=D.steps.map(([l,n,w])=>({l,n,w})),
+ sec=D.seconds.map((n,i)=>({l:i===9?'90+':i*10+(innerWidth<900?'':'–'+(i*10+9)),n,w:0})),ns=D.seconds.reduce((a,b)=>a+b);
+const SC={meet:board('meet'),offer:board('offer'),board:board('chase'),final:finalRound,wall:wall(0),split:wall(1),
+ 'kresimir-q':share(C,{mute:1,sub:1}),'kresimir-a':share(C,{sub:1,dec:1}),streak,
+ 'morana-q':share(C,{mute:1,sub:1}),'morana-a':share(C.map((q,i)=>({...q,dim:i<2})),{sub:1,dec:1}),
+ 'seconds-q':hist(sec,{mute:1,axis:'seconds left on the chaser’s clock'}),'seconds-a':hist(sec,{val:q=>pc(ns,q.n),col:i=>i?'#F1A9AD':R,axis:'seconds left on the chaser’s clock'}),
+ 'spring-q':share(mon,{mute:1}),'spring-a':share(mon),
+ 'round-q':rounds(1),'round-a':rounds(0),
+ 'steps-q':hist(stp,{mute:1,axis:'steps set by the team'}),'steps-a':hist(stp,{val:q=>pc(q.n,q.w),axis:'steps set by the team'}),
+ 'names-q':names('mute'),'names-a':names('real'),shuffle:names('shuffle'),money:money(0),equal:money(1)};
+
+function paint(p){const dpr=Math.min(2,devicePixelRatio||1);c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,H);
+ const a=Math.max(0,(p-.55)/.45);if(S.under){c.globalAlpha=p;S.under();c.globalAlpha=1}
+ for(let i=0;i<N;i++){const q=cur[i];if(q[7]<.01)continue;c.globalAlpha=q[7];c.fillStyle=`rgb(${q[4]|0},${q[5]|0},${q[6]|0})`;c.fillRect(q[0],q[1],q[2],q[3])}
+ c.globalAlpha=a;S.draw&&S.draw();c.globalAlpha=1}
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+function frame(t){const p=Math.min(1,(t-t0)/1100);
+ for(let i=0;i<N;i++){const e=ease(Math.max(0,Math.min(1,p*1.35-.35*((i*37)%N)/N))),a=from[i],b=to[i],q=cur[i];for(let j=0;j<8;j++)q[j]=a[j]+(b[j]-a[j])*e}
+ paint(p);raf=p<1?requestAnimationFrame(frame):0}
+function show(k,jump){if(!W||!H)return;S=SC[k]();from=cur.map(q=>q.slice());to=cur.map(q=>{const z=q.slice();z[7]=0;return z});
+ for(const[i,x,y,w,h,col]of S.d){to[i]=[x,y,w,h,...rgb(col),1];if(from[i][7]<.01)from[i]=[x+w/2,y+h/2,0,0,...rgb(col),0]}
+ cancelAnimationFrame(raf);
+ if(jump||still.matches||document.hidden){for(let i=0;i<N;i++)cur[i]=to[i].slice();paint(1)}else{t0=performance.now();raf=requestAnimationFrame(frame)}}
+
+// the step nearest the reading line decides the chart
+const steps=[...document.querySelectorAll('.step')];let now='';
+function read(){const y=innerHeight*(innerWidth<=900?.74:.5),m=x=>{const r=x.getBoundingClientRect();return Math.abs((r.top+r.bottom)/2-y)};
+ const s=steps.reduce((a,b)=>m(b)<m(a)?b:a);if(s.dataset.k!==now){now=s.dataset.k;steps.forEach(x=>x.classList.toggle('on',x===s));show(now)}}
+function size(){const w=cv.clientWidth,h=cv.clientHeight;if(w===W&&h===H)return;W=w;H=h;const d=Math.min(2,devicePixelRatio||1);cv.width=W*d;cv.height=H*d;if(now)show(now,1)}
+addEventListener('scroll',read,{passive:true});addEventListener('resize',()=>{size();read()});
+size();read();document.fonts&&Promise.all([400,600,700].map(w=>document.fonts.load(w+' 20px "Titillium Web"'))).then(()=>show(now,1));
+
+// guesses
+const said={};
+document.querySelectorAll('.guess').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=g.dataset.q,v=b.value==='1';
+ said[k]=v===(g.dataset.t==='1');g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const a=document.querySelector(`.step[data-k="${k}-a"]`);a.querySelector('.you').textContent=`You said ${v?'true':'false'}. ${said[k]?'Correct.':'Not this time.'}`;
+ const n=Object.keys(said).length,r=Object.values(said).filter(Boolean).length;document.querySelector('.score').textContent=`You got ${r} of ${n} right.`;
+ a.scrollIntoView({behavior:still.matches?'auto':'smooth',block:'center'})}));
+document.querySelector('.shuffle').addEventListener('click',()=>{fake=D.names.map(q=>{let w=0;for(let i=0;i<q[1];i++)w+=Math.random()<D.name_avg;return w});show('shuffle');
+ const r=D.names.map((q,i)=>[fake[i]/q[1],q[0]]).sort((a,b)=>b[0]-a[0]);
+ document.querySelector('.lucky').textContent=`This time ${r[0][1]} looks lucky (${Math.round(r[0][0]*100)}%) and ${r.at(-1)[1]} looks cursed (${Math.round(r.at(-1)[0]*100)}%).`});
+</script>
+</body></html>
