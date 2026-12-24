@@ -1,6 +1,6 @@
 # Vitomir Salamon · EU Meets Data
 
-Data visualisation portfolio of **Vitomir Salamon**, creator of EU Meets Data. Maps, charts and short videos about the EU, Europe and the world: elections, defence, the economy and everyday life, each with its source.
+Portfolio of **Vitomir Salamon**, policy and digital communications specialist in Brussels and creator of EU Meets Data. Maps, charts and short videos about the EU, Europe and the world: elections, defence, the economy and everyday life, each with its source.
 
 [LinkedIn](https://www.linkedin.com/in/vitomir-salamon/) · [Instagram](https://www.instagram.com/eu_meets_data/) · [X](https://x.com/eu_meets_data) · [Gallery](https://vitomir-salamon.github.io/)
 
