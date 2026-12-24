@@ -35,7 +35,7 @@ color:#fff;border-bottom:1px solid transparent}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 nav .who{font-weight:700;font-size:18px;text-decoration:none;letter-spacing:.01em;display:flex;align-items:center;gap:12px}
 nav ul{list-style:none;display:flex;gap:32px;margin:0;padding:0}
-nav ul a{text-decoration:none;font-weight:600;font-size:15px;opacity:.85;transition:opacity .2s}
+nav ul a{text-decoration:none;white-space:nowrap;font-weight:600;font-size:15px;opacity:.85;transition:opacity .2s}
 nav ul a:hover{opacity:1}
 nav.solid{background:var(--ground);color:var(--ink);border-color:var(--line)}
 
@@ -282,11 +282,12 @@ align-items:center;justify-content:center;padding:40px}
  .phone{flex:0 0 68%;scroll-snap-align:start} .phone span{font-size:18px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:380px){nav .who{font-size:16px;white-space:nowrap} nav ul{gap:11px} nav ul a{font-size:13px}}
 </style></head><body><script>document.body.className='js'</script>
 
 <nav id="nav"><div class="wrap">
  <a class="who" href="#top">Vitomir Salamon</a>
- <ul><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li class="hide-s"><a href="#skills">Skills</a></li><li class="hide-s"><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+ <ul><li><a href="#work">Work</a></li><li><a href="#articles">Case studies</a></li><li class="hide-s"><a href="#experience">Experience</a></li><li class="hide-s"><a href="#skills">Skills</a></li><li class="hide-s"><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
 </div></nav>
 
 <header class="hero grain" id="top"><div class="wrap">
