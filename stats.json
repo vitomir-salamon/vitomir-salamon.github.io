@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-25",
+ "total": {
+  "views": 6495187,
+  "likes": 76152,
+  "shares": 29741,
+  "saves": 13779,
+  "comments": 3660
+ },
+ "posts": {
+  "spain-next-congress": {
+   "views": 1413168,
+   "likes": 26028,
+   "shares": 6998,
+   "saves": 1600,
+   "comments": 1218
+  },
+  "spain-exit-poll": {
+   "views": 968502,
+   "likes": 5165,
+   "shares": 1308,
+   "saves": 702,
+   "comments": 280
+  },
+  "germany-bundestag-projection": {
+   "views": 795349,
+   "likes": 9694,
+   "shares": 5528,
+   "saves": 2219,
+   "comments": 688
+  },
+  "spain-2023-map-by-group": {
+   "views": 702899,
+   "likes": 5025,
+   "shares": 3698,
+   "saves": 1960,
+   "comments": 225
+  },
+  "us-congress-2026": {
+   "views": 649142,
+   "likes": 10495,
+   "shares": 774,
+   "saves": 1045,
+   "comments": 136
+  },
+  "spain-born-abroad": {
+   "views": 273081,
+   "likes": 2455,
+   "shares": 1489,
+   "saves": 777,
+   "comments": 264
+  },
+  "spain-polls": {
+   "views": 213186,
+   "likes": 1089,
+   "shares": 323,
+   "saves": 206,
+   "comments": 125
+  },
+  "spain-16-elections": {
+   "views": 155133,
+   "likes": 543,
+   "shares": 88,
+   "saves": 167,
+   "comments": 23
+  },
+  "dhondt-method": {
+   "views": 107312,
+   "likes": 2260,
+   "shares": 378,
+   "saves": 648,
+   "comments": 42
+  },
+  "f35-europe": {
+   "views": 16740,
+   "likes": 83,
+   "shares": 10,
+   "saves": 22,
+   "comments": 7
+  }
+ }
+}

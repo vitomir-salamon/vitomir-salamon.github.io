@@ -32,8 +32,9 @@ Polls, projections and results from six more countries.
 
 | | | |
 |---|---|---|
-| [<img src="gallery/france-2027-polls.jpg" width="260">](projects/france-2027-polls/)<br>**France 2027: the race in the polls** | [<img src="gallery/serbia-2026-poster.jpg" width="260">](videos/serbia-2026.mp4)<br>**Serbia votes, municipality by municipality** | [<img src="gallery/us-senate-2026-poster.jpg" width="260">](videos/us-senate-2026.mp4)<br>**7 flips that turned the Senate blue** |
-| [<img src="gallery/slovenia-local-elections-2026.jpg" width="260">](projects/slovenia-local-elections-2026/)<br>**Maps that explain Slovenia's local elections** | [<img src="gallery/new-zealand-2026-poster.jpg" width="260">](videos/new-zealand-2026.mp4)<br>**Who leads in each New Zealand electorate** | [<img src="gallery/israel-knesset-2026.jpg" width="260">](projects/israel-knesset-2026/)<br>**What the next Knesset could look like** |
+| [<img src="gallery/france-2027-polls.jpg" width="260">](projects/france-2027-polls/)<br>**France 2027: the race in the polls** | [<img src="gallery/serbia-2026-poster.jpg" width="260">](videos/serbia-2026.mp4)<br>**Serbia votes, municipality by municipality** | [<img src="gallery/us-congress-2026-poster.jpg" width="260">](videos/us-congress-2026.mp4)<br>**US midterms: Democrats projected to win both chambers** |
+| [<img src="gallery/us-senate-2026-poster.jpg" width="260">](videos/us-senate-2026.mp4)<br>**7 flips that turned the Senate blue** | [<img src="gallery/slovenia-local-elections-2026.jpg" width="260">](projects/slovenia-local-elections-2026/)<br>**Maps that explain Slovenia's local elections** | [<img src="gallery/new-zealand-2026-poster.jpg" width="260">](videos/new-zealand-2026.mp4)<br>**Who leads in each New Zealand electorate** |
+| [<img src="gallery/israel-knesset-2026.jpg" width="260">](projects/israel-knesset-2026/)<br>**What the next Knesset could look like** |  |  |
 
 ### How the EU works
 
@@ -41,8 +42,8 @@ Institutions, parties and the money in your pocket.
 
 | | | |
 |---|---|---|
-| [<img src="gallery/car-co2-vote-poster.jpg" width="260">](projects/car-co2-vote/)<br>**The Greens and Le Pen's party voted the same way on cars** | [<img src="gallery/eu-council-presidencies-poster.jpg" width="260">](projects/eu-council-presidencies/)<br>**Who chairs the Council of the EU, and when** | [<img src="gallery/digital-euro-poster.jpg" width="260">](videos/digital-euro.mp4)<br>**Who gets paid every time you tap your card?** |
-| [<img src="gallery/party-members-poster.jpg" width="260">](projects/party-members/)<br>**Which EU party has the most members per person?** | [<img src="gallery/commission-presidents.jpg" width="260">](projects/commission-presidents/)<br>**Every European Commission president** |  |
+| [<img src="gallery/car-co2-vote-poster.jpg" width="260">](projects/car-co2-vote/)<br>**The Greens and Le Pen's party voted the same way on cars** | [<img src="gallery/eu-council-presidencies-poster.jpg" width="260">](projects/eu-council-presidencies/)<br>**Who chairs the Council of the EU, and when** | [<img src="gallery/dhondt-method.jpg" width="260">](https://www.instagram.com/reel/DgfhVaosp9V/)<br>**D'Hondt: how most EU countries turn votes into seats** |
+| [<img src="gallery/digital-euro-poster.jpg" width="260">](videos/digital-euro.mp4)<br>**Who gets paid every time you tap your card?** | [<img src="gallery/party-members-poster.jpg" width="260">](projects/party-members/)<br>**Which EU party has the most members per person?** | [<img src="gallery/commission-presidents.jpg" width="260">](projects/commission-presidents/)<br>**Every European Commission president** |
 
 ### Defence and security
 
