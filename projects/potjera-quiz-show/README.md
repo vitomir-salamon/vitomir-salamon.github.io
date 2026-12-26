@@ -2,7 +2,7 @@
 
 Seven theories about Potjera, Croatia's version of The Chase, tested on 1,912 episodes. [Read the case study](https://vitomir-salamon.github.io/articles/potjera-quiz-show/).
 
-Source: [episode list by Semjon Fedotov](https://vitomir-salamon.github.io/), up to 23 December 2026. The list is not included here; the tables are my summaries of it.
+Source: episode list by Semjon Fedotov, up to 23 December 2026. The list is not included here; the tables are my summaries of it.
 
 ## Files
 
